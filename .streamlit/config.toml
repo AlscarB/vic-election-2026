@@ -4,8 +4,11 @@ base = "light"              # the chart colours were validated on a white backgr
 primaryColor = "#2758C7"
 textColor = "#191919"
 
-[server]
-headless = false
+# NOTE: no [server] headless setting here on purpose. "headless = false"
+# made Streamlit stop at its "enter your email" welcome prompt and wait
+# for typing, which never comes on Streamlit Community Cloud, so the app
+# never started. Leaving it out lets Streamlit decide: it still opens
+# your browser on your PC, and runs headless (no prompt) online.
 
 [browser]
 gatherUsageStats = false    # don't send anonymous usage stats to Streamlit

@@ -8,7 +8,7 @@ with maps.
 > **2026 results are provisional.** The Victorian Electoral Commission (VEC) declares every seat by
 > 19 December 2026. Figures below are from the count as at 4 December 2026 and will be refreshed.
 
-**Live dashboard:** _link coming soon (Streamlit Community Cloud)_
+**Live dashboard:** https://vic-election-2026.streamlit.app
 
 ![Dashboard overview](docs/screenshots/overview.png)
 

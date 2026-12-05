@@ -1,0 +1,11 @@
+# Streamlit settings for this project (safe to commit: no secrets in here).
+[theme]
+base = "light"              # the chart colours were validated on a white background
+primaryColor = "#2758C7"
+textColor = "#191919"
+
+[server]
+headless = false
+
+[browser]
+gatherUsageStats = false    # don't send anonymous usage stats to Streamlit

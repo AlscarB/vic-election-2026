@@ -1,0 +1,1233 @@
+DistrictID,Measure,Value
+263,Median age,37.5
+264,Median age,39.3
+265,Median age,44.6
+266,Median age,39.5
+267,Median age,48.3
+268,Median age,41.6
+269,Median age,39.2
+270,Median age,43.7
+271,Median age,40.0
+272,Median age,35.0
+273,Median age,38.2
+274,Median age,43.8
+275,Median age,34.5
+276,Median age,34.7
+277,Median age,44.2
+278,Median age,39.1
+279,Median age,38.4
+280,Median age,37.1
+281,Median age,40.0
+282,Median age,32.4
+283,Median age,39.2
+284,Median age,35.8
+285,Median age,46.8
+286,Median age,42.7
+287,Median age,37.7
+288,Median age,39.7
+289,Median age,48.4
+290,Median age,38.6
+291,Median age,35.6
+292,Median age,40.9
+293,Median age,39.3
+294,Median age,51.2
+295,Median age,47.8
+296,Median age,42.6
+297,Median age,33.8
+298,Median age,40.4
+299,Median age,38.7
+300,Median age,39.7
+301,Median age,31.2
+302,Median age,42.9
+303,Median age,34.4
+304,Median age,38.2
+305,Median age,32.9
+306,Median age,47.8
+307,Median age,45.6
+308,Median age,40.8
+309,Median age,29.9
+310,Median age,32.9
+311,Median age,41.6
+312,Median age,36.9
+313,Median age,42.1
+314,Median age,39.8
+315,Median age,47.7
+316,Median age,42.1
+317,Median age,39.4
+318,Median age,46.0
+350,Median age,41.6
+319,Median age,37.8
+320,Median age,33.1
+321,Median age,53.6
+322,Median age,42.7
+323,Median age,37.4
+324,Median age,34.3
+325,Median age,47.9
+326,Median age,32.6
+327,Median age,37.0
+328,Median age,35.2
+329,Median age,44.6
+330,Median age,34.9
+331,Median age,37.8
+332,Median age,34.3
+333,Median age,39.3
+334,Median age,47.1
+335,Median age,41.8
+336,Median age,44.8
+337,Median age,40.1
+338,Median age,35.3
+339,Median age,44.7
+340,Median age,38.0
+341,Median age,38.3
+342,Median age,36.1
+343,Median age,32.2
+344,Median age,34.9
+345,Median age,43.0
+346,Median age,39.4
+347,Median age,33.4
+348,Median age,40.1
+349,Median age,34.1
+263,Median household income ($/wk),2094.3
+264,Median household income ($/wk),2185.6
+265,Median household income ($/wk),1405.1
+266,Median household income ($/wk),1723.6
+267,Median household income ($/wk),1551.3
+268,Median household income ($/wk),1494.1
+269,Median household income ($/wk),1584.3
+270,Median household income ($/wk),1326.3
+271,Median household income ($/wk),2168.9
+272,Median household income ($/wk),2235.6
+273,Median household income ($/wk),1788.2
+274,Median household income ($/wk),2436.3
+275,Median household income ($/wk),1439.9
+276,Median household income ($/wk),2144.2
+277,Median household income ($/wk),1833.8
+278,Median household income ($/wk),1801.1
+279,Median household income ($/wk),1877.8
+280,Median household income ($/wk),2137.4
+281,Median household income ($/wk),1732.1
+282,Median household income ($/wk),1866.0
+283,Median household income ($/wk),1769.6
+284,Median household income ($/wk),1350.4
+285,Median household income ($/wk),1512.7
+286,Median household income ($/wk),2372.4
+287,Median household income ($/wk),2069.2
+288,Median household income ($/wk),1633.7
+289,Median household income ($/wk),1298.3
+290,Median household income ($/wk),2040.8
+291,Median household income ($/wk),2051.9
+292,Median household income ($/wk),1455.8
+293,Median household income ($/wk),1563.1
+294,Median household income ($/wk),1164.4
+295,Median household income ($/wk),1285.8
+296,Median household income ($/wk),1947.2
+297,Median household income ($/wk),1745.3
+298,Median household income ($/wk),1718.3
+299,Median household income ($/wk),2325.1
+300,Median household income ($/wk),2083.1
+301,Median household income ($/wk),1918.5
+302,Median household income ($/wk),2374.7
+303,Median household income ($/wk),1865.3
+304,Median household income ($/wk),1418.8
+305,Median household income ($/wk),1797.5
+306,Median household income ($/wk),1265.0
+307,Median household income ($/wk),1897.9
+308,Median household income ($/wk),2388.6
+309,Median household income ($/wk),1581.1
+310,Median household income ($/wk),1588.4
+311,Median household income ($/wk),1316.2
+312,Median household income ($/wk),1847.7
+313,Median household income ($/wk),2064.8
+314,Median household income ($/wk),2179.6
+315,Median household income ($/wk),1919.5
+316,Median household income ($/wk),1254.8
+317,Median household income ($/wk),1555.9
+318,Median household income ($/wk),1276.7
+350,Median household income ($/wk),1557.2
+319,Median household income ($/wk),1795.9
+320,Median household income ($/wk),1935.4
+321,Median household income ($/wk),1359.1
+322,Median household income ($/wk),1967.4
+323,Median household income ($/wk),2130.7
+324,Median household income ($/wk),1869.0
+325,Median household income ($/wk),1292.0
+326,Median household income ($/wk),1833.9
+327,Median household income ($/wk),2033.4
+328,Median household income ($/wk),2203.4
+329,Median household income ($/wk),1592.4
+330,Median household income ($/wk),2042.2
+331,Median household income ($/wk),1628.5
+332,Median household income ($/wk),2273.7
+333,Median household income ($/wk),1901.5
+334,Median household income ($/wk),1234.9
+335,Median household income ($/wk),2143.6
+336,Median household income ($/wk),2247.7
+337,Median household income ($/wk),1385.7
+338,Median household income ($/wk),1976.5
+339,Median household income ($/wk),1415.7
+340,Median household income ($/wk),1385.5
+341,Median household income ($/wk),1806.2
+342,Median household income ($/wk),2132.9
+343,Median household income ($/wk),1908.8
+344,Median household income ($/wk),1540.3
+345,Median household income ($/wk),2201.0
+346,Median household income ($/wk),1356.8
+347,Median household income ($/wk),1807.2
+348,Median household income ($/wk),2203.6
+349,Median household income ($/wk),2098.8
+263,% aged 20-34,31.2
+264,% aged 20-34,20.5
+265,% aged 20-34,16.4
+266,% aged 20-34,19.9
+267,% aged 20-34,13.1
+268,% aged 20-34,16.7
+269,% aged 20-34,18.9
+270,% aged 20-34,17.2
+271,% aged 20-34,16.8
+272,% aged 20-34,19.4
+273,% aged 20-34,24.2
+274,% aged 20-34,16.2
+275,% aged 20-34,26.0
+276,% aged 20-34,36.3
+277,% aged 20-34,17.7
+278,% aged 20-34,21.7
+279,% aged 20-34,18.7
+280,% aged 20-34,25.4
+281,% aged 20-34,20.5
+282,% aged 20-34,23.8
+283,% aged 20-34,19.6
+284,% aged 20-34,25.2
+285,% aged 20-34,14.6
+286,% aged 20-34,14.6
+287,% aged 20-34,24.8
+288,% aged 20-34,18.4
+289,% aged 20-34,15.0
+290,% aged 20-34,19.0
+291,% aged 20-34,29.2
+292,% aged 20-34,19.3
+293,% aged 20-34,21.5
+294,% aged 20-34,13.5
+295,% aged 20-34,14.4
+296,% aged 20-34,17.1
+297,% aged 20-34,22.1
+298,% aged 20-34,18.1
+299,% aged 20-34,24.0
+300,% aged 20-34,19.9
+301,% aged 20-34,25.5
+302,% aged 20-34,17.3
+303,% aged 20-34,22.0
+304,% aged 20-34,21.6
+305,% aged 20-34,27.8
+306,% aged 20-34,15.5
+307,% aged 20-34,12.3
+308,% aged 20-34,22.8
+309,% aged 20-34,53.6
+310,% aged 20-34,22.5
+311,% aged 20-34,18.4
+312,% aged 20-34,21.4
+313,% aged 20-34,15.8
+314,% aged 20-34,17.1
+315,% aged 20-34,10.7
+316,% aged 20-34,18.4
+317,% aged 20-34,22.3
+318,% aged 20-34,15.7
+350,% aged 20-34,17.2
+319,% aged 20-34,21.0
+320,% aged 20-34,21.7
+321,% aged 20-34,12.2
+322,% aged 20-34,16.9
+323,% aged 20-34,25.2
+324,% aged 20-34,32.4
+325,% aged 20-34,14.1
+326,% aged 20-34,24.2
+327,% aged 20-34,25.2
+328,% aged 20-34,19.1
+329,% aged 20-34,14.7
+330,% aged 20-34,40.4
+331,% aged 20-34,25.1
+332,% aged 20-34,38.8
+333,% aged 20-34,19.4
+334,% aged 20-34,14.6
+335,% aged 20-34,18.1
+336,% aged 20-34,14.5
+337,% aged 20-34,18.3
+338,% aged 20-34,23.8
+339,% aged 20-34,16.0
+340,% aged 20-34,23.4
+341,% aged 20-34,20.9
+342,% aged 20-34,20.4
+343,% aged 20-34,24.3
+344,% aged 20-34,23.3
+345,% aged 20-34,15.0
+346,% aged 20-34,20.2
+347,% aged 20-34,24.2
+348,% aged 20-34,17.4
+349,% aged 20-34,19.9
+263,% aged 65+,13.1
+264,% aged 65+,17.2
+265,% aged 65+,23.1
+266,% aged 65+,18.5
+267,% aged 65+,26.9
+268,% aged 65+,20.4
+269,% aged 65+,18.8
+270,% aged 65+,22.9
+271,% aged 65+,16.2
+272,% aged 65+,10.8
+273,% aged 65+,17.1
+274,% aged 65+,19.2
+275,% aged 65+,14.5
+276,% aged 65+,12.4
+277,% aged 65+,23.3
+278,% aged 65+,17.7
+279,% aged 65+,14.5
+280,% aged 65+,16.5
+281,% aged 65+,18.8
+282,% aged 65+,9.5
+283,% aged 65+,18.0
+284,% aged 65+,15.7
+285,% aged 65+,22.2
+286,% aged 65+,18.1
+287,% aged 65+,14.5
+288,% aged 65+,17.8
+289,% aged 65+,25.3
+290,% aged 65+,16.5
+291,% aged 65+,10.8
+292,% aged 65+,19.4
+293,% aged 65+,18.7
+294,% aged 65+,29.0
+295,% aged 65+,24.4
+296,% aged 65+,21.4
+297,% aged 65+,10.2
+298,% aged 65+,18.8
+299,% aged 65+,17.8
+300,% aged 65+,17.8
+301,% aged 65+,6.0
+302,% aged 65+,19.3
+303,% aged 65+,10.3
+304,% aged 65+,17.7
+305,% aged 65+,9.4
+306,% aged 65+,24.9
+307,% aged 65+,20.5
+308,% aged 65+,20.2
+309,% aged 65+,6.6
+310,% aged 65+,10.6
+311,% aged 65+,20.5
+312,% aged 65+,13.3
+313,% aged 65+,16.6
+314,% aged 65+,15.0
+315,% aged 65+,26.1
+316,% aged 65+,21.1
+317,% aged 65+,20.3
+318,% aged 65+,24.4
+350,% aged 65+,20.7
+319,% aged 65+,15.2
+320,% aged 65+,8.8
+321,% aged 65+,32.4
+322,% aged 65+,21.1
+323,% aged 65+,13.1
+324,% aged 65+,14.0
+325,% aged 65+,26.1
+326,% aged 65+,10.9
+327,% aged 65+,13.9
+328,% aged 65+,8.9
+329,% aged 65+,22.1
+330,% aged 65+,12.8
+331,% aged 65+,16.2
+332,% aged 65+,10.5
+333,% aged 65+,17.2
+334,% aged 65+,23.9
+335,% aged 65+,17.2
+336,% aged 65+,20.4
+337,% aged 65+,19.8
+338,% aged 65+,16.1
+339,% aged 65+,22.1
+340,% aged 65+,17.1
+341,% aged 65+,16.4
+342,% aged 65+,10.7
+343,% aged 65+,8.1
+344,% aged 65+,14.3
+345,% aged 65+,19.7
+346,% aged 65+,19.8
+347,% aged 65+,10.2
+348,% aged 65+,16.1
+349,% aged 65+,9.8
+263,% born overseas,42.0
+264,% born overseas,42.9
+265,% born overseas,18.2
+266,% born overseas,32.4
+267,% born overseas,14.0
+268,% born overseas,11.0
+269,% born overseas,9.9
+270,% born overseas,11.3
+271,% born overseas,36.7
+272,% born overseas,39.1
+273,% born overseas,44.6
+274,% born overseas,29.0
+275,% born overseas,46.6
+276,% born overseas,29.1
+277,% born overseas,48.1
+278,% born overseas,32.2
+279,% born overseas,28.3
+280,% born overseas,37.0
+281,% born overseas,49.0
+282,% born overseas,40.8
+283,% born overseas,23.7
+284,% born overseas,61.0
+285,% born overseas,13.3
+286,% born overseas,17.6
+287,% born overseas,28.5
+288,% born overseas,13.1
+289,% born overseas,11.3
+290,% born overseas,17.2
+291,% born overseas,38.1
+292,% born overseas,23.4
+293,% born overseas,16.1
+294,% born overseas,12.0
+295,% born overseas,12.7
+296,% born overseas,53.2
+297,% born overseas,43.7
+298,% born overseas,16.0
+299,% born overseas,30.4
+300,% born overseas,28.2
+301,% born overseas,45.9
+302,% born overseas,38.3
+303,% born overseas,50.0
+304,% born overseas,24.0
+305,% born overseas,57.8
+306,% born overseas,8.6
+307,% born overseas,14.4
+308,% born overseas,29.9
+309,% born overseas,59.5
+310,% born overseas,33.3
+311,% born overseas,15.6
+312,% born overseas,36.8
+313,% born overseas,17.8
+314,% born overseas,31.9
+315,% born overseas,21.9
+316,% born overseas,14.1
+317,% born overseas,57.3
+318,% born overseas,9.0
+350,% born overseas,12.5
+319,% born overseas,44.7
+320,% born overseas,48.6
+321,% born overseas,17.4
+322,% born overseas,28.9
+323,% born overseas,26.1
+324,% born overseas,49.0
+325,% born overseas,11.6
+326,% born overseas,30.5
+327,% born overseas,30.5
+328,% born overseas,49.0
+329,% born overseas,11.5
+330,% born overseas,41.2
+331,% born overseas,37.1
+332,% born overseas,32.2
+333,% born overseas,33.3
+334,% born overseas,10.6
+335,% born overseas,38.4
+336,% born overseas,27.5
+337,% born overseas,17.9
+338,% born overseas,18.5
+339,% born overseas,9.5
+340,% born overseas,57.5
+341,% born overseas,22.7
+342,% born overseas,38.6
+343,% born overseas,52.4
+344,% born overseas,51.3
+345,% born overseas,33.8
+346,% born overseas,12.2
+347,% born overseas,40.4
+348,% born overseas,28.1
+349,% born overseas,25.5
+263,% other language at home,29.5
+264,% other language at home,41.7
+265,% other language at home,9.5
+266,% other language at home,28.1
+267,% other language at home,5.0
+268,% other language at home,5.6
+269,% other language at home,7.0
+270,% other language at home,6.1
+271,% other language at home,33.2
+272,% other language at home,36.3
+273,% other language at home,43.1
+274,% other language at home,17.6
+275,% other language at home,58.5
+276,% other language at home,22.1
+277,% other language at home,52.9
+278,% other language at home,32.6
+279,% other language at home,20.7
+280,% other language at home,26.9
+281,% other language at home,51.6
+282,% other language at home,40.4
+283,% other language at home,17.3
+284,% other language at home,66.7
+285,% other language at home,4.0
+286,% other language at home,10.8
+287,% other language at home,26.5
+288,% other language at home,6.8
+289,% other language at home,5.1
+290,% other language at home,9.0
+291,% other language at home,37.1
+292,% other language at home,11.7
+293,% other language at home,10.0
+294,% other language at home,4.0
+295,% other language at home,4.5
+296,% other language at home,54.6
+297,% other language at home,59.7
+298,% other language at home,4.7
+299,% other language at home,23.7
+300,% other language at home,26.2
+301,% other language at home,56.0
+302,% other language at home,37.7
+303,% other language at home,60.5
+304,% other language at home,20.7
+305,% other language at home,66.8
+306,% other language at home,4.5
+307,% other language at home,5.1
+308,% other language at home,22.4
+309,% other language at home,51.4
+310,% other language at home,33.0
+311,% other language at home,14.1
+312,% other language at home,44.4
+313,% other language at home,7.3
+314,% other language at home,27.2
+315,% other language at home,5.8
+316,% other language at home,7.5
+317,% other language at home,63.0
+318,% other language at home,5.8
+350,% other language at home,5.0
+319,% other language at home,45.2
+320,% other language at home,49.9
+321,% other language at home,6.9
+322,% other language at home,32.1
+323,% other language at home,22.7
+324,% other language at home,48.8
+325,% other language at home,6.4
+326,% other language at home,26.0
+327,% other language at home,33.0
+328,% other language at home,48.1
+329,% other language at home,4.8
+330,% other language at home,27.3
+331,% other language at home,41.7
+332,% other language at home,23.1
+333,% other language at home,30.6
+334,% other language at home,4.5
+335,% other language at home,35.2
+336,% other language at home,15.0
+337,% other language at home,17.6
+338,% other language at home,12.5
+339,% other language at home,4.2
+340,% other language at home,70.2
+341,% other language at home,18.0
+342,% other language at home,46.5
+343,% other language at home,57.1
+344,% other language at home,66.5
+345,% other language at home,31.4
+346,% other language at home,7.7
+347,% other language at home,38.9
+348,% other language at home,24.1
+349,% other language at home,26.2
+263,% bachelor degree or higher,50.1
+264,% bachelor degree or higher,46.5
+265,% bachelor degree or higher,16.7
+266,% bachelor degree or higher,26.1
+267,% bachelor degree or higher,24.2
+268,% bachelor degree or higher,17.2
+269,% bachelor degree or higher,21.5
+270,% bachelor degree or higher,21.0
+271,% bachelor degree or higher,39.8
+272,% bachelor degree or higher,28.2
+273,% bachelor degree or higher,43.2
+274,% bachelor degree or higher,47.3
+275,% bachelor degree or higher,24.6
+276,% bachelor degree or higher,56.5
+277,% bachelor degree or higher,38.4
+278,% bachelor degree or higher,30.6
+279,% bachelor degree or higher,21.4
+280,% bachelor degree or higher,49.5
+281,% bachelor degree or higher,25.8
+282,% bachelor degree or higher,19.8
+283,% bachelor degree or higher,25.2
+284,% bachelor degree or higher,18.6
+285,% bachelor degree or higher,18.2
+286,% bachelor degree or higher,33.7
+287,% bachelor degree or higher,42.5
+288,% bachelor degree or higher,21.1
+289,% bachelor degree or higher,13.4
+290,% bachelor degree or higher,19.7
+291,% bachelor degree or higher,42.6
+292,% bachelor degree or higher,20.1
+293,% bachelor degree or higher,27.6
+294,% bachelor degree or higher,13.4
+295,% bachelor degree or higher,15.6
+296,% bachelor degree or higher,41.3
+297,% bachelor degree or higher,18.6
+298,% bachelor degree or higher,16.1
+299,% bachelor degree or higher,54.8
+300,% bachelor degree or higher,42.8
+301,% bachelor degree or higher,24.1
+302,% bachelor degree or higher,49.7
+303,% bachelor degree or higher,22.9
+304,% bachelor degree or higher,15.2
+305,% bachelor degree or higher,31.7
+306,% bachelor degree or higher,13.7
+307,% bachelor degree or higher,27.3
+308,% bachelor degree or higher,51.8
+309,% bachelor degree or higher,53.2
+310,% bachelor degree or higher,16.1
+311,% bachelor degree or higher,12.1
+312,% bachelor degree or higher,22.4
+313,% bachelor degree or higher,26.4
+314,% bachelor degree or higher,32.3
+315,% bachelor degree or higher,26.6
+316,% bachelor degree or higher,12.4
+317,% bachelor degree or higher,27.1
+318,% bachelor degree or higher,11.4
+350,% bachelor degree or higher,16.2
+319,% bachelor degree or higher,20.9
+320,% bachelor degree or higher,20.0
+321,% bachelor degree or higher,20.0
+322,% bachelor degree or higher,27.2
+323,% bachelor degree or higher,50.2
+324,% bachelor degree or higher,43.8
+325,% bachelor degree or higher,16.1
+326,% bachelor degree or higher,20.5
+327,% bachelor degree or higher,39.3
+328,% bachelor degree or higher,35.4
+329,% bachelor degree or higher,23.9
+330,% bachelor degree or higher,54.3
+331,% bachelor degree or higher,31.3
+332,% bachelor degree or higher,54.9
+333,% bachelor degree or higher,37.9
+334,% bachelor degree or higher,13.8
+335,% bachelor degree or higher,30.6
+336,% bachelor degree or higher,41.3
+337,% bachelor degree or higher,14.3
+338,% bachelor degree or higher,29.7
+339,% bachelor degree or higher,17.1
+340,% bachelor degree or higher,18.2
+341,% bachelor degree or higher,18.5
+342,% bachelor degree or higher,23.1
+343,% bachelor degree or higher,30.4
+344,% bachelor degree or higher,22.4
+345,% bachelor degree or higher,35.7
+346,% bachelor degree or higher,22.3
+347,% bachelor degree or higher,24.5
+348,% bachelor degree or higher,36.0
+349,% bachelor degree or higher,23.8
+263,% no religion,52.6
+264,% no religion,43.5
+265,% no religion,52.7
+266,% no religion,47.9
+267,% no religion,49.7
+268,% no religion,48.4
+269,% no religion,50.3
+270,% no religion,55.8
+271,% no religion,42.3
+272,% no religion,33.6
+273,% no religion,49.0
+274,% no religion,48.5
+275,% no religion,20.2
+276,% no religion,65.4
+277,% no religion,37.6
+278,% no religion,38.8
+279,% no religion,47.2
+280,% no religion,38.9
+281,% no religion,30.9
+282,% no religion,34.5
+283,% no religion,49.5
+284,% no religion,19.8
+285,% no religion,59.7
+286,% no religion,51.5
+287,% no religion,39.9
+288,% no religion,51.8
+289,% no religion,47.7
+290,% no religion,53.0
+291,% no religion,50.5
+292,% no religion,56.0
+293,% no religion,49.2
+294,% no religion,53.1
+295,% no religion,54.0
+296,% no religion,40.7
+297,% no religion,14.4
+298,% no religion,57.6
+299,% no religion,49.8
+300,% no religion,45.6
+301,% no religion,20.3
+302,% no religion,45.5
+303,% no religion,20.1
+304,% no religion,43.2
+305,% no religion,22.7
+306,% no religion,45.2
+307,% no religion,54.7
+308,% no religion,42.4
+309,% no religion,55.6
+310,% no religion,34.2
+311,% no religion,44.7
+312,% no religion,24.3
+313,% no religion,62.0
+314,% no religion,43.1
+315,% no religion,50.9
+316,% no religion,52.3
+317,% no religion,26.8
+318,% no religion,44.8
+350,% no religion,52.1
+319,% no religion,29.1
+320,% no religion,26.0
+321,% no religion,51.6
+322,% no religion,25.5
+323,% no religion,60.7
+324,% no religion,39.5
+325,% no religion,45.3
+326,% no religion,43.1
+327,% no religion,44.3
+328,% no religion,31.3
+329,% no religion,53.7
+330,% no religion,56.4
+331,% no religion,39.1
+332,% no religion,62.6
+333,% no religion,47.2
+334,% no religion,50.9
+335,% no religion,37.4
+336,% no religion,49.2
+337,% no religion,38.8
+338,% no religion,48.6
+339,% no religion,47.6
+340,% no religion,23.1
+341,% no religion,39.0
+342,% no religion,18.9
+343,% no religion,19.8
+344,% no religion,16.4
+345,% no religion,44.1
+346,% no religion,50.7
+347,% no religion,31.8
+348,% no religion,45.4
+349,% no religion,37.7
+263,% renting,53.9
+264,% renting,27.6
+265,% renting,18.7
+266,% renting,25.8
+267,% renting,18.1
+268,% renting,26.2
+269,% renting,25.3
+270,% renting,26.0
+271,% renting,26.5
+272,% renting,19.9
+273,% renting,33.6
+274,% renting,30.8
+275,% renting,35.2
+276,% renting,48.4
+277,% renting,21.8
+278,% renting,25.1
+279,% renting,23.6
+280,% renting,39.7
+281,% renting,24.7
+282,% renting,25.5
+283,% renting,22.8
+284,% renting,39.7
+285,% renting,12.9
+286,% renting,11.7
+287,% renting,39.2
+288,% renting,22.0
+289,% renting,19.5
+290,% renting,14.2
+291,% renting,42.8
+292,% renting,33.8
+293,% renting,33.0
+294,% renting,18.8
+295,% renting,18.2
+296,% renting,22.5
+297,% renting,21.2
+298,% renting,18.4
+299,% renting,34.8
+300,% renting,31.4
+301,% renting,25.4
+302,% renting,24.2
+303,% renting,22.8
+304,% renting,32.3
+305,% renting,36.3
+306,% renting,20.0
+307,% renting,13.2
+308,% renting,33.3
+309,% renting,68.6
+310,% renting,28.0
+311,% renting,28.4
+312,% renting,22.8
+313,% renting,10.8
+314,% renting,21.5
+315,% renting,15.1
+316,% renting,26.3
+317,% renting,29.2
+318,% renting,22.8
+350,% renting,17.8
+319,% renting,21.9
+320,% renting,23.0
+321,% renting,21.6
+322,% renting,19.9
+323,% renting,39.2
+324,% renting,40.9
+325,% renting,21.5
+326,% renting,29.0
+327,% renting,34.5
+328,% renting,29.9
+329,% renting,19.5
+330,% renting,58.3
+331,% renting,37.7
+332,% renting,55.2
+333,% renting,28.8
+334,% renting,16.2
+335,% renting,16.9
+336,% renting,25.1
+337,% renting,27.2
+338,% renting,25.0
+339,% renting,23.4
+340,% renting,29.2
+341,% renting,21.6
+342,% renting,16.8
+343,% renting,27.9
+344,% renting,27.5
+345,% renting,15.8
+346,% renting,34.6
+347,% renting,31.6
+348,% renting,29.5
+349,% renting,21.4
+263,% owned outright,20.6
+264,% owned outright,37.6
+265,% owned outright,40.0
+266,% owned outright,32.5
+267,% owned outright,44.0
+268,% owned outright,34.7
+269,% owned outright,34.6
+270,% owned outright,37.6
+271,% owned outright,33.9
+272,% owned outright,23.6
+273,% owned outright,33.0
+274,% owned outright,36.1
+275,% owned outright,30.5
+276,% owned outright,24.3
+277,% owned outright,43.8
+278,% owned outright,36.2
+279,% owned outright,26.7
+280,% owned outright,28.6
+281,% owned outright,37.8
+282,% owned outright,16.5
+283,% owned outright,32.1
+284,% owned outright,27.5
+285,% owned outright,42.2
+286,% owned outright,41.2
+287,% owned outright,28.6
+288,% owned outright,32.8
+289,% owned outright,42.4
+290,% owned outright,33.4
+291,% owned outright,21.1
+292,% owned outright,28.1
+293,% owned outright,31.7
+294,% owned outright,47.5
+295,% owned outright,44.8
+296,% owned outright,42.6
+297,% owned outright,27.1
+298,% owned outright,33.9
+299,% owned outright,34.3
+300,% owned outright,34.0
+301,% owned outright,13.4
+302,% owned outright,42.6
+303,% owned outright,25.3
+304,% owned outright,32.1
+305,% owned outright,20.4
+306,% owned outright,46.8
+307,% owned outright,40.6
+308,% owned outright,36.2
+309,% owned outright,12.8
+310,% owned outright,21.9
+311,% owned outright,36.7
+312,% owned outright,30.0
+313,% owned outright,35.6
+314,% owned outright,31.8
+315,% owned outright,42.5
+316,% owned outright,36.9
+317,% owned outright,35.7
+318,% owned outright,42.2
+350,% owned outright,38.7
+319,% owned outright,31.5
+320,% owned outright,21.0
+321,% owned outright,45.3
+322,% owned outright,43.3
+323,% owned outright,28.4
+324,% owned outright,27.7
+325,% owned outright,43.3
+326,% owned outright,18.4
+327,% owned outright,29.9
+328,% owned outright,22.1
+329,% owned outright,42.0
+330,% owned outright,18.0
+331,% owned outright,30.2
+332,% owned outright,18.0
+333,% owned outright,32.9
+334,% owned outright,44.6
+335,% owned outright,36.7
+336,% owned outright,37.9
+337,% owned outright,35.1
+338,% owned outright,30.4
+339,% owned outright,40.3
+340,% owned outright,37.0
+341,% owned outright,32.0
+342,% owned outright,30.5
+343,% owned outright,20.7
+344,% owned outright,30.4
+345,% owned outright,42.4
+346,% owned outright,32.5
+347,% owned outright,20.9
+348,% owned outright,33.4
+349,% owned outright,21.2
+263,% with a mortgage,22.8
+264,% with a mortgage,32.1
+265,% with a mortgage,37.4
+266,% with a mortgage,39.0
+267,% with a mortgage,34.3
+268,% with a mortgage,35.0
+269,% with a mortgage,37.6
+270,% with a mortgage,33.3
+271,% with a mortgage,36.7
+272,% with a mortgage,53.7
+273,% with a mortgage,29.5
+274,% with a mortgage,30.2
+275,% with a mortgage,31.0
+276,% with a mortgage,24.8
+277,% with a mortgage,30.7
+278,% with a mortgage,35.8
+279,% with a mortgage,46.7
+280,% with a mortgage,28.7
+281,% with a mortgage,34.5
+282,% with a mortgage,54.1
+283,% with a mortgage,42.3
+284,% with a mortgage,28.6
+285,% with a mortgage,41.2
+286,% with a mortgage,45.2
+287,% with a mortgage,30.0
+288,% with a mortgage,41.8
+289,% with a mortgage,33.5
+290,% with a mortgage,49.6
+291,% with a mortgage,33.5
+292,% with a mortgage,34.1
+293,% with a mortgage,32.2
+294,% with a mortgage,29.2
+295,% with a mortgage,32.8
+296,% with a mortgage,31.1
+297,% with a mortgage,48.9
+298,% with a mortgage,44.3
+299,% with a mortgage,28.2
+300,% with a mortgage,31.8
+301,% with a mortgage,58.6
+302,% with a mortgage,29.8
+303,% with a mortgage,48.3
+304,% with a mortgage,32.5
+305,% with a mortgage,39.8
+306,% with a mortgage,28.1
+307,% with a mortgage,43.2
+308,% with a mortgage,27.5
+309,% with a mortgage,15.4
+310,% with a mortgage,47.5
+311,% with a mortgage,29.9
+312,% with a mortgage,43.9
+313,% with a mortgage,51.3
+314,% with a mortgage,44.5
+315,% with a mortgage,38.3
+316,% with a mortgage,33.0
+317,% with a mortgage,29.7
+318,% with a mortgage,30.1
+350,% with a mortgage,39.9
+319,% with a mortgage,43.6
+320,% with a mortgage,53.3
+321,% with a mortgage,27.8
+322,% with a mortgage,33.8
+323,% with a mortgage,30.3
+324,% with a mortgage,28.7
+325,% with a mortgage,30.6
+326,% with a mortgage,49.0
+327,% with a mortgage,33.3
+328,% with a mortgage,45.2
+329,% with a mortgage,34.1
+330,% with a mortgage,21.0
+331,% with a mortgage,28.6
+332,% with a mortgage,24.3
+333,% with a mortgage,35.8
+334,% with a mortgage,35.0
+335,% with a mortgage,42.2
+336,% with a mortgage,34.6
+337,% with a mortgage,33.1
+338,% with a mortgage,41.3
+339,% with a mortgage,32.3
+340,% with a mortgage,29.7
+341,% with a mortgage,43.9
+342,% with a mortgage,49.6
+343,% with a mortgage,48.4
+344,% with a mortgage,38.6
+345,% with a mortgage,39.1
+346,% with a mortgage,30.0
+347,% with a mortgage,44.7
+348,% with a mortgage,34.6
+349,% with a mortgage,54.9
+263,% low-income households,13.4
+264,% low-income households,14.5
+265,% low-income households,19.7
+266,% low-income households,14.9
+267,% low-income households,17.5
+268,% low-income households,17.2
+269,% low-income households,16.3
+270,% low-income households,20.9
+271,% low-income households,14.0
+272,% low-income households,8.2
+273,% low-income households,18.1
+274,% low-income households,11.9
+275,% low-income households,20.4
+276,% low-income households,12.4
+277,% low-income households,16.2
+278,% low-income households,15.6
+279,% low-income households,14.0
+280,% low-income households,13.2
+281,% low-income households,17.0
+282,% low-income households,10.3
+283,% low-income households,15.4
+284,% low-income households,20.8
+285,% low-income households,18.0
+286,% low-income households,9.6
+287,% low-income households,13.8
+288,% low-income households,16.4
+289,% low-income households,21.8
+290,% low-income households,11.9
+291,% low-income households,13.4
+292,% low-income households,20.1
+293,% low-income households,18.7
+294,% low-income households,23.3
+295,% low-income households,22.3
+296,% low-income households,15.7
+297,% low-income households,12.9
+298,% low-income households,15.5
+299,% low-income households,11.4
+300,% low-income households,14.7
+301,% low-income households,8.4
+302,% low-income households,12.5
+303,% low-income households,12.7
+304,% low-income households,20.1
+305,% low-income households,14.4
+306,% low-income households,22.6
+307,% low-income households,14.3
+308,% low-income households,11.8
+309,% low-income households,20.7
+310,% low-income households,14.2
+311,% low-income households,21.2
+312,% low-income households,12.0
+313,% low-income households,11.6
+314,% low-income households,12.4
+315,% low-income households,15.2
+316,% low-income households,24.1
+317,% low-income households,18.1
+318,% low-income households,22.5
+350,% low-income households,17.0
+319,% low-income households,13.0
+320,% low-income households,9.2
+321,% low-income households,20.9
+322,% low-income households,15.4
+323,% low-income households,13.9
+324,% low-income households,16.2
+325,% low-income households,21.3
+326,% low-income households,11.0
+327,% low-income households,14.5
+328,% low-income households,9.6
+329,% low-income households,17.6
+330,% low-income households,12.7
+331,% low-income households,19.2
+332,% low-income households,12.8
+333,% low-income households,15.0
+334,% low-income households,23.5
+335,% low-income households,11.7
+336,% low-income households,13.5
+337,% low-income households,19.8
+338,% low-income households,12.3
+339,% low-income households,19.3
+340,% low-income households,20.9
+341,% low-income households,14.3
+342,% low-income households,9.9
+343,% low-income households,9.7
+344,% low-income households,16.4
+345,% low-income households,12.1
+346,% low-income households,20.6
+347,% low-income households,12.3
+348,% low-income households,14.6
+349,% low-income households,9.2
+263,% high-income households,32.7
+264,% high-income households,36.1
+265,% high-income households,14.7
+266,% high-income households,20.3
+267,% high-income households,20.6
+268,% high-income households,15.5
+269,% high-income households,18.0
+270,% high-income households,13.5
+271,% high-income households,35.0
+272,% high-income households,30.5
+273,% high-income households,27.7
+274,% high-income households,42.8
+275,% high-income households,17.0
+276,% high-income households,33.3
+277,% high-income households,28.0
+278,% high-income households,25.0
+279,% high-income households,22.7
+280,% high-income households,34.9
+281,% high-income households,23.0
+282,% high-income households,18.0
+283,% high-income households,22.4
+284,% high-income households,12.5
+285,% high-income households,17.6
+286,% high-income households,37.5
+287,% high-income households,33.1
+288,% high-income households,20.0
+289,% high-income households,13.6
+290,% high-income households,25.8
+291,% high-income households,30.8
+292,% high-income households,17.6
+293,% high-income households,21.5
+294,% high-income households,10.0
+295,% high-income households,14.2
+296,% high-income households,29.2
+297,% high-income households,21.1
+298,% high-income households,20.7
+299,% high-income households,40.0
+300,% high-income households,33.2
+301,% high-income households,19.7
+302,% high-income households,40.7
+303,% high-income households,22.3
+304,% high-income households,15.9
+305,% high-income households,22.1
+306,% high-income households,12.1
+307,% high-income households,28.0
+308,% high-income households,41.6
+309,% high-income households,20.8
+310,% high-income households,14.7
+311,% high-income households,13.0
+312,% high-income households,21.6
+313,% high-income households,28.3
+314,% high-income households,32.8
+315,% high-income households,29.9
+316,% high-income households,13.9
+317,% high-income households,19.3
+318,% high-income households,11.9
+350,% high-income households,18.0
+319,% high-income households,20.5
+320,% high-income households,21.7
+321,% high-income households,17.1
+322,% high-income households,29.7
+323,% high-income households,34.5
+324,% high-income households,27.1
+325,% high-income households,13.0
+326,% high-income households,17.8
+327,% high-income households,29.9
+328,% high-income households,31.0
+329,% high-income households,21.6
+330,% high-income households,30.2
+331,% high-income households,20.8
+332,% high-income households,37.5
+333,% high-income households,28.1
+334,% high-income households,12.4
+335,% high-income households,31.3
+336,% high-income households,38.3
+337,% high-income households,14.2
+338,% high-income households,25.3
+339,% high-income households,15.4
+340,% high-income households,15.0
+341,% high-income households,21.6
+342,% high-income households,28.3
+343,% high-income households,21.0
+344,% high-income households,15.2
+345,% high-income households,35.0
+346,% high-income households,15.3
+347,% high-income households,20.0
+348,% high-income households,36.1
+349,% high-income households,25.7
+263,Unemployment rate (%),4.8
+264,Unemployment rate (%),5.2
+265,Unemployment rate (%),3.5
+266,Unemployment rate (%),4.4
+267,Unemployment rate (%),3.4
+268,Unemployment rate (%),3.7
+269,Unemployment rate (%),4.0
+270,Unemployment rate (%),4.0
+271,Unemployment rate (%),4.3
+272,Unemployment rate (%),4.7
+273,Unemployment rate (%),5.7
+274,Unemployment rate (%),4.1
+275,Unemployment rate (%),8.0
+276,Unemployment rate (%),4.3
+277,Unemployment rate (%),5.4
+278,Unemployment rate (%),5.6
+279,Unemployment rate (%),4.3
+280,Unemployment rate (%),4.1
+281,Unemployment rate (%),5.7
+282,Unemployment rate (%),5.3
+283,Unemployment rate (%),4.0
+284,Unemployment rate (%),8.2
+285,Unemployment rate (%),3.3
+286,Unemployment rate (%),3.7
+287,Unemployment rate (%),4.6
+288,Unemployment rate (%),4.4
+289,Unemployment rate (%),4.0
+290,Unemployment rate (%),3.4
+291,Unemployment rate (%),5.2
+292,Unemployment rate (%),5.2
+293,Unemployment rate (%),4.2
+294,Unemployment rate (%),4.3
+295,Unemployment rate (%),4.2
+296,Unemployment rate (%),5.5
+297,Unemployment rate (%),8.6
+298,Unemployment rate (%),3.3
+299,Unemployment rate (%),4.3
+300,Unemployment rate (%),4.4
+301,Unemployment rate (%),6.7
+302,Unemployment rate (%),4.5
+303,Unemployment rate (%),7.1
+304,Unemployment rate (%),5.9
+305,Unemployment rate (%),7.3
+306,Unemployment rate (%),3.4
+307,Unemployment rate (%),3.3
+308,Unemployment rate (%),4.3
+309,Unemployment rate (%),8.3
+310,Unemployment rate (%),7.5
+311,Unemployment rate (%),5.0
+312,Unemployment rate (%),5.9
+313,Unemployment rate (%),3.8
+314,Unemployment rate (%),4.1
+315,Unemployment rate (%),3.3
+316,Unemployment rate (%),6.8
+317,Unemployment rate (%),6.4
+318,Unemployment rate (%),3.4
+350,Unemployment rate (%),3.9
+319,Unemployment rate (%),6.0
+320,Unemployment rate (%),6.5
+321,Unemployment rate (%),3.3
+322,Unemployment rate (%),4.5
+323,Unemployment rate (%),4.3
+324,Unemployment rate (%),5.8
+325,Unemployment rate (%),2.8
+326,Unemployment rate (%),4.8
+327,Unemployment rate (%),4.8
+328,Unemployment rate (%),6.0
+329,Unemployment rate (%),2.7
+330,Unemployment rate (%),4.1
+331,Unemployment rate (%),5.9
+332,Unemployment rate (%),3.8
+333,Unemployment rate (%),4.5
+334,Unemployment rate (%),4.0
+335,Unemployment rate (%),4.6
+336,Unemployment rate (%),4.0
+337,Unemployment rate (%),4.5
+338,Unemployment rate (%),3.8
+339,Unemployment rate (%),3.1
+340,Unemployment rate (%),9.1
+341,Unemployment rate (%),5.0
+342,Unemployment rate (%),5.9
+343,Unemployment rate (%),7.4
+344,Unemployment rate (%),6.9
+345,Unemployment rate (%),4.5
+346,Unemployment rate (%),5.1
+347,Unemployment rate (%),6.9
+348,Unemployment rate (%),4.6
+349,Unemployment rate (%),4.7

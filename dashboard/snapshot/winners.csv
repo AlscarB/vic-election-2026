@@ -1,0 +1,170 @@
+ElectionYear,DistrictID,DistrictName,Winner,Party,PartyGroup,TcpPct,Margin,WinnerSource
+2022,263,Albert Park,"TAYLOR, Nina",ALP,Labor,61.15,11.15,Declared
+2022,264,Ashwood,"FREGON, Matt",ALP,Labor,56.15,6.15,Declared
+2022,265,Bass,"CRUGNALE, Jordan",ALP,Labor,50.24,0.24,Declared
+2022,266,Bayswater,"TAYLOR, Jackson",ALP,Labor,54.23,4.23,Declared
+2022,267,Bellarine,"MARCHANT, Alison",ALP,Labor,58.46,8.46,Declared
+2022,268,Benambra,"TILLEY, Bill",LIB,Coalition,50.94,0.94,Declared
+2022,269,Bendigo East,"ALLAN, Jacinta",ALP,Labor,50.04,0.04,Declared
+2022,270,Bendigo West,"EDWARDS, Maree",ALP,Labor,50.68,0.68,Declared
+2022,271,Bentleigh,"STAIKOS, Nick",ALP,Labor,58.04,8.04,Declared
+2022,272,Berwick,"BATTIN, Brad",LIB,Coalition,50.11,0.11,Declared
+2022,273,Box Hill,"HAMER, Paul",ALP,Labor,57.23,7.23,Declared
+2022,274,Brighton,"NEWBURY, James",LIB,Coalition,50.32,0.32,Declared
+2022,275,Broadmeadows,"MATTHEWS-WARD, Kathleen",ALP,Labor,51.94,1.94,Declared
+2022,276,Brunswick,"READ, Tim",GRN,Greens,55.15,5.15,Declared
+2022,277,Bulleen,"GUY, Matthew",LIB,Coalition,52.08,2.08,Declared
+2022,278,Bundoora,"BROOKS, Colin",ALP,Labor,50.37,0.37,Declared
+2022,279,Carrum,"KILKENNY, Sonya",ALP,Labor,50.04,0.04,Declared
+2022,280,Caulfield,"SOUTHWICK, David",LIB,Coalition,52.07,2.07,Declared
+2022,281,Clarinda,"TAK, Meng Heang",ALP,Labor,54.12,4.12,Declared
+2022,282,Cranbourne,"RICHARDS, Pauline",ALP,Labor,53.72,3.72,Declared
+2022,283,Croydon,"HODGETT, David",LIB,Coalition,51.37,1.37,Declared
+2022,284,Dandenong,"WILLIAMS, Gabrielle",ALP,Labor,69.11,19.11,Declared
+2022,285,Eildon,"McLEISH, Cindy",LIB,Coalition,53.34,3.34,Declared
+2022,286,Eltham,"WARD, Vicki",ALP,Labor,59.0,9.0,Declared
+2022,287,Essendon,"PEARSON, Danny",ALP,Labor,62.45,12.45,Declared
+2022,288,Eureka,"SETTLE, Michaela",ALP,Labor,57.17,7.17,Declared
+2022,289,Euroa,"CLEELAND, Annabelle",NAT,Coalition,59.93,9.93,Declared
+2022,290,Evelyn,"VALLENCE, Bridget",LIB,Coalition,51.95,1.95,Declared
+2022,291,Footscray,"HALL, Katie",ALP,Labor,54.24,4.24,Declared
+2022,292,Frankston,"EDBROOKE, Paul",ALP,Labor,58.66,8.66,Declared
+2022,293,Geelong,"COUZENS, Christine",ALP,Labor,64.71,14.71,Declared
+2022,294,Gippsland East,"BULL, Tim",NAT,Coalition,73.92,23.92,Declared
+2022,295,Gippsland South,"O'BRIEN, Danny",NAT,Coalition,65.25,15.25,Declared
+2022,296,Glen Waverley,"MULLAHY, John",ALP,Labor,53.3,3.3,Declared
+2022,297,Greenvale,"WALTERS, Iwan",ALP,Labor,51.24,1.24,Declared
+2022,298,Hastings,"MERCURIO, Paul",ALP,Labor,51.35,1.35,Declared
+2022,299,Hawthorn,"PESUTTO, John",LIB,Coalition,51.74,1.74,Declared
+2022,300,Ivanhoe,"CARBINES, Anthony",ALP,Labor,62.75,12.75,Declared
+2022,301,Kalkallo,"SPENCE, Ros",ALP,Labor,66.43,16.43,Declared
+2022,302,Kew,"WILSON, Jess",LIB,Coalition,53.98,3.98,Declared
+2022,303,Kororoit,"GRIGOROVITCH, Luba",ALP,Labor,53.13,3.13,Declared
+2022,304,Lara,"GEORGE, Ella",ALP,Labor,50.31,0.31,Declared
+2022,305,Laverton,"CONNOLLY, Sarah",ALP,Labor,52.14,2.14,Declared
+2022,306,Lowan,"KEALY, Emma",NAT,Coalition,71.61,21.61,Declared
+2022,307,Macedon,"THOMAS, Mary-Anne",ALP,Labor,59.54,9.54,Declared
+2022,308,Malvern,"O'BRIEN, Michael",LIB,Coalition,58.28,8.28,Declared
+2022,309,Melbourne,"SANDELL, Ellen",GRN,Greens,60.19,10.19,Declared
+2022,310,Melton,"McGHIE, Steve",ALP,Labor,54.59,4.59,Declared
+2022,311,Mildura,"BENHAM, Jade",NAT,Coalition,51.18,1.18,Declared
+2022,312,Mill Park,"D'AMBROSIO, Lily",ALP,Labor,50.55,0.55,Declared
+2022,313,Monbulk,"DE MARTINO, Daniela",ALP,Labor,57.55,7.55,Declared
+2022,314,Mordialloc,"RICHARDSON, Tim",ALP,Labor,58.19,8.19,Declared
+2022,315,Mornington,"CREWTHER, Chris",LIB,Coalition,50.7,0.7,Declared
+2022,316,Morwell,"CAMERON, Martin",NAT,Coalition,54.42,4.42,Declared
+2022,317,Mulgrave,"ANDREWS, Daniel",ALP,Labor,60.2,10.2,Declared
+2022,318,Murray Plains,"WALSH, Peter",NAT,Coalition,72.89,22.89,Declared
+2022,319,Narre Warren North,"WILSON, Belinda",ALP,Labor,55.03,5.03,Declared
+2022,320,Narre Warren South,"MAAS, Gary",ALP,Labor,54.24,4.24,Declared
+2022,321,Nepean,"GROTH, Sam",LIB,Coalition,50.54,0.54,Declared
+2022,322,Niddrie,"CARROLL, Ben",ALP,Labor,56.69,6.69,Declared
+2022,323,Northcote,"THEOPHANOUS, Kat",ALP,Labor,50.22,0.22,Declared
+2022,324,Oakleigh,"DIMOPOULOS, Steve",ALP,Labor,63.48,13.48,Declared
+2022,325,Ovens Valley,"McCURDY, Tim",NAT,Coalition,67.97,17.97,Declared
+2022,326,Pakenham,"VULIN, Emma",ALP,Labor,50.39,0.39,Declared
+2022,327,Pascoe Vale,"CIANFLONE, Anthony",ALP,Labor,52.02,2.02,Declared
+2022,328,Point Cook,"HILAKARI, Mathew",ALP,Labor,58.34,8.34,Declared
+2022,329,Polwarth,"RIORDAN, Richard",LIB,Coalition,51.79,1.79,Declared
+2022,330,Prahran,"HIBBINS, Sam",GRN,Greens,62.01,12.01,Declared
+2022,331,Preston,"LAMBERT, Nathan",ALP,Labor,52.09,2.09,Declared
+2022,332,Richmond,"DE VIETRI, Gabrielle",GRN,Greens,57.32,7.32,Declared
+2022,333,Ringwood,"FOWLES, Will",ALP,Labor,57.53,7.53,Declared
+2022,334,Ripon,"HAYLETT, Martha",ALP,Labor,52.99,2.99,Declared
+2022,335,Rowville,"WELLS, Kim",LIB,Coalition,53.67,3.67,Declared
+2022,336,Sandringham,"ROWSWELL, Brad",LIB,Coalition,51.19,1.19,Declared
+2022,337,Shepparton,"O'KEEFFE, Kim",NAT,Coalition,56.79,6.79,Declared
+2022,338,South Barwon,"CHEESEMAN, Darren",ALP,Labor,59.8,9.8,Declared
+2022,339,South-West Coast,"BRITNELL, Roma",LIB,Coalition,58.05,8.05,Declared
+2022,340,St Albans,"SULEYMAN, Natalie",ALP,Labor,59.56,9.56,Declared
+2022,341,Sunbury,"BULL, Josh",ALP,Labor,56.41,6.41,Declared
+2022,342,Sydenham,"HUTCHINS, Natalie",ALP,Labor,51.87,1.87,Declared
+2022,343,Tarneit,"WIGHT, Dylan",ALP,Labor,50.41,0.41,Declared
+2022,344,Thomastown,"HALFPENNY, Bronwyn",ALP,Labor,66.0,16.0,Declared
+2022,345,Warrandyte,"SMITH, Ryan",LIB,Coalition,51.27,1.27,Declared
+2022,346,Wendouree,"ADDISON, Juliana",ALP,Labor,50.8,0.8,Declared
+2022,347,Werribee,"PALLAS, Tim",ALP,Labor,51.58,1.58,Declared
+2022,348,Williamstown,"HORNE, Melissa",ALP,Labor,63.44,13.44,Declared
+2022,349,Yan Yean,"KATHAGE, Lauren",ALP,Labor,50.16,0.16,Declared
+2026,263,Albert Park,"COOK, Andrew",LIB,Coalition,52.34,2.34,Provisional (2CP lead)
+2026,264,Ashwood,"ZOGRAPHOS, Theo",LIB,Coalition,62.67,12.67,Provisional (2CP lead)
+2026,265,Bass,"HALSTEAD, Rochelle",LIB,Coalition,62.67,12.67,Provisional (2CP lead)
+2026,266,Bayswater,"KITCHEN, David",LIB,Coalition,62.16,12.16,Provisional (2CP lead)
+2026,267,Bellarine,"WHITEHEAD, Callum",LIB,Coalition,59.13,9.13,Provisional (2CP lead)
+2026,268,Benambra,"MARTIN, Steve",LIB,Coalition,50.2,0.2,Provisional (2CP lead)
+2026,269,Bendigo East,"LETHLEAN, Andrew",NAT,Coalition,66.73,16.73,Provisional (2CP lead)
+2026,270,Bendigo West,"HUTCHINGS, David",NAT,Coalition,57.27,7.27,Provisional (2CP lead)
+2026,271,Bentleigh,"PUTT, Tynan",LIB,Coalition,61.91,11.91,Provisional (2CP lead)
+2026,272,Berwick,"BATTIN, Brad",LIB,Coalition,71.63,21.63,Provisional (2CP lead)
+2026,273,Box Hill,"HOUGUET, Sally",LIB,Coalition,58.53,8.53,Provisional (2CP lead)
+2026,274,Brighton,"NEWBURY, James",LIB,Coalition,69.11,19.11,Provisional (2CP lead)
+2026,275,Broadmeadows,"MATTHEWS-WARD, Kathleen",ALP,Labor,56.55,6.55,Provisional (2CP lead)
+2026,276,Brunswick,"PULFORD, Adam",GRN,Greens,73.17,23.17,Provisional (2CP lead)
+2026,277,Bulleen,"GUY, Matthew",LIB,Coalition,71.83,21.83,Provisional (2CP lead)
+2026,278,Bundoora,"PARR, Chris",LIB,Coalition,56.03,6.03,Provisional (2CP lead)
+2026,279,Carrum,"SHELLEY, Jeff",LIB,Coalition,60.63,10.63,Provisional (2CP lead)
+2026,280,Caulfield,"SOUTHWICK, David",LIB,Coalition,65.32,15.32,Provisional (2CP lead)
+2026,281,Clarinda,"PAGANIS, John",LIB,Coalition,54.86,4.86,Provisional (2CP lead)
+2026,282,Cranbourne,"TRIPODI, Gino",LIB,Coalition,59.16,9.16,Provisional (2CP lead)
+2026,283,Croydon,"WOOLDRIDGE, Toby",LIB,Coalition,64.04,14.04,Provisional (2CP lead)
+2026,284,Dandenong,"WILLIAMS, Gabrielle",ALP,Labor,53.53,3.53,Provisional (2CP lead)
+2026,285,Eildon,"MCLEISH, Cindy",LIB,Coalition,61.22,11.22,Provisional (2CP lead)
+2026,286,Eltham,"BYRNES, Paul",LIB,Coalition,59.47,9.47,Provisional (2CP lead)
+2026,287,Essendon,"LE DEUX, Tommy",LIB,Coalition,52.5,2.5,Provisional (2CP lead)
+2026,288,Eureka,"MUIR, Emma",LIB,Coalition,61.78,11.78,Provisional (2CP lead)
+2026,289,Euroa,"CLEELAND, Annabelle",NAT,Coalition,63.05,13.05,Provisional (2CP lead)
+2026,290,Evelyn,"VALLENCE, Bridget",LIB,Coalition,69.51,19.51,Provisional (2CP lead)
+2026,291,Footscray,"PEREYRA, Elena",GRN,Greens,60.68,10.68,Provisional (2CP lead)
+2026,292,Frankston,"AMBRY, Bree",LIB,Coalition,57.98,7.98,Provisional (2CP lead)
+2026,293,Geelong,"POBJOY, Andy",LIB,Coalition,57.47,7.47,Provisional (2CP lead)
+2026,294,Gippsland East,"RENDELL, Gemma",NAT,Coalition,59.2,9.2,Provisional (2CP lead)
+2026,295,Gippsland South,"O'BRIEN, Danny",NAT,Coalition,62.59,12.59,Provisional (2CP lead)
+2026,296,Glen Waverley,"SUN, Jacky",LIB,Coalition,63.91,13.91,Provisional (2CP lead)
+2026,298,Hastings,"SCHIEFLER, Frank",LIB,Coalition,66.58,16.58,Provisional (2CP lead)
+2026,299,Hawthorn,"PESUTTO, John",LIB,Coalition,56.99,6.99,Provisional (2CP lead)
+2026,301,Kalkallo,"DADISHO, Eddie",LIB,Coalition,59.64,9.64,Provisional (2CP lead)
+2026,302,Kew,"WILSON, Jess",LIB,Coalition,63.77,13.77,Provisional (2CP lead)
+2026,303,Kororoit,"CHAKOMA, Jack",LIB,Coalition,56.04,6.04,Provisional (2CP lead)
+2026,304,Lara,"SPYROS, Steven",ON,One Nation,53.46,3.46,Provisional (2CP lead)
+2026,305,Laverton,"CONNOLLY, Sarah",ALP,Labor,53.71,3.71,Provisional (2CP lead)
+2026,306,Lowan,"KEALY, Emma",NAT,Coalition,61.35,11.35,Provisional (2CP lead)
+2026,307,Macedon,"KENDALL, Kate",LIB,Coalition,59.84,9.84,Provisional (2CP lead)
+2026,308,Malvern,"HAMER, Amelia",LIB,Coalition,69.97,19.97,Provisional (2CP lead)
+2026,309,Melbourne,"SANDELL, Ellen",GRN,Greens,67.86,17.86,Provisional (2CP lead)
+2026,311,Mildura,"BENHAM, Jade",NAT,Coalition,56.57,6.57,Provisional (2CP lead)
+2026,312,Mill Park,"DRYSDALE, Joel",LIB,Coalition,60.02,10.02,Provisional (2CP lead)
+2026,313,Monbulk,"FITZMAURICE, Clare",LIB,Coalition,55.18,5.18,Provisional (2CP lead)
+2026,314,Mordialloc,"O'HALLORAN, Paul",LIB,Coalition,62.05,12.05,Provisional (2CP lead)
+2026,315,Mornington,"CREWTHER, Chris",LIB,Coalition,71.95,21.95,Provisional (2CP lead)
+2026,316,Morwell,"CAMERON, Martin",NAT,Coalition,55.08,5.08,Provisional (2CP lead)
+2026,317,Mulgrave,"TRAN, Charles",LIB,Coalition,54.36,4.36,Provisional (2CP lead)
+2026,318,Murray Plains,"HOSKING, Brett",NAT,Coalition,52.07,2.07,Provisional (2CP lead)
+2026,319,Narre Warren North,"NATHANIELSZ, Shemane",LIB,Coalition,58.11,8.11,Provisional (2CP lead)
+2026,320,Narre Warren South,"PETERSON, Norliah",LIB,Coalition,52.76,2.76,Provisional (2CP lead)
+2026,321,Nepean,"MARSH, Anthony",LIB,Coalition,67.25,17.25,Provisional (2CP lead)
+2026,322,Niddrie,"BYRNE, Samantha",LIB,Coalition,64.13,14.13,Provisional (2CP lead)
+2026,323,Northcote,"GOME, Campbell",GRN,Greens,59.57,9.57,Provisional (2CP lead)
+2026,324,Oakleigh,"JUNG, Martin",LIB,Coalition,52.27,2.27,Provisional (2CP lead)
+2026,325,Ovens Valley,"McCURDY, Tim",NAT,Coalition,63.74,13.74,Provisional (2CP lead)
+2026,326,Pakenham,"DYSON, Radmila",LIB,Coalition,61.94,11.94,Provisional (2CP lead)
+2026,327,Pascoe Vale,"PANOPOULOS, Angelica",GRN,Greens,55.55,5.55,Provisional (2CP lead)
+2026,328,Point Cook,"REDDY, Raja",LIB,Coalition,56.74,6.74,Provisional (2CP lead)
+2026,329,Polwarth,"RIORDAN, Richard",LIB,Coalition,62.61,12.61,Provisional (2CP lead)
+2026,330,Prahran,"WESTAWAY, Rachel",LIB,Coalition,51.24,1.24,Provisional (2CP lead)
+2026,331,Preston,"SANGARYA, Loki",GRN,Greens,57.0,7.0,Provisional (2CP lead)
+2026,332,Richmond,"de VIETRI, Gabrielle",GRN,Greens,60.44,10.44,Provisional (2CP lead)
+2026,333,Ringwood,"McGOWAN, Nick",LIB,Coalition,59.91,9.91,Provisional (2CP lead)
+2026,335,Rowville,"WILLIAMS, Max",LIB,Coalition,72.64,22.64,Provisional (2CP lead)
+2026,336,Sandringham,"ROWSWELL, Brad",LIB,Coalition,69.23,19.23,Provisional (2CP lead)
+2026,337,Shepparton,"SALI, Shane",NAT,Coalition,64.42,14.42,Provisional (2CP lead)
+2026,338,South Barwon,"PETTIT, Libby",LIB,Coalition,60.78,10.78,Provisional (2CP lead)
+2026,339,South-West Coast,"BRITNELL, Roma",LIB,Coalition,66.41,16.41,Provisional (2CP lead)
+2026,340,St Albans,"SULEYMAN, Natalie",ALP,Labor,52.46,2.46,Provisional (2CP lead)
+2026,342,Sydenham,"MOUSSI, Nathalie",LIB,Coalition,62.19,12.19,Provisional (2CP lead)
+2026,343,Tarneit,"UPPARLAPALLE, Venkat Ram",LIB,Coalition,55.07,5.07,Provisional (2CP lead)
+2026,344,Thomastown,"STOJCEVSKI, Belinda",LIB,Coalition,53.47,3.47,Provisional (2CP lead)
+2026,345,Warrandyte,"WERNER, Nicole",LIB,Coalition,72.52,22.52,Provisional (2CP lead)
+2026,346,Wendouree,"RONAN, Gav",LIB,Coalition,55.6,5.6,Provisional (2CP lead)
+2026,347,Werribee,"CLARK, Reece",LIB,Coalition,57.44,7.44,Provisional (2CP lead)
+2026,349,Yan Yean,"DOW, Amanda",LIB,Coalition,63.28,13.28,Provisional (2CP lead)
+2026,350,Narracan,"FARNHAM, Wayne",LIB,Coalition,53.67,3.67,Provisional (2CP lead)

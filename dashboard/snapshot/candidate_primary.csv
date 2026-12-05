@@ -1,0 +1,1466 @@
+ElectionYear,DistrictID,DistrictName,FullName,Party,PartyGroup,Votes,VotePct
+2022,263,Albert Park,"ANTUNOVIC, Elizabeth",FPV,Other,518.0,1.32
+2022,263,Albert Park,"BRADEA, Viorel",FF,Other,466.0,1.19
+2022,263,Albert Park,"DRAGWIDGE, Georgie",IND,Independent,2294.0,5.87
+2022,263,Albert Park,"SAMIOTIS, Kim",GRN,Greens,8178.0,20.91
+2022,263,Albert Park,"SHERSON, Lauren",LIB,Coalition,11659.0,29.81
+2022,263,Albert Park,"SMART, Lance",LDP,Other,534.0,1.37
+2022,263,Albert Park,"TAYLOR, Nina",ALP,Labor,14254.0,36.45
+2022,263,Albert Park,"WESTWOOD, Cassandra",AJP,Other,1207.0,3.09
+2022,264,Ashwood,"BAKER, Norman F.",FPV,Other,568.0,1.27
+2022,264,Ashwood,"DOYLE, Michael",IND,Independent,467.0,1.04
+2022,264,Ashwood,"FREGON, Matt",ALP,Labor,18014.0,40.29
+2022,264,Ashwood,"GEYER, Keith",FF,Other,847.0,1.89
+2022,264,Ashwood,"GRIFFITHS, Milton",AJP,Other,880.0,1.97
+2022,264,Ashwood,"JUDAH, Asher",LIB,Coalition,16618.0,37.17
+2022,264,Ashwood,"MORGAN, Peter",GRN,Greens,6612.0,14.79
+2022,264,Ashwood,"SALOUMI, Lynnette",IND,Independent,704.0,1.57
+2022,265,Bass,"BROWN, Aaron",LIB,Coalition,12482.0,30.15
+2022,265,Bass,"BUGBIRD, Callum",GRN,Greens,3369.0,8.14
+2022,265,Bass,"CRUGNALE, Jordan",ALP,Labor,13478.0,32.55
+2022,265,Bass,"EDWARDS, Meg",IND,Independent,872.0,2.11
+2022,265,Bass,"JOBE, Jeni",IND,Independent,970.0,2.34
+2022,265,Bass,"MOUSELLIS, Elly",AJP,Other,1085.0,2.62
+2022,265,Bass,"MUNDAY, Marcus",FPV,Other,1013.0,2.45
+2022,265,Bass,"O'NEILL, Mark",DLP,Other,1465.0,3.54
+2022,265,Bass,"TESSARI, Brett",NAT,Coalition,5506.0,13.3
+2022,265,Bass,"VERHAGEN, Martin",FF,Other,1164.0,2.81
+2022,266,Bayswater,"COOMBES, Gary",FF,Other,1397.0,3.28
+2022,266,Bayswater,"DOLAN, Thomas",DLP,Other,948.0,2.23
+2022,266,Bayswater,"FIELD, Chris",FPV,Other,937.0,2.2
+2022,266,Bayswater,"HEAP, Ashley",LCV,Other,1653.0,3.88
+2022,266,Bayswater,"MACKALLAH, Chloe",IND,Independent,890.0,2.09
+2022,266,Bayswater,"SIRNINGER RANKIN, Nadia",GRN,Greens,3151.0,7.4
+2022,266,Bayswater,"TAYLOR, Jackson",ALP,Labor,17609.0,41.34
+2022,266,Bayswater,"WAKELING, Nick",LIB,Coalition,15174.0,35.62
+2022,266,Bayswater,"WORMALD, Alyssa",AJP,Other,840.0,1.97
+2022,267,Bellarine,"CARDILINI, Adam",AJP,Other,1088.0,2.31
+2022,267,Bellarine,"FENTON, Sarah",IND,Independent,2158.0,4.58
+2022,267,Bellarine,"GRIGAU, Donnie",LIB,Coalition,15617.0,33.12
+2022,267,Bellarine,"MANUELL, Guy",FF,Other,1033.0,2.19
+2022,267,Bellarine,"MARCHANT, Alison",ALP,Labor,20103.0,42.63
+2022,267,Bellarine,"MUSE, Kylee",FPV,Other,458.0,0.97
+2022,267,Bellarine,"RITCHIE, Brett Anthony",DHJP,Other,770.0,1.63
+2022,267,Bellarine,"SEMMENS, Rachel",GRN,Greens,5537.0,11.74
+2022,267,Bellarine,"TAYLOR, Brendan",AVP,Other,389.0,0.82
+2022,268,Benambra,"BRADY, Luke",GRN,Greens,1592.0,3.87
+2022,268,Benambra,"FUERY, Mike",AJP,Other,1170.0,2.84
+2022,268,Benambra,"HAWKINS, Jacqui",IND,Independent,13038.0,31.7
+2022,268,Benambra,"O'BRIEN, Adrian James",FPV,Other,683.0,1.66
+2022,268,Benambra,"ROSSITER, Dean",LDP,Other,804.0,1.95
+2022,268,Benambra,"STRATTON, Janelle",FF,Other,815.0,1.98
+2022,268,Benambra,"TAIT, Mark",ALP,Labor,5375.0,13.07
+2022,268,Benambra,"TILLEY, Bill",LIB,Coalition,17658.0,42.93
+2022,269,Bendigo East,"ALLAN, Jacinta",ALP,Labor,22010.0,48.3
+2022,269,Bendigo East,"KEETELAAR, Evelyn",FF,Other,1362.0,2.99
+2022,269,Bendigo East,"LAURIE, James",IND,Independent,1603.0,3.52
+2022,269,Bendigo East,"McLELLAND-HOWE, Vyonne",AJP,Other,1574.0,3.45
+2022,269,Bendigo East,"MIHAIL, Ben",ON,One Nation,2597.0,5.7
+2022,269,Bendigo East,"SCHADE, Darin",LIB,Coalition,12478.0,27.38
+2022,269,Bendigo East,"TOLHURST, Michael James",GRN,Greens,3944.0,8.66
+2022,270,Bendigo West,"BANSEMER, Matt",IND,Independent,979.0,2.43
+2022,270,Bendigo West,"EDWARDS, Maree",ALP,Labor,18704.0,46.47
+2022,270,Bendigo West,"MAXWELL, Victoria",AJP,Other,1040.0,2.58
+2022,270,Bendigo West,"NUSKE, Marilyn",IND,Independent,349.0,0.87
+2022,270,Bendigo West,"PRICE, Ken",LIB,Coalition,10057.0,24.99
+2022,270,Bendigo West,"SEARLE, James",GRN,Greens,4634.0,11.51
+2022,270,Bendigo West,"SERPELL, Steve",FF,Other,1704.0,4.23
+2022,270,Bendigo West,"TAYLOR, Wayne",LCV,Other,2175.0,5.4
+2022,270,Bendigo West,"WOOLLEY, Richard James",FPV,Other,606.0,1.51
+2022,271,Bentleigh,"GALLI-MCROSTIE, Alana",GRN,Greens,4845.0,10.74
+2022,271,Bentleigh,"GNIESLAW, Simon",IND,Independent,789.0,1.75
+2022,271,Bentleigh,"HARRIS, David",AJP,Other,1098.0,2.43
+2022,271,Bentleigh,"RYAN, Paul",FF,Other,1331.0,2.95
+2022,271,Bentleigh,"STAIKOS, Nick",ALP,Labor,20656.0,45.78
+2022,271,Bentleigh,"TAYLOR-HAYNES, Debbie",LIB,Coalition,16401.0,36.35
+2022,272,Berwick,"BATTIN, Brad",LIB,Coalition,20031.0,45.23
+2022,272,Berwick,"DOLHEGUY, Katherine",AJP,Other,1029.0,2.32
+2022,272,Berwick,"HAUPT, Kerry",FPV,Other,1570.0,3.54
+2022,272,Berwick,"PERRY, Hayley",GRN,Greens,4297.0,9.7
+2022,272,Berwick,"van der HORST, Joel",FF,Other,1488.0,3.36
+2022,272,Berwick,"ZAVEER, Malik",ALP,Labor,15874.0,35.84
+2022,273,Box Hill,"DEAN, Paul",DLP,Other,1083.0,2.44
+2022,273,Box Hill,"FOLLONI, Sebastian",AJP,Other,824.0,1.86
+2022,273,Box Hill,"HAMER, Paul",ALP,Labor,18340.0,41.35
+2022,273,Box Hill,"LISTON, Cameron",IND,Independent,435.0,0.98
+2022,273,Box Hill,"ONG, Gary",FF,Other,809.0,1.82
+2022,273,Box Hill,"RIERA, Alicia",FPV,Other,541.0,1.22
+2022,273,Box Hill,"SHAN, Joanne",GRN,Greens,6267.0,14.13
+2022,273,Box Hill,"TSENG, Wayne",IND,Independent,464.0,1.05
+2022,273,Box Hill,"WERNER, Nicole Ta-Ei",LIB,Coalition,15593.0,35.15
+2022,274,Brighton,"CASLEY, John Tiger",IND,Independent,251.0,0.61
+2022,274,Brighton,"CRAWFORD, Louise",ALP,Labor,10164.0,24.67
+2022,274,Brighton,"DEKIERE, Sarah",GRN,Greens,5680.0,13.79
+2022,274,Brighton,"FREDERICO, Felicity",IND,Independent,3749.0,9.1
+2022,274,Brighton,"GIBSON, Sally",IND,Independent,941.0,2.28
+2022,274,Brighton,"NEWBURY, James",LIB,Coalition,18791.0,45.61
+2022,274,Brighton,"SCIOLA, Nick",FF,Other,558.0,1.35
+2022,274,Brighton,"TIMMS, Allan L.",IND,Independent,211.0,0.51
+2022,274,Brighton,"WALKER, Alicia",AJP,Other,851.0,2.07
+2022,275,Broadmeadows,"AGUILUS, Joe",GRN,Greens,2908.0,8.36
+2022,275,Broadmeadows,"DUZOVA, Baris",LIB,Coalition,8044.0,23.13
+2022,275,Broadmeadows,"ELMUSTAPHA, Mohamad",IND,Independent,1316.0,3.78
+2022,275,Broadmeadows,"FEILD, Candace",AJP,Other,1030.0,2.96
+2022,275,Broadmeadows,"HASSAN, Omar",VS,Other,2795.0,8.04
+2022,275,Broadmeadows,"HUYBREGTS, Arie",IND,Independent,362.0,1.04
+2022,275,Broadmeadows,"MATTHEWS-WARD, Kathleen",ALP,Labor,15899.0,45.71
+2022,275,Broadmeadows,"SUTTER, Ben",RSN,Other,815.0,2.34
+2022,275,Broadmeadows,"TAM, Bienne",FF,Other,1611.0,4.63
+2022,276,Brunswick,"EVANS, Shea",RSN,Other,1933.0,4.45
+2022,276,Brunswick,"HELOU, Anthony",IND,Independent,551.0,1.27
+2022,276,Brunswick,"JIMENEZ, Nahui",VS,Other,3506.0,8.07
+2022,276,Brunswick,"LAMARCHE-BEAUCHESNE, Rachel",AJP,Other,699.0,1.61
+2022,276,Brunswick,"NGUYEN, Minh Quan",LIB,Coalition,4723.0,10.87
+2022,276,Brunswick,"READ, Tim",GRN,Greens,18959.0,43.64
+2022,276,Brunswick,"SHAKER, Lilian Sabry",FF,Other,529.0,1.22
+2022,276,Brunswick,"TAYLOR, Kenneth Charles",IND,Independent,153.0,0.35
+2022,276,Brunswick,"WILLIAMS, Mike",ALP,Labor,12392.0,28.52
+2022,277,Bulleen,"GUY, Matthew",LIB,Coalition,20645.0,48.06
+2022,277,Bulleen,"JAFARI, Elnaz",AJP,Other,867.0,2.02
+2022,277,Bulleen,"PATRIKIOS, Voula",FPV,Other,1172.0,2.73
+2022,277,Bulleen,"ROGERS, Ian",ALP,Labor,14052.0,32.71
+2022,277,Bulleen,"SABHLOK, Sanjeev",IND,Independent,419.0,0.98
+2022,277,Bulleen,"STAFFORD, Kellie",GRN,Greens,4576.0,10.65
+2022,277,Bulleen,"STOKES, Jason",FF,Other,1014.0,2.36
+2022,277,Bulleen,"VINCENT, David",IND,Independent,214.0,0.5
+2022,278,Bundoora,"BROOKS, Colin",ALP,Labor,19288.0,47.82
+2022,278,Bundoora,"HOLGATE, Bella",AJP,Other,1231.0,3.05
+2022,278,Bundoora,"JONES, Ethan",FF,Other,1294.0,3.21
+2022,278,Bundoora,"KOELMEYER, Eric",IND,Independent,408.0,1.01
+2022,278,Bundoora,"LU, Andrew",FPV,Other,1637.0,4.06
+2022,278,Bundoora,"O'BRIEN, Julie",GRN,Greens,5311.0,13.17
+2022,278,Bundoora,"TOMAR, Sahil",LIB,Coalition,11167.0,27.68
+2022,279,Carrum,"BUCHANAN, Bec",LIB,Coalition,13141.0,30.35
+2022,279,Carrum,"CAMERON, Jeremy",FF,Other,1354.0,3.13
+2022,279,Carrum,"EREVNIDIS, Georgia",FPV,Other,1750.0,4.04
+2022,279,Carrum,"KILKENNY, Sonya",ALP,Labor,21586.0,49.85
+2022,279,Carrum,"LILLICO, Jayde",GRN,Greens,3282.0,7.58
+2022,279,Carrum,"MACGREGOR OWEN, Taylor",AJP,Other,1201.0,2.77
+2022,279,Carrum,"WILLIS, Damian",IND,Independent,986.0,2.28
+2022,280,Caulfield,"ABELMAN, Michael",LDP,Other,739.0,1.82
+2022,280,Caulfield,"EDWELL, Lynne",FF,Other,557.0,1.37
+2022,280,Caulfield,"HAREL, Lior",ALP,Labor,11301.0,27.78
+2022,280,Caulfield,"IAMPOLSKI, Rachel",GRN,Greens,6447.0,15.85
+2022,280,Caulfield,"KALTMANN, Nomi",IND,Independent,2643.0,6.5
+2022,280,Caulfield,"MYERSON, Asher",AJP,Other,908.0,2.23
+2022,280,Caulfield,"SOUTHWICK, David",LIB,Coalition,18088.0,44.46
+2022,281,Clarinda,"HASTINGS, Karen",FF,Other,1215.0,3.0
+2022,281,Clarinda,"LITCHFIELD, Sue",AJP,Other,1005.0,2.48
+2022,281,Clarinda,"MOFFETT, Jessamine",GRN,Greens,3227.0,7.96
+2022,281,Clarinda,"RICHARDSON, Anthony",LIB,Coalition,11593.0,28.58
+2022,281,Clarinda,"TAK, Meng Heang",ALP,Labor,18441.0,45.46
+2022,281,Clarinda,"VO, Hung",IND,Independent,1122.0,2.77
+2022,281,Clarinda,"WHITE, Caroline",IND,Independent,3167.0,7.81
+2022,281,Clarinda,"WOLFE, Steve",FPV,Other,794.0,1.96
+2022,282,Cranbourne,"BRENNAN, Gwynne",AJP,Other,1006.0,2.46
+2022,282,Cranbourne,"HANSEN, Gerardine Frances",FPV,Other,1790.0,4.38
+2022,282,Cranbourne,"HARVEY, Bradley",FF,Other,2249.0,5.51
+2022,282,Cranbourne,"NORTON, Chris",DLP,Other,2044.0,5.01
+2022,282,Cranbourne,"PHILPOTT, Peter Bernard",DHJP,Other,1126.0,2.76
+2022,282,Cranbourne,"RAGUPATHY, Ravi",IND,Independent,242.0,0.59
+2022,282,Cranbourne,"RICHARDS, Pauline",ALP,Labor,18853.0,46.18
+2022,282,Cranbourne,"SINGH, Jagdeep",LIB,Coalition,11230.0,27.51
+2022,282,Cranbourne,"VEMPATI, Kiran",GRN,Greens,2282.0,5.59
+2022,283,Croydon,"de WIT, Sophia",DLP,Other,1978.0,4.33
+2022,283,Croydon,"GRASSO, Sorina",ALP,Labor,15564.0,34.1
+2022,283,Croydon,"HODGETT, David",LIB,Coalition,19605.0,42.96
+2022,283,Croydon,"McDONALD-ECKERSALL, Harley",AJP,Other,1501.0,3.29
+2022,283,Croydon,"NEBAUER, Dan",FF,Other,2051.0,4.49
+2022,283,Croydon,"POWELL, Brendan",GRN,Greens,4940.0,10.82
+2022,284,Dandenong,"BROADLEY, Karen",LIB,Coalition,8475.0,21.45
+2022,284,Dandenong,"HARMSE, Audrey",FF,Other,2719.0,6.88
+2022,284,Dandenong,"KIRWAN, Matthew",GRN,Greens,3215.0,8.14
+2022,284,Dandenong,"KLOP, Andrew",AJP,Other,982.0,2.49
+2022,284,Dandenong,"LEVCHENKO, Anthony",FPV,Other,1478.0,3.74
+2022,284,Dandenong,"TURNER, Tham",LDP,Other,961.0,2.43
+2022,284,Dandenong,"WILLIAMS, Gabrielle",ALP,Labor,21677.0,54.87
+2022,285,Eildon,"BOND, Chloe",AJP,Other,1340.0,3.16
+2022,285,Eildon,"CORDNER HUNT, Kammy",IND,Independent,581.0,1.37
+2022,285,Eildon,"JUDD, Jane",ALP,Labor,12284.0,28.97
+2022,285,Eildon,"LACEY, Tim",FF,Other,1437.0,3.39
+2022,285,Eildon,"McLEISH, Cindy",LIB,Coalition,20119.0,47.45
+2022,285,Eildon,"MIKELSONS, Wil",GRN,Greens,4753.0,11.21
+2022,285,Eildon,"RUSIC, Joshua",FPV,Other,1426.0,3.36
+2022,285,Eildon,"THORNTON, Robert",IND,Independent,459.0,1.08
+2022,286,Eltham,"GRIMES, Alex",GRN,Greens,5897.0,13.45
+2022,286,Eltham,"KARIMI, Leila",DLP,Other,710.0,1.62
+2022,286,Eltham,"MARSHALL, Catriona",AJP,Other,995.0,2.27
+2022,286,Eltham,"McCLINTOCK, Jason",LIB,Coalition,15615.0,35.61
+2022,286,Eltham,"STUBLEY, Hugh",FF,Other,1118.0,2.55
+2022,286,Eltham,"WARD, Vicki",ALP,Labor,19509.0,44.5
+2022,287,Essendon,"BARONESSA, Angelo",LIB,Coalition,12331.0,29.45
+2022,287,Essendon,"DADICH, Daniel Nair",VS,Other,1951.0,4.66
+2022,287,Essendon,"HOPE, Nicholas",RSN,Other,1018.0,2.43
+2022,287,Essendon,"MUIR, Margaret",FF,Other,848.0,2.03
+2022,287,Essendon,"PEARSON, Danny",ALP,Labor,17196.0,41.07
+2022,287,Essendon,"PRENTIS, Jared",GRN,Greens,6344.0,15.15
+2022,287,Essendon,"WILLIAMS, Gayle",AJP,Other,1173.0,2.8
+2022,287,Essendon,"WRIGHT, David",FPV,Other,1006.0,2.4
+2022,288,Eureka,"BANWELL, Mark William",IND,Independent,220.0,0.49
+2022,288,Eureka,"GARCIA, Adrian",FF,Other,1233.0,2.73
+2022,288,Eureka,"GIAMPAOLO, Anthony Joseph",FPV,Other,967.0,2.14
+2022,288,Eureka,"McCOLL, Sam",GRN,Greens,4887.0,10.8
+2022,288,Eureka,"MORRISON, Wendy",AJP,Other,1519.0,3.36
+2022,288,Eureka,"RAY, Michael",IND,Independent,666.0,1.47
+2022,288,Eureka,"REID, Nicola",IND,Independent,1083.0,2.39
+2022,288,Eureka,"RICKARD, Tabitha",DLP,Other,1821.0,4.02
+2022,288,Eureka,"SETTLE, Michaela",ALP,Labor,18531.0,40.96
+2022,288,Eureka,"TATCHELL, Paul",LIB,Coalition,14320.0,31.65
+2022,289,Euroa,"BACHELOR, Paul",FF,Other,1494.0,3.54
+2022,289,Euroa,"BENNETT, James",GRN,Greens,2245.0,5.31
+2022,289,Euroa,"CLEELAND, Annabelle",NAT,Coalition,13496.0,31.95
+2022,289,Euroa,"HADDOCK, Elaine",AJP,Other,1170.0,2.77
+2022,289,Euroa,"HEARN, Brad",LIB,Coalition,9227.0,21.84
+2022,289,Euroa,"ROWBOTHAM, Raymond Mark",FPV,Other,1770.0,4.19
+2022,289,Euroa,"TOUGH, Angela",ALP,Labor,12840.0,30.4
+2022,290,Evelyn,"DE FRANCESCO, Nat",IND,Independent,448.0,1.03
+2022,290,Evelyn,"DE FRANCESCO, Rosalie",IND,Independent,366.0,0.84
+2022,290,Evelyn,"DENT, Lorna",ALP,Labor,14277.0,32.7
+2022,290,Evelyn,"DOBSON, Jeanette",FF,Other,2318.0,5.31
+2022,290,Evelyn,"HEALD, Jan",AJP,Other,1819.0,4.17
+2022,290,Evelyn,"HENLEY, Andrew",GRN,Greens,4052.0,9.28
+2022,290,Evelyn,"VALLENCE, Bridget",LIB,Coalition,20385.0,46.68
+2022,291,Footscray,"HALL, Katie",ALP,Labor,17387.0,43.1
+2022,291,Footscray,"JOESIKA, Emete",LIB,Coalition,7214.0,17.88
+2022,291,Footscray,"JORQUERA, Jorge",VS,Other,3769.0,9.34
+2022,291,Footscray,"MANSOURI JAJAEE, Shohre",AJP,Other,989.0,2.45
+2022,291,Footscray,"MUIR, Russell",FF,Other,838.0,2.08
+2022,291,Footscray,"PEREYRA, Elena",GRN,Greens,9045.0,22.42
+2022,291,Footscray,"WILLIAMS, Alan",DLP,Other,1098.0,2.72
+2022,292,Frankston,"ABRAHAM, Chrysten",LDP,Other,1420.0,3.56
+2022,292,Frankston,"BERGWERF, Darren Paul",IND,Independent,844.0,2.11
+2022,292,Frankston,"BROWN, Richard",FF,Other,1083.0,2.71
+2022,292,Frankston,"EDBROOKE, Paul",ALP,Labor,16595.0,41.55
+2022,292,Frankston,"GREEN, Emily",GRN,Greens,5060.0,12.67
+2022,292,Frankston,"JOHNSTON, Elizabeth",AJP,Other,1365.0,3.42
+2022,292,Frankston,"KELSALL, Henry",IND,Independent,369.0,0.92
+2022,292,Frankston,"O'REILLY, Michael",LIB,Coalition,11762.0,29.45
+2022,292,Frankston,"SURIC, Dragan",FPV,Other,1443.0,3.61
+2022,293,Geelong,"BENNETT-HULLIN, James",LIB,Coalition,12194.0,27.24
+2022,293,Geelong,"CARR, Angela",IND,Independent,994.0,2.22
+2022,293,Geelong,"COUZENS, Christine",ALP,Labor,20754.0,46.37
+2022,293,Geelong,"JUHASZ, Stephen",IND,Independent,455.0,1.02
+2022,293,Geelong,"MOTTA, Bob",AJP,Other,1465.0,3.27
+2022,293,Geelong,"PARKER-HILL, Madeleine",FF,Other,2051.0,4.58
+2022,293,Geelong,"SMITH, Aleisha",GRN,Greens,6849.0,15.3
+2022,294,Gippsland East,"BARNES, Ed",FPV,Other,1340.0,3.17
+2022,294,Gippsland East,"BULL, Tim",NAT,Coalition,26737.0,63.34
+2022,294,Gippsland East,"COURT, Sally",AJP,Other,725.0,1.72
+2022,294,Gippsland East,"FECHNER, Carl John",FF,Other,1068.0,2.53
+2022,294,Gippsland East,"LING, Nissa",GRN,Greens,2691.0,6.37
+2022,294,Gippsland East,"MUIR, Ricky",SFF,Other,2460.0,5.83
+2022,294,Gippsland East,"RICHARDSON, Stephen",ALP,Labor,7191.0,17.04
+2022,295,Gippsland South,"ESLER, Clay",IND,Independent,2414.0,5.7
+2022,295,Gippsland South,"FURLONG, Paul",FF,Other,1218.0,2.88
+2022,295,Gippsland South,"JEGES, Helen",AJP,Other,1350.0,3.19
+2022,295,Gippsland South,"NEWNHAM, Angela",FPV,Other,1357.0,3.2
+2022,295,Gippsland South,"O'BRIEN, Danny",NAT,Coalition,22566.0,53.27
+2022,295,Gippsland South,"RYAN, Denise",ALP,Labor,9920.0,23.42
+2022,295,Gippsland South,"TIZIANI-SIMPSON, Jay",GRN,Greens,3538.0,8.35
+2022,296,Glen Waverley,"ANGUS, Neil",LIB,Coalition,17941.0,40.17
+2022,296,Glen Waverley,"HANCE, Maddy",AJP,Other,802.0,1.8
+2022,296,Glen Waverley,"HARRIS, Joyce Maree",FPV,Other,664.0,1.49
+2022,296,Glen Waverley,"HUISMAN, Kristeen",FF,Other,972.0,2.18
+2022,296,Glen Waverley,"MARSH, Scott",DLP,Other,1856.0,4.16
+2022,296,Glen Waverley,"MULLAHY, John",ALP,Labor,18153.0,40.64
+2022,296,Glen Waverley,"PARTRIDGE, Steph",GRN,Greens,4279.0,9.58
+2022,297,Greenvale,"BENGTSSON, Maria",FF,Other,2778.0,7.37
+2022,297,Greenvale,"ERCIYAS, Fatma",IND,Independent,2416.0,6.41
+2022,297,Greenvale,"FURINA, Rosanna",AJP,Other,1295.0,3.44
+2022,297,Greenvale,"GHANI, Usman",LIB,Coalition,9568.0,25.39
+2022,297,Greenvale,"SANTA-ISABEL, Cristina",GRN,Greens,2194.0,5.82
+2022,297,Greenvale,"STYLES, Lauren",FPV,Other,1225.0,3.25
+2022,297,Greenvale,"WALTERS, Iwan",ALP,Labor,15628.0,41.47
+2022,297,Greenvale,"YOLBULAN, Mutullah Can",VS,Other,2582.0,6.85
+2022,298,Hastings,"BENSON, Janet Felicity",FPV,Other,1235.0,3.0
+2022,298,Hastings,"de WIT, Camille",DLP,Other,833.0,2.02
+2022,298,Hastings,"HUTTON, Briony",LIB,Coalition,16415.0,39.81
+2022,298,Hastings,"JACK, Tyson",AJP,Other,1736.0,4.21
+2022,298,Hastings,"MERCURIO, Paul",ALP,Labor,15361.0,37.26
+2022,298,Hastings,"SABO, Tom",FF,Other,1001.0,2.43
+2022,298,Hastings,"SAUNDERS, Paul",GRN,Greens,4118.0,9.99
+2022,298,Hastings,"WHITEHILL, Robert",IND,Independent,533.0,1.29
+2022,299,Hawthorn,"BELL, Stratton",DLP,Other,354.0,0.8
+2022,299,Hawthorn,"FUHRER, Faith",AJP,Other,660.0,1.49
+2022,299,Hawthorn,"KENNEDY, John",ALP,Labor,9799.0,22.11
+2022,299,Hawthorn,"LOWE, Melissa",IND,Independent,8851.0,19.98
+2022,299,Hawthorn,"PEPPARD, Richard",LDP,Other,583.0,1.32
+2022,299,Hawthorn,"PESUTTO, John",LIB,Coalition,18728.0,42.27
+2022,299,Hawthorn,"SAVAGE, Nick",GRN,Greens,4927.0,11.12
+2022,299,Hawthorn,"TRIANTAFILLIS, Ken",FF,Other,408.0,0.92
+2022,300,Ivanhoe,"BIEBER, Emily",GRN,Greens,7808.0,19.23
+2022,300,Ivanhoe,"CARBINES, Anthony",ALP,Labor,17333.0,42.69
+2022,300,Ivanhoe,"HAYWARD, Sarah",FF,Other,1216.0,3.0
+2022,300,Ivanhoe,"KHOURY, Bernadette",LIB,Coalition,12566.0,30.95
+2022,300,Ivanhoe,"LANGDON, Craig",IND,Independent,739.0,1.82
+2022,300,Ivanhoe,"RISTEVSKI, Sonja",AJP,Other,937.0,2.31
+2022,301,Kalkallo,"FRENCH, Callum John",IND,Independent,299.0,0.75
+2022,301,Kalkallo,"LOWE, Frances",AJP,Other,1466.0,3.67
+2022,301,Kalkallo,"MONSALVE TOBON, Sergio",VS,Other,1938.0,4.85
+2022,301,Kalkallo,"PAREL, Jimmy George",IND,Independent,610.0,1.53
+2022,301,Kalkallo,"SANDHU, Smiley",ND,Other,409.0,1.02
+2022,301,Kalkallo,"SAYER, Das",FF,Other,2457.0,6.15
+2022,301,Kalkallo,"SINGH, Bikram",LIB,Coalition,9154.0,22.9
+2022,301,Kalkallo,"SPENCE, Ros",ALP,Labor,21531.0,53.85
+2022,301,Kalkallo,"UL MURTAZA, Muhammad Nisar",GRN,Greens,2116.0,5.29
+2022,302,Kew,"CARTER, Jackie",GRN,Greens,3612.0,8.29
+2022,302,Kew,"DAVIS, Finlay",IND,Independent,158.0,0.36
+2022,302,Kew,"SCHOFIELD, Ruby",AJP,Other,507.0,1.16
+2022,302,Kew,"SEELEY, Ann",FF,Other,751.0,1.72
+2022,302,Kew,"SKELTON, Lucy",ALP,Labor,9896.0,22.7
+2022,302,Kew,"SULLIVAN, Kym",IND,Independent,147.0,0.34
+2022,302,Kew,"TORNEY, Sophie",IND,Independent,9200.0,21.1
+2022,302,Kew,"WILSON, Jess",LIB,Coalition,19321.0,44.32
+2022,303,Kororoit,"BAUCH, Joh",IND,Independent,978.0,2.42
+2022,303,Kororoit,"BROWN, Zuzanna",DLP,Other,2517.0,6.23
+2022,303,Kororoit,"CHANDOK, Jaz",ND,Other,623.0,1.54
+2022,303,Kororoit,"CHESTER, Ben",GRN,Greens,2650.0,6.56
+2022,303,Kororoit,"DIVITA, Katherine",AJP,Other,1242.0,3.08
+2022,303,Kororoit,"FLETCHER, John",LIB,Coalition,9801.0,24.28
+2022,303,Kororoit,"GIBSON, Belle",VS,Other,2768.0,6.86
+2022,303,Kororoit,"GRIGOROVITCH, Luba",ALP,Labor,17468.0,43.27
+2022,303,Kororoit,"MILUTINOVIC, Melanie",FF,Other,2326.0,5.76
+2022,304,Lara,"GARDNER, Courtney",GRN,Greens,4473.0,11.32
+2022,304,Lara,"GEORGE, Ella",ALP,Labor,19635.0,49.68
+2022,304,Lara,"HATHWAY, Sarah",IND,Independent,1050.0,2.66
+2022,304,Lara,"KELLY, Peter",AJP,Other,1502.0,3.8
+2022,304,Lara,"KREIN, Ralph",LIB,Coalition,8460.0,21.41
+2022,304,Lara,"PAYNE, Max",LDP,Other,1688.0,4.27
+2022,304,Lara,"RANKINE, Steve",FF,Other,1775.0,4.49
+2022,304,Lara,"TAYLOR, Ash",AVP,Other,938.0,2.37
+2022,305,Laverton,"BAGHERI, Pouya",AJP,Other,694.0,1.87
+2022,305,Laverton,"CONNOLLY, Sarah",ALP,Labor,17026.0,45.85
+2022,305,Laverton,"DURZADA, Braishna",GRN,Greens,3496.0,9.41
+2022,305,Laverton,"FRY, David",FF,Other,1353.0,3.64
+2022,305,Laverton,"PAREDES, Rufo",IND,Independent,355.0,0.96
+2022,305,Laverton,"RAYMOND, Trent",FPV,Other,641.0,1.73
+2022,305,Laverton,"REDDY, Raja",LIB,Coalition,8233.0,22.17
+2022,305,Laverton,"ROBERTSON, Catherine",VS,Other,2206.0,5.94
+2022,305,Laverton,"SONI, Gurneet",ND,Other,1082.0,2.91
+2022,305,Laverton,"WIRTH, Michael",DLP,Other,2051.0,5.52
+2022,306,Lowan,"COLEMAN, Robert",FF,Other,1573.0,3.63
+2022,306,Lowan,"ETHERTON, Richard",AVP,Other,1710.0,3.95
+2022,306,Lowan,"KEALY, Emma",NAT,Coalition,25482.0,58.85
+2022,306,Lowan,"LANE, Richard",GRN,Greens,2575.0,5.95
+2022,306,Lowan,"MEAD, Amanda",IND,Independent,2384.0,5.51
+2022,306,Lowan,"MONAGHAN, Mick",ALP,Labor,8554.0,19.76
+2022,306,Lowan,"RAMSAY, Tamasin",AJP,Other,1019.0,2.35
+2022,307,Macedon,"BARTON, Huntly",IND,Independent,2250.0,5.41
+2022,307,Macedon,"BERGMANN, Iris",AJP,Other,1356.0,3.26
+2022,307,Macedon,"BONANNO, Dominic",LIB,Coalition,12463.0,29.97
+2022,307,Macedon,"EVEZARD, Amanda",ON,One Nation,1511.0,3.63
+2022,307,Macedon,"McCORMACK, Chris",FF,Other,791.0,1.9
+2022,307,Macedon,"McRAE McLEOD, Marley",GRN,Greens,5214.0,12.54
+2022,307,Macedon,"SEDGMAN, Kerryn P.",FPV,Other,770.0,1.85
+2022,307,Macedon,"THOMAS, Mary-Anne",ALP,Labor,17234.0,41.44
+2022,308,Malvern,"FULLER, Mitchell",GRN,Greens,6390.0,15.66
+2022,308,Malvern,"NATALE, Darren",ALP,Labor,10686.0,26.19
+2022,308,Malvern,"NATOLI, Amelia",AJP,Other,1005.0,2.46
+2022,308,Malvern,"O'BRIEN, Michael",LIB,Coalition,21438.0,52.54
+2022,308,Malvern,"SCHMIDT, Judy",FF,Other,639.0,1.57
+2022,308,Malvern,"STEFANOPOULOS, Steve",IND,Independent,643.0,1.58
+2022,309,Melbourne,"AL-SAIMARY, Laylah",IND,Independent,428.0,1.01
+2022,309,Melbourne,"BANGAAR, Rabin",AJP,Other,701.0,1.65
+2022,309,Melbourne,"BOLGER, Colleen",VS,Other,2323.0,5.46
+2022,309,Melbourne,"FOXWORTHY, Nicola",RSN,Other,1601.0,3.77
+2022,309,Melbourne,"JANSON, Michael",FF,Other,535.0,1.26
+2022,309,Melbourne,"PALACKALODY, George",LIB,Coalition,7522.0,17.69
+2022,309,Melbourne,"SANDELL, Ellen",GRN,Greens,15855.0,37.29
+2022,309,Melbourne,"SMITH, Steven J.",FPV,Other,521.0,1.23
+2022,309,Melbourne,"THISTLETON, Rebecca",ALP,Labor,13033.0,30.65
+2022,310,Melton,"ADIN-JAMES, Fiona",AJP,Other,743.0,1.98
+2022,310,Melton,"ALP, Ashley",DLP,Other,1629.0,4.33
+2022,310,Melton,"BINGHAM, Jarrod James",IND,Independent,2186.0,5.81
+2022,310,Melton,"BIRCHALL, Ian",IND,Independent,3403.0,9.05
+2022,310,Melton,"BLACKBORROW, Paul",SFF,Other,1682.0,4.47
+2022,310,Melton,"BRUNT, Richard",FF,Other,946.0,2.51
+2022,310,Melton,"CIAPPARA, Lucienne",HAP,Other,219.0,0.58
+2022,310,Melton,"DOBRAN, Tony",FPV,Other,717.0,1.91
+2022,310,Melton,"DONALD, Samantha Jane",DHJP,Other,663.0,1.76
+2022,310,Melton,"KAUR, Jasleen",ND,Other,242.0,0.64
+2022,310,Melton,"McGHIE, Steve",ALP,Labor,14193.0,37.73
+2022,310,Melton,"MORRIS, Praise",GRN,Greens,1711.0,4.55
+2022,310,Melton,"PERERA, Jason Spencer",IND,Independent,130.0,0.35
+2022,310,Melton,"WATT, Graham",LIB,Coalition,9155.0,24.34
+2022,311,Mildura,"BENHAM, Jade",NAT,Coalition,9868.0,25.87
+2022,311,Mildura,"BROUGHAM, Philippe John",FPV,Other,416.0,1.09
+2022,311,Mildura,"BRYMER, Sonia",IND,Independent,1080.0,2.83
+2022,311,Mildura,"CLEMENTS, Katie",GRN,Greens,894.0,2.34
+2022,311,Mildura,"CUPPER, Ali",IND,Independent,12913.0,33.86
+2022,311,Mildura,"MATHESON, Paul",LIB,Coalition,7291.0,19.12
+2022,311,Mildura,"MILNE, Glenn",IND,Independent,1716.0,4.5
+2022,311,Mildura,"SHARPE, Felicity",DLP,Other,586.0,1.54
+2022,311,Mildura,"STRATTON, Brad",FF,Other,560.0,1.47
+2022,311,Mildura,"ZAYN, Angylina",AJP,Other,333.0,0.87
+2022,311,Mildura,"ZIGOURAS, Stella",ALP,Labor,2483.0,6.51
+2022,312,Mill Park,"ANDERSON, Craig",FF,Other,1891.0,5.0
+2022,312,Mill Park,"D'AMBROSIO, Lily",ALP,Labor,18857.0,49.89
+2022,312,Mill Park,"FILIPPOPOULOS, Andrew",FPV,Other,2659.0,7.03
+2022,312,Mill Park,"KEARNEY, Chris",GRN,Greens,2761.0,7.3
+2022,312,Mill Park,"SIMONS, Marcia",AJP,Other,1833.0,4.85
+2022,312,Mill Park,"YAP, Paige",LIB,Coalition,9797.0,25.92
+2022,313,Monbulk,"BARNES, Veronica",FPV,Other,910.0,2.18
+2022,313,Monbulk,"COLE, Craig",IND,Independent,2069.0,4.95
+2022,313,Monbulk,"DE MARTINO, Daniela",ALP,Labor,15071.0,36.06
+2022,313,Monbulk,"FOLLONI, Leah",AJP,Other,1739.0,4.16
+2022,313,Monbulk,"HIGGINS, David",FF,Other,1197.0,2.86
+2022,313,Monbulk,"ORMSBY, Michael",GRN,Greens,6255.0,14.97
+2022,313,Monbulk,"SKELTON, Johanna",IND,Independent,2229.0,5.33
+2022,313,Monbulk,"WARD, Gareth",LIB,Coalition,12327.0,29.49
+2022,314,Mordialloc,"ALBRECHT, Deborah",FPV,Other,955.0,2.17
+2022,314,Mordialloc,"LESSA, Daniel",GRN,Greens,4526.0,10.27
+2022,314,Mordialloc,"LUM, Patrick",FF,Other,887.0,2.01
+2022,314,Mordialloc,"O'DONNELL, Sarah",IND,Independent,3240.0,7.35
+2022,314,Mordialloc,"PEASE, Phillip",LIB,Coalition,13829.0,31.39
+2022,314,Mordialloc,"REID, Phil",IND,Independent,154.0,0.35
+2022,314,Mordialloc,"RICHARDSON, Tim",ALP,Labor,19398.0,44.03
+2022,314,Mordialloc,"VO, Chi",AJP,Other,1070.0,2.43
+2022,315,Mornington,"AGIRTAN, Jane",IND,Independent,641.0,1.52
+2022,315,Mornington,"CREWTHER, Chris",LIB,Coalition,17910.0,42.58
+2022,315,Mornington,"FOWLER, Georgia",ALP,Labor,9246.0,21.98
+2022,315,Mornington,"HAYWARD, Ross",FF,Other,375.0,0.89
+2022,315,Mornington,"LARDNER, Kate",IND,Independent,9432.0,22.42
+2022,315,Mornington,"PETTITT, Paul",FPV,Other,1041.0,2.47
+2022,315,Mornington,"SCHWEEN, Leonie",AJP,Other,740.0,1.76
+2022,315,Mornington,"SINCLAIR, Harry",GRN,Greens,2677.0,6.36
+2022,316,Morwell,"CAMERON, Martin",NAT,Coalition,9902.0,22.89
+2022,316,Morwell,"CLARKE, Brendan",FF,Other,749.0,1.73
+2022,316,Morwell,"GIBSON, Sharon",IND,Independent,2515.0,5.81
+2022,316,Morwell,"HARRIMAN, Dale",LIB,Coalition,6710.0,15.51
+2022,316,Morwell,"HICKEN, Allan",ON,One Nation,2648.0,6.12
+2022,316,Morwell,"HINE, Rochelle",GRN,Greens,1830.0,4.23
+2022,316,Morwell,"LUND, Tracie",IND,Independent,1206.0,2.79
+2022,316,Morwell,"MAIDANA, Alex",FPV,Other,900.0,2.08
+2022,316,Morwell,"MAXFIELD, Kate",ALP,Labor,13601.0,31.44
+2022,316,Morwell,"McAULIFFE, Jessica",AJP,Other,687.0,1.59
+2022,316,Morwell,"PROCTOR, Lisa",IND,Independent,469.0,1.08
+2022,316,Morwell,"SNELLING, David",SFF,Other,2044.0,4.72
+2022,317,Mulgrave,"ANDREWS, Daniel",ALP,Labor,19365.0,51.0
+2022,317,Mulgrave,"COOK, Ian",IND,Independent,6838.0,18.01
+2022,317,Mulgrave,"FOREMAN, Jane",FF,Other,749.0,1.97
+2022,317,Mulgrave,"ISMA, Ezra J. D.",IND,Independent,92.0,0.24
+2022,317,Mulgrave,"KING, Andrew",IND,Independent,173.0,0.46
+2022,317,Mulgrave,"LEE, Howard",IND,Independent,120.0,0.32
+2022,317,Mulgrave,"LIM, Robert",GRN,Greens,1930.0,5.08
+2022,317,Mulgrave,"McLINDON, Aidan",FPV,Other,824.0,2.17
+2022,317,Mulgrave,"MOODY, Anne",IND,Independent,146.0,0.38
+2022,317,Mulgrave,"MOULD, David",AJP,Other,419.0,1.1
+2022,317,Mulgrave,"PIASTRINO, Michael",LIB,Coalition,6528.0,17.19
+2022,317,Mulgrave,"THEODOSSOPOULOU, Fotini",IND,Independent,305.0,0.8
+2022,317,Mulgrave,"TOSCANO, Joseph",IND,Independent,155.0,0.41
+2022,317,Mulgrave,"WOOD, Maree",DLP,Other,327.0,0.86
+2022,318,Murray Plains,"BISH, Katia",FPV,Other,1752.0,4.36
+2022,318,Murray Plains,"BROWNSTEIN, John",GRN,Greens,1560.0,3.88
+2022,318,Murray Plains,"HURRELL, Damien",ALP,Labor,7543.0,18.77
+2022,318,Murray Plains,"LEUNG, Glenys",AJP,Other,908.0,2.26
+2022,318,Murray Plains,"MacPHERSON, Cameron",FF,Other,2575.0,6.41
+2022,318,Murray Plains,"OTTO, Andrea",IND,Independent,1022.0,2.54
+2022,318,Murray Plains,"WALSH, Peter",NAT,Coalition,24831.0,61.78
+2022,319,Narre Warren North,"CAPON, Stephen",IND,Independent,906.0,2.19
+2022,319,Narre Warren North,"DRAGAN, Timothy",LIB,Coalition,11291.0,27.29
+2022,319,Narre Warren North,"ELKINS, Christine",FF,Other,1530.0,3.7
+2022,319,Narre Warren North,"GARDNER, Sheree",AJP,Other,978.0,2.36
+2022,319,Narre Warren North,"MATULEC, Stephen",LDP,Other,1325.0,3.2
+2022,319,Narre Warren North,"McLEAN, Laura",GRN,Greens,2809.0,6.79
+2022,319,Narre Warren North,"PARKER, Craig",FPV,Other,1218.0,2.94
+2022,319,Narre Warren North,"RUYTER, Monique",SFF,Other,772.0,1.87
+2022,319,Narre Warren North,"WILSON, Belinda",ALP,Labor,19350.0,46.77
+2022,319,Narre Warren North,"ZMEGAC, Andrew",DLP,Other,1191.0,2.88
+2022,320,Narre Warren South,"BAKER-PEARCE, Tylere",IND,Independent,290.0,0.68
+2022,320,Narre Warren South,"GALLAGHER, Michael",AJP,Other,1048.0,2.45
+2022,320,Narre Warren South,"HANSEN, Geoff",FPV,Other,2136.0,4.98
+2022,320,Narre Warren South,"HARVEY, Jacqueline",FF,Other,2495.0,5.82
+2022,320,Narre Warren South,"MAAS, Gary",ALP,Labor,20562.0,47.98
+2022,320,Narre Warren South,"MOORE, Susanna",GRN,Greens,2836.0,6.62
+2022,320,Narre Warren South,"SAMUEL, Annette",LIB,Coalition,12280.0,28.65
+2022,320,Narre Warren South,"SKROBO, Christine",LDP,Other,1212.0,2.83
+2022,321,Nepean,"AINSLIE, Charelle",IND,Independent,449.0,1.1
+2022,321,Nepean,"ANGER, Steve",IND,Independent,91.0,0.22
+2022,321,Nepean,"BRAYNE, Chris",ALP,Labor,13308.0,32.64
+2022,321,Nepean,"DIJKMAN, Janny",FF,Other,638.0,1.57
+2022,321,Nepean,"ENGELANDER, Pamela",AJP,Other,720.0,1.77
+2022,321,Nepean,"GLEIXNER, Esther",GRN,Greens,3576.0,8.77
+2022,321,Nepean,"GROTH, Sam",LIB,Coalition,19614.0,48.11
+2022,321,Nepean,"LEINE, Hank",FPV,Other,980.0,2.4
+2022,321,Nepean,"MILLER, Jay",CPP,Other,526.0,1.29
+2022,321,Nepean,"SKRUZNY, Cynthia",DLP,Other,369.0,0.91
+2022,321,Nepean,"WOOLCOCK, Elizabeth",IND,Independent,495.0,1.21
+2022,322,Niddrie,"CARROLL, Ben",ALP,Labor,18567.0,43.95
+2022,322,Niddrie,"GARCIA, Joanne",FF,Other,1096.0,2.59
+2022,322,Niddrie,"GRAMMENOS, Georgia",ND,Other,269.0,0.64
+2022,322,Niddrie,"KRUSE, Holly",DLP,Other,1172.0,2.77
+2022,322,Niddrie,"MAUGERI, Frank",FPV,Other,1899.0,4.5
+2022,322,Niddrie,"McGINNESS, Declan",GRN,Greens,3117.0,7.38
+2022,322,Niddrie,"MEILAK, Shannon",AJP,Other,812.0,1.92
+2022,322,Niddrie,"REICH, Brad",VS,Other,966.0,2.29
+2022,322,Niddrie,"YOUHANA, Alan",LIB,Coalition,14344.0,33.96
+2022,323,Northcote,"ASHTON, Kathrine",FF,Other,408.0,0.96
+2022,323,Northcote,"CAVE, Anthony",LDP,Other,530.0,1.24
+2022,323,Northcote,"CLARKE, April",RSN,Other,1539.0,3.61
+2022,323,Northcote,"GOME, Campbell",GRN,Greens,12797.0,30.01
+2022,323,Northcote,"LARKIN, Kath",VS,Other,2776.0,6.51
+2022,323,Northcote,"NTOUNI, Anastacia",FPV,Other,729.0,1.71
+2022,323,Northcote,"OSECKAS, Tim",AJP,Other,757.0,1.78
+2022,323,Northcote,"THEOPHANOUS, Kat",ALP,Labor,17303.0,40.58
+2022,323,Northcote,"TODHUNTER, Stewart",LIB,Coalition,5205.0,12.21
+2022,323,Northcote,"VERMA, Ashish",IND,Independent,80.0,0.19
+2022,323,Northcote,"WHITEHEAD, Adrian",IND,Independent,518.0,1.21
+2022,324,Oakleigh,"DIMOPOULOS, Steve",ALP,Labor,19778.0,45.04
+2022,324,Oakleigh,"FABB, Loraine",AJP,Other,1014.0,2.31
+2022,324,Oakleigh,"GRIVOKOSTOPOULOS, Jim",LIB,Coalition,12848.0,29.26
+2022,324,Oakleigh,"HSIEH, Hsiang-Han",GRN,Greens,7278.0,16.57
+2022,324,Oakleigh,"JACOBS, Anthony Charles",FPV,Other,770.0,1.75
+2022,324,Oakleigh,"KIOUPELIS, Parashos",IND,Independent,234.0,0.53
+2022,324,Oakleigh,"MURPHY, Dominique",IND,Independent,1084.0,2.47
+2022,324,Oakleigh,"SOK, Edward",FF,Other,904.0,2.06
+2022,325,Ovens Valley,"BUGGE, Mark",FPV,Other,1932.0,4.78
+2022,325,Ovens Valley,"FIDGE, Julian",LDP,Other,2995.0,7.42
+2022,325,Ovens Valley,"KROMAR, Zoe",GRN,Greens,3625.0,8.97
+2022,325,Ovens Valley,"LESCHEN, Zuvele",ALP,Labor,8369.0,20.72
+2022,325,Ovens Valley,"McCURDY, Tim",NAT,Coalition,21057.0,52.13
+2022,325,Ovens Valley,"SLATER, Aisha",AJP,Other,1009.0,2.5
+2022,325,Ovens Valley,"WISE, Anna",FF,Other,1403.0,3.47
+2022,326,Pakenham,"CLARKE, Sammi",FPV,Other,956.0,2.46
+2022,326,Pakenham,"FARRELLY, David",LIB,Coalition,12605.0,32.43
+2022,326,Pakenham,"GORE, Christopher",FF,Other,1218.0,3.13
+2022,326,Pakenham,"MAIBAUM, Michelle",GRN,Greens,2571.0,6.61
+2022,326,Pakenham,"OWEN, Brett",IND,Independent,3157.0,8.12
+2022,326,Pakenham,"PLEDGER-FIRTH, Hannah",AJP,Other,978.0,2.52
+2022,326,Pakenham,"SAGOO, Rajvir Singh",IND,Independent,234.0,0.6
+2022,326,Pakenham,"SARKESHIK, Sarasadat",DLP,Other,666.0,1.71
+2022,326,Pakenham,"SILADJI, Angela",ON,One Nation,1321.0,3.4
+2022,326,Pakenham,"SMITH, Elissa",LCV,Other,2010.0,5.17
+2022,326,Pakenham,"VULIN, Emma",ALP,Labor,13151.0,33.84
+2022,327,Pascoe Vale,"ADAMS, Elizabeth",AJP,Other,889.0,2.21
+2022,327,Pascoe Vale,"BOLTON, Sue",IND,Independent,1689.0,4.19
+2022,327,Pascoe Vale,"CIANFLONE, Anthony",ALP,Labor,15611.0,38.76
+2022,327,Pascoe Vale,"CIMBARO, Richard",FF,Other,1080.0,2.68
+2022,327,Pascoe Vale,"GLOVER, Margee",RSN,Other,1281.0,3.18
+2022,327,Pascoe Vale,"HAH, Madaleine",VS,Other,2228.0,5.53
+2022,327,Pascoe Vale,"PANOPOULOS, Angelica",GRN,Greens,9034.0,22.43
+2022,327,Pascoe Vale,"WRIGHT, Tom",LIB,Coalition,8461.0,21.01
+2022,328,Point Cook,"ABDULOVSKI, Adrian",FPV,Other,571.0,1.46
+2022,328,Point Cook,"BEECH, Terri",AJP,Other,804.0,2.06
+2022,328,Point Cook,"CHAUDHARY, Rakhi P.",ND,Other,358.0,0.92
+2022,328,Point Cook,"CRONKWRIGHT, Carolyn",FF,Other,1496.0,3.83
+2022,328,Point Cook,"GARRA, Joe",IND,Independent,2712.0,6.94
+2022,328,Point Cook,"GATTI, Lisa Jane",TMP,Other,245.0,0.63
+2022,328,Point Cook,"GRIMLEY, Scott",DHJP,Other,514.0,1.31
+2022,328,Point Cook,"HAMMAN, Daniel",DLP,Other,1369.0,3.5
+2022,328,Point Cook,"HILAKARI, Mathew",ALP,Labor,15657.0,40.04
+2022,328,Point Cook,"KHAN, Shamsher",GRN,Greens,2657.0,6.8
+2022,328,Point Cook,"LAW, Emma",HAP,Other,383.0,0.98
+2022,328,Point Cook,"McAULAY, Alex",VS,Other,1399.0,3.58
+2022,328,Point Cook,"NEWHOUSE, Angela",LIB,Coalition,9651.0,24.68
+2022,328,Point Cook,"SAWANT, Shwetali",IND,Independent,469.0,1.2
+2022,328,Point Cook,"ZHAO, Larry",IND,Independent,814.0,2.08
+2022,329,Polwarth,"ATCHISON, Elisha",AJP,Other,1101.0,2.39
+2022,329,Polwarth,"BORSOS, Denes C.",IND,Independent,2017.0,4.38
+2022,329,Polwarth,"HUNTER, Hollie",FF,Other,1166.0,2.53
+2022,329,Polwarth,"HUSSEIN, Hutch",ALP,Labor,13484.0,29.31
+2022,329,Polwarth,"McALLISTER, Hilary",GRN,Greens,7661.0,16.65
+2022,329,Polwarth,"REMENYI, Joseph Vincent",DHJP,Other,1033.0,2.25
+2022,329,Polwarth,"RIORDAN, Richard",LIB,Coalition,19540.0,42.48
+2022,330,Prahran,"CHAU, Wesa",ALP,Labor,10421.0,26.56
+2022,330,Prahran,"EMILSEN, Ronald",FF,Other,626.0,1.6
+2022,330,Prahran,"HIBBINS, Sam",GRN,Greens,14286.0,36.4
+2022,330,Prahran,"LE HURAY, Alice",AJP,Other,1263.0,3.22
+2022,330,Prahran,"LUCAS, Matthew",LIB,Coalition,12198.0,31.08
+2022,330,Prahran,"MENADUE, Alan",IND,Independent,449.0,1.14
+2022,331,Preston,"GRECO, Gaetano",IND,Independent,5473.0,13.73
+2022,331,Preston,"LAHIFF-JENKINS, Carmen",RSN,Other,890.0,2.23
+2022,331,Preston,"LAMBERT, Nathan",ALP,Labor,14999.0,37.63
+2022,331,Preston,"MATIAS, Angelique",FPV,Other,1150.0,2.89
+2022,331,Preston,"PALIOURAS, Amanda",LIB,Coalition,6883.0,17.27
+2022,331,Preston,"PATERSON, Patchouli",GRN,Greens,6027.0,15.12
+2022,331,Preston,"PRICE, Steph",VS,Other,2458.0,6.17
+2022,331,Preston,"SANAGHAN, Brian",IND,Independent,270.0,0.68
+2022,331,Preston,"SOLIMAN, Raouf",FF,Other,885.0,2.22
+2022,331,Preston,"UNICOMB, Rachel",AJP,Other,822.0,2.06
+2022,332,Richmond,"COWEN, Jeremy",RSN,Other,1830.0,4.61
+2022,332,Richmond,"DE VIETRI, Gabrielle",GRN,Greens,13771.0,34.66
+2022,332,Richmond,"FREIVERTS, Markus",FF,Other,458.0,1.15
+2022,332,Richmond,"HO, Meca",IND,Independent,417.0,1.05
+2022,332,Richmond,"MOON, Lucas",LIB,Coalition,7456.0,18.77
+2022,332,Richmond,"O'DWYER, Lauren",ALP,Labor,13037.0,32.81
+2022,332,Richmond,"VIGGERS, Lis",AJP,Other,934.0,2.35
+2022,332,Richmond,"WARD, Roz",VS,Other,1828.0,4.6
+2022,333,Ringwood,"FOWLES, Will",ALP,Labor,17851.0,39.02
+2022,333,Ringwood,"GRIFFITH-JONES, Richard",FF,Other,1396.0,3.05
+2022,333,Ringwood,"ROWE, Nick",AJP,Other,1212.0,2.65
+2022,333,Ringwood,"RYAN, Gary",DLP,Other,1684.0,3.68
+2022,333,Ringwood,"SIEMER, Robyn M.",FPV,Other,1038.0,2.27
+2022,333,Ringwood,"STEEN, Reuben",GRN,Greens,7105.0,15.53
+2022,333,Ringwood,"WATSON, Cynthia",LIB,Coalition,15467.0,33.81
+2022,334,Ripon,"GEORGE, Craig",FF,Other,1316.0,3.11
+2022,334,Ripon,"HAYLETT, Martha",ALP,Labor,16321.0,38.55
+2022,334,Ripon,"JAMES, Earl",GRN,Greens,2524.0,5.96
+2022,334,Ripon,"QUINCE, Bernard",IND,Independent,312.0,0.74
+2022,334,Ripon,"RIGG, Wayne",IND,Independent,872.0,2.06
+2022,334,Ripon,"SITTERS, Holly",AJP,Other,1145.0,2.7
+2022,334,Ripon,"SMITH, Luke",SFF,Other,3606.0,8.52
+2022,334,Ripon,"STALEY, Louise",LIB,Coalition,15305.0,36.15
+2022,334,Ripon,"WILSON, Wren Louise",DHJP,Other,940.0,2.22
+2022,335,Rowville,"BURGESS, Stephen",FF,Other,1433.0,3.3
+2022,335,Rowville,"DI CAMILLO, Angelica",GRN,Greens,3055.0,7.04
+2022,335,Rowville,"GLENANE, Diane",AJP,Other,859.0,1.98
+2022,335,Rowville,"SEYMOUR, Nicole",IND,Independent,5231.0,12.06
+2022,335,Rowville,"SMULDERS, Peterine Elizabeth",FPV,Other,908.0,2.09
+2022,335,Rowville,"VERMA, Mannie Kaur",ALP,Labor,14283.0,32.93
+2022,335,Rowville,"WELLS, Kim",LIB,Coalition,17600.0,40.58
+2022,336,Sandringham,"CAMPBELL, Rodney",IND,Independent,115.0,0.28
+2022,336,Sandringham,"CHALMERS, Jill",FF,Other,714.0,1.76
+2022,336,Sandringham,"EPPINGSTALL, Barbara",AJP,Other,976.0,2.41
+2022,336,Sandringham,"MARTIN, Clarke",IND,Independent,2800.0,6.91
+2022,336,Sandringham,"PRESCOTT, Bettina",ALP,Labor,10426.0,25.74
+2022,336,Sandringham,"REGAN, Alysia",GRN,Greens,5949.0,14.68
+2022,336,Sandringham,"ROWSWELL, Brad",LIB,Coalition,18783.0,46.36
+2022,336,Sandringham,"ZMEGAC, Karla",DLP,Other,749.0,1.85
+2022,337,Shepparton,"CHRISTOE, Ian",GRN,Greens,1056.0,2.56
+2022,337,Shepparton,"COWAN, Liam",ALP,Labor,3285.0,7.95
+2022,337,Shepparton,"HAMMER, Cheryl",LIB,Coalition,8491.0,20.56
+2022,337,Shepparton,"McGRATH, Sueie",DLP,Other,882.0,2.14
+2022,337,Shepparton,"O'KEEFFE, Kim",NAT,Coalition,13242.0,32.06
+2022,337,Shepparton,"SHEED, Suzanna",IND,Independent,12146.0,29.41
+2022,337,Shepparton,"TAYLOR, Katherine",AJP,Other,515.0,1.25
+2022,337,Shepparton,"TEASDALE, Diane M.",FPV,Other,807.0,1.95
+2022,337,Shepparton,"WHITE, Alison",FF,Other,877.0,2.12
+2022,338,South Barwon,"ADAMS, Naomi",AJP,Other,1076.0,2.38
+2022,338,South Barwon,"BARRON, Alan",FF,Other,1338.0,2.96
+2022,338,South Barwon,"BATES, Leone",DLP,Other,1099.0,2.43
+2022,338,South Barwon,"CHEESEMAN, Darren",ALP,Labor,19969.0,44.19
+2022,338,South Barwon,"DAWSON-SCOTT, Genevieve Frances",GRN,Greens,5719.0,12.66
+2022,338,South Barwon,"DEAN, Jeynelle Marie",DHJP,Other,891.0,1.97
+2022,338,South Barwon,"KATOS, Andrew",LIB,Coalition,14516.0,32.13
+2022,338,South Barwon,"TOMLINSON, Simone",FPV,Other,576.0,1.27
+2022,339,South-West Coast,"ALTMANN, Carol",IND,Independent,6564.0,14.43
+2022,339,South-West Coast,"ANDERSON, Jacinta",AJP,Other,688.0,1.51
+2022,339,South-West Coast,"BRITNELL, Roma",LIB,Coalition,19517.0,42.9
+2022,339,South-West Coast,"BRUNT, Chris",FF,Other,924.0,2.03
+2022,339,South-West Coast,"CAMPBELL, Thomas",GRN,Greens,2457.0,5.4
+2022,339,South-West Coast,"DOUKAS, Jim",IND,Independent,1865.0,4.1
+2022,339,South-West Coast,"GASTON, Kylie",ALP,Labor,9640.0,21.19
+2022,339,South-West Coast,"GRIMLEY, James Brash",DHJP,Other,488.0,1.07
+2022,339,South-West Coast,"McCLUSKEY, Michael",IND,Independent,616.0,1.35
+2022,339,South-West Coast,"PURCELL, James",IND,Independent,2737.0,6.02
+2022,340,St Albans,"BENTLEY, Joel",GRN,Greens,2416.0,6.76
+2022,340,St Albans,"CARACASSIS, Jason",AJP,Other,782.0,2.19
+2022,340,St Albans,"CULLEN, Kim J.",FPV,Other,874.0,2.45
+2022,340,St Albans,"HOBART, Mark",DLP,Other,2735.0,7.66
+2022,340,St Albans,"KERR, Maria",LIB,Coalition,9066.0,25.38
+2022,340,St Albans,"MANNAN, Zaffer",ND,Other,192.0,0.54
+2022,340,St Albans,"RUDD, Van Thanh",VS,Other,2367.0,6.63
+2022,340,St Albans,"SULEYMAN, Natalie",ALP,Labor,15094.0,42.26
+2022,340,St Albans,"TACHOS, Virginia",IND,Independent,1152.0,3.23
+2022,340,St Albans,"WALTON, Russell",FF,Other,1038.0,2.91
+2022,341,Sunbury,"BAYLISS, Peter",DLP,Other,1317.0,3.49
+2022,341,Sunbury,"BULL, Josh",ALP,Labor,16253.0,43.1
+2022,341,Sunbury,"BURKE, Richard",GRN,Greens,2459.0,6.52
+2022,341,Sunbury,"COTTOM, Simmone",LIB,Coalition,11895.0,31.55
+2022,341,Sunbury,"GALLAGHER, James",VS,Other,1164.0,3.09
+2022,341,Sunbury,"MOHR, Rohanna",AJP,Other,1537.0,4.08
+2022,341,Sunbury,"PACE, Charles",FF,Other,1445.0,3.83
+2022,341,Sunbury,"PATEL, Rushi Vijaykumar",ND,Other,204.0,0.54
+2022,341,Sunbury,"PINCINI, Laurence",IND,Independent,1432.0,3.8
+2022,342,Sydenham,"CHLIHI, Hajar",VS,Other,1977.0,4.53
+2022,342,Sydenham,"CULLIA, Joseph",LIB,Coalition,12661.0,29.0
+2022,342,Sydenham,"HUTCHINS, Natalie",ALP,Labor,18978.0,43.46
+2022,342,Sydenham,"LEUNG, Karina",AJP,Other,1095.0,2.51
+2022,342,Sydenham,"RADOVANI, Jakueline",DLP,Other,1917.0,4.39
+2022,342,Sydenham,"RALPH, Maggie",GRN,Greens,2547.0,5.83
+2022,342,Sydenham,"RAMOS, Alejandro",FPV,Other,1672.0,3.83
+2022,342,Sydenham,"TAWADROS, Marvet",FF,Other,2818.0,6.45
+2022,343,Tarneit,"JEFFREY, Thomas",FF,Other,1977.0,5.07
+2022,343,Tarneit,"MAQSOOD, Erum",FPV,Other,882.0,2.26
+2022,343,Tarneit,"MILLER, Clare",GRN,Greens,2883.0,7.4
+2022,343,Tarneit,"MOINUDDIN, Aijaz",IND,Independent,534.0,1.37
+2022,343,Tarneit,"PATEL, Jaydeep",ND,Other,1176.0,3.02
+2022,343,Tarneit,"RAHN, Maurita",AJP,Other,843.0,2.16
+2022,343,Tarneit,"SINGH, Preet",LIB,Coalition,10438.0,26.78
+2022,343,Tarneit,"URIBE, Claudio",VS,Other,2072.0,5.32
+2022,343,Tarneit,"WIGHT, Dylan",ALP,Labor,18173.0,46.62
+2022,344,Thomastown,"CVETKOVA, Kelly",VS,Other,2873.0,7.67
+2022,344,Thomastown,"HALFPENNY, Bronwyn",ALP,Labor,19396.0,51.76
+2022,344,Thomastown,"LEVENS, Evie",AJP,Other,1076.0,2.87
+2022,344,Thomastown,"McNAMARA, Colleen",FF,Other,2571.0,6.86
+2022,344,Thomastown,"SINAPI, Matt",GRN,Greens,2557.0,6.82
+2022,344,Thomastown,"SINGH, Gurdawar",LIB,Coalition,9003.0,24.02
+2022,345,Warrandyte,"JOSHI, Deepak",GRN,Greens,5283.0,11.72
+2022,345,Warrandyte,"OAKLEY, Naomi",ALP,Labor,14946.0,33.16
+2022,345,Warrandyte,"PILLI, Cynthia",IND,Independent,659.0,1.46
+2022,345,Warrandyte,"RAE, Nicola",AJP,Other,1020.0,2.26
+2022,345,Warrandyte,"SMITH, Ryan",LIB,Coalition,21344.0,47.35
+2022,345,Warrandyte,"VERNAY, Richard",FF,Other,1823.0,4.04
+2022,346,Wendouree,"ADDISON, Juliana",ALP,Labor,20059.0,47.56
+2022,346,Wendouree,"BURNS, Ellen",GRN,Greens,4386.0,10.4
+2022,346,Wendouree,"COLBERT, Dianne",DLP,Other,1509.0,3.58
+2022,346,Wendouree,"ECKEL, Bren",IND,Independent,455.0,1.08
+2022,346,Wendouree,"HARKNESS, Ian",FF,Other,1616.0,3.83
+2022,346,Wendouree,"HILLS, Bryn",AJP,Other,1602.0,3.8
+2022,346,Wendouree,"McINTOSH, Samantha",LIB,Coalition,12548.0,29.75
+2022,347,Werribee,"BARCATTA, Patrizia",IND,Independent,213.0,0.55
+2022,347,Werribee,"BODDEKE, Jack",GRN,Greens,2613.0,6.77
+2022,347,Werribee,"BREAKWELL, Kathryn",DLP,Other,767.0,1.99
+2022,347,Werribee,"COLLINS, Trevor Russell",TMP,Other,360.0,0.93
+2022,347,Werribee,"EMERSON, Matthew",FF,Other,964.0,2.5
+2022,347,Werribee,"HOGAN, Karen",HAP,Other,260.0,0.67
+2022,347,Werribee,"HOPPER, Paul",IND,Independent,2278.0,5.9
+2022,347,Werribee,"KWAN, Heni Cazlynn",IND,Independent,45.0,0.12
+2022,347,Werribee,"MUNRO, Sue",VS,Other,1391.0,3.6
+2022,347,Werribee,"PALLAS, Tim",ALP,Labor,17512.0,45.36
+2022,347,Werribee,"SEGRAVE, Josh",AJP,Other,730.0,1.89
+2022,347,Werribee,"SHAW, Mia",LIB,Coalition,9779.0,25.33
+2022,347,Werribee,"STROTHER, Mark",FPV,Other,663.0,1.72
+2022,347,Werribee,"TANDON, Prashant",ND,Other,319.0,0.83
+2022,347,Werribee,"WICKS, Patricia Anne",DHJP,Other,709.0,1.84
+2022,348,Williamstown,"ANSALONE, Alexander",FPV,Other,976.0,2.5
+2022,348,Williamstown,"FISHER, Rochelle",DLP,Other,1632.0,4.19
+2022,348,Williamstown,"HORNE, Melissa",ALP,Labor,16173.0,41.5
+2022,348,Williamstown,"KELLANDER, Daria",LIB,Coalition,10928.0,28.04
+2022,348,Williamstown,"MACANDILI, Julien Q.",VS,Other,1528.0,3.92
+2022,348,Williamstown,"MACKEVICIUS, Patricia",AJP,Other,1049.0,2.69
+2022,348,Williamstown,"MOSELY, Joshua",FF,Other,675.0,1.73
+2022,348,Williamstown,"RODOREDA, Suzette",GRN,Greens,6013.0,15.43
+2022,349,Yan Yean,"BOUROUTZIS, Con",FPV,Other,1021.0,2.59
+2022,349,Yan Yean,"GRIMLEY, Mandy Anne",DHJP,Other,793.0,2.01
+2022,349,Yan Yean,"HALL, James",FF,Other,1284.0,3.26
+2022,349,Yan Yean,"KATHAGE, Lauren",ALP,Labor,16328.0,41.42
+2022,349,Yan Yean,"KRSTIC, Alexandar",SFF,Other,1024.0,2.6
+2022,349,Yan Yean,"MASON, Samantha",GRN,Greens,2537.0,6.44
+2022,349,Yan Yean,"PARRAMORE, Ruth",AJP,Other,1043.0,2.65
+2022,349,Yan Yean,"WELCH, Richard",LIB,Coalition,13361.0,33.89
+2022,349,Yan Yean,"WOOLDRIDGE, Jack",DLP,Other,2028.0,5.14
+2026,263,Albert Park,"BOLGER, Colleen",VS,Other,1552.0,4.03
+2026,263,Albert Park,"COOK, Andrew",LIB,Coalition,14683.0,38.16
+2026,263,Albert Park,"DRAGWIDGE, Georgie",IND,Independent,2169.0,5.64
+2026,263,Albert Park,"KING, Adrian William",IND,Independent,758.0,1.97
+2026,263,Albert Park,"LINDRUM, Tam",ON,One Nation,3773.0,9.8
+2026,263,Albert Park,"SEMMENS, Sonya",GRN,Greens,8689.0,22.58
+2026,263,Albert Park,"TAYLOR, Nina",ALP,Labor,6858.0,17.82
+2026,264,Ashwood,"FREGON, Matt",ALP,Labor,7460.0,17.23
+2026,264,Ashwood,"JOSHI, Hitendra K.",IND,Independent,1960.0,4.53
+2026,264,Ashwood,"MITCHELL, Steven",ON,One Nation,3826.0,8.84
+2026,264,Ashwood,"RANDALL, Tim",GRN,Greens,7755.0,17.91
+2026,264,Ashwood,"UWIMANA, Enid",FF,Other,746.0,1.72
+2026,264,Ashwood,"VAN DER EYNDEN, Jacob",VS,Other,1139.0,2.63
+2026,264,Ashwood,"ZOGRAPHOS, Theo",LIB,Coalition,20413.0,47.14
+2026,265,Bass,"BUCKINGHAM, Chris",ALP,Labor,7007.0,14.61
+2026,265,Bass,"CAUNEAC, Ben",FF,Other,927.0,1.93
+2026,265,Bass,"HALSTEAD, Rochelle",LIB,Coalition,16773.0,34.97
+2026,265,Bass,"JOBE, Chris",VS,Other,1698.0,3.54
+2026,265,Bass,"SCHELLEKENS, Nikole",ON,One Nation,15152.0,31.59
+2026,265,Bass,"THORN, Sophie",GRN,Greens,6408.0,13.36
+2026,266,Bayswater,"BLEAKNEY, Kayte",ON,One Nation,8562.0,20.11
+2026,266,Bayswater,"BUXTON, Julie",ALP,Labor,7913.0,18.59
+2026,266,Bayswater,"CLARKE, Mathew",IND,Independent,625.0,1.47
+2026,266,Bayswater,"COOMBES, Gary",FF,Other,1218.0,2.86
+2026,266,Bayswater,"FERGUSON, Alec",VS,Other,1483.0,3.48
+2026,266,Bayswater,"HUBBARD, Naomi",DLP,Other,263.0,0.62
+2026,266,Bayswater,"KENNEDY, Jess",GRN,Greens,6200.0,14.56
+2026,266,Bayswater,"KITCHEN, David",LIB,Coalition,16310.0,38.31
+2026,267,Bellarine,"KEOGH, Ronan",VS,Other,551.0,1.14
+2026,267,Bellarine,"LOCKHART, Kate",IND,Independent,1103.0,2.29
+2026,267,Bellarine,"MANUELL, Guy",FF,Other,615.0,1.28
+2026,267,Bellarine,"MARCHANT, Alison",ALP,Labor,10898.0,22.6
+2026,267,Bellarine,"MCRAE, Ross",ON,One Nation,9058.0,18.78
+2026,267,Bellarine,"POPE, Mitch",GRN,Greens,8103.0,16.8
+2026,267,Bellarine,"WHITEHEAD, Callum",LIB,Coalition,17696.0,36.7
+2026,267,Bellarine,"WILLIAMS, Dom",Socialist Alliance,Other,197.0,0.41
+2026,268,Benambra,"FUERY, Mike",AJP,Other,869.0,2.05
+2026,268,Benambra,"MARTIN, Steve",LIB,Coalition,11872.0,28.05
+2026,268,Benambra,"McKEEMAN, Lachie",IND,Independent,13543.0,31.99
+2026,268,Benambra,"PARTON, Graham",GRN,Greens,1795.0,4.24
+2026,268,Benambra,"PEPPER, Evette",FF,Other,547.0,1.29
+2026,268,Benambra,"QUILTY, Tim",LDP,Other,319.0,0.75
+2026,268,Benambra,"SHEPPARD, Kellie",ON,One Nation,11346.0,26.8
+2026,268,Benambra,"VANGALEN, Alex",VS,Other,391.0,0.92
+2026,268,Benambra,"YOUNG, Oliver",ALP,Labor,1647.0,3.89
+2026,269,Bendigo East,"DUNN, Bonnie",AJP,Other,1241.0,2.69
+2026,269,Bendigo East,"HAWKEN, Cheryl",ON,One Nation,10201.0,22.09
+2026,269,Bendigo East,"HOSKINS, Kristie",IND,Independent,223.0,0.48
+2026,269,Bendigo East,"JOHN, Des",FF,Other,1329.0,2.88
+2026,269,Bendigo East,"LETHLEAN, Andrew",NAT,Coalition,17870.0,38.7
+2026,269,Bendigo East,"NORSEN, Denali",VS,Other,1138.0,2.46
+2026,269,Bendigo East,"RICKWOOD, Tim",ALP,Labor,7800.0,16.89
+2026,269,Bendigo East,"TOLHURST, Michael",GRN,Greens,5547.0,12.01
+2026,269,Bendigo East,"WRIGHT, Liz",IND,Independent,829.0,1.8
+2026,270,Bendigo West,"BALDWIN, Brenton",ALP,Labor,8049.0,19.6
+2026,270,Bendigo West,"HARISOPOULOS, Christos",FF,Other,856.0,2.08
+2026,270,Bendigo West,"HUTCHINGS, David",NAT,Coalition,11475.0,27.94
+2026,270,Bendigo West,"MORGAN, Ellen",ON,One Nation,9743.0,23.73
+2026,270,Bendigo West,"SHALEVSKI, Tayne",VS,Other,2063.0,5.02
+2026,270,Bendigo West,"SHAW, Liza",GRN,Greens,7036.0,17.13
+2026,270,Bendigo West,"TRANTER, Debra",AJP,Other,1844.0,4.49
+2026,271,Bentleigh,"KRUGER, Liam",VS,Other,1360.0,2.85
+2026,271,Bentleigh,"LONSING, Herbert",ON,One Nation,6326.0,13.26
+2026,271,Bentleigh,"PROCTOR, Claire",GRN,Greens,6297.0,13.2
+2026,271,Bentleigh,"PUTT, Tynan",LIB,Coalition,22121.0,46.36
+2026,271,Bentleigh,"STAIKOS, Nick",ALP,Labor,11206.0,23.48
+2026,271,Bentleigh,"VAINORAS, Tony",CEC,Other,408.0,0.86
+2026,272,Berwick,"AMARASIRI GUNAWARDANA, Nalinda",VS,Other,809.0,1.5
+2026,272,Berwick,"BATTIN, Brad",LIB,Coalition,25854.0,47.86
+2026,272,Berwick,"DE PAOLIS, Vincenzo",FF,Other,1047.0,1.94
+2026,272,Berwick,"DE SILVA, Roshan",GRN,Greens,6964.0,12.89
+2026,272,Berwick,"DOWLING, Scott",CEC,Other,221.0,0.41
+2026,272,Berwick,"JOHN, David",IND,Independent,341.0,0.63
+2026,272,Berwick,"KHAN, Rana",ALP,Labor,8085.0,14.97
+2026,272,Berwick,"KING, Ethelyn",LDP,Other,435.0,0.81
+2026,272,Berwick,"PIASTRINO, Michael",ON,One Nation,10265.0,19.0
+2026,273,Box Hill,"AFAJ, Saravina",VS,Other,1363.0,3.05
+2026,273,Box Hill,"BAKER, Jamie",ON,One Nation,3759.0,8.42
+2026,273,Box Hill,"CHEUNG, Heena",IND,Independent,1983.0,4.44
+2026,273,Box Hill,"FAGG, Peter",FF,Other,775.0,1.74
+2026,273,Box Hill,"HAMER, Paul",ALP,Labor,9433.0,21.13
+2026,273,Box Hill,"HOUGUET, Sally",LIB,Coalition,19477.0,43.63
+2026,273,Box Hill,"McGRATH, Sue-Ellen",DLP,Other,331.0,0.74
+2026,273,Box Hill,"QIN, Aaron",GRN,Greens,7517.0,16.84
+2026,274,Brighton,"BAIN, Ebony",GRN,Greens,7406.0,17.56
+2026,274,Brighton,"CASLEY, John",IND,Independent,221.0,0.52
+2026,274,Brighton,"FAGAN, Alexander",ON,One Nation,3475.0,8.24
+2026,274,Brighton,"HAIN, Anthony",LDP,Other,313.0,0.74
+2026,274,Brighton,"MULLAHY, Bridget",ALP,Labor,5135.0,12.18
+2026,274,Brighton,"NEWBURY, James",LIB,Coalition,24330.0,57.7
+2026,274,Brighton,"SMITH, Jessica",VS,Other,1047.0,2.48
+2026,274,Brighton,"VINCENT, Barry",FF,Other,238.0,0.56
+2026,275,Broadmeadows,"BOLTON, Sue",Socialist Alliance,Other,1855.0,5.36
+2026,275,Broadmeadows,"DUZOVA, Baris",LIB,Coalition,6571.0,18.97
+2026,275,Broadmeadows,"EL YOUSSEF, Mohamad",IND,Independent,602.0,1.74
+2026,275,Broadmeadows,"ELMUSTAPHA, Mohamad",IND,Independent,781.0,2.26
+2026,275,Broadmeadows,"KEIRS, Ethan",ON,One Nation,6177.0,17.84
+2026,275,Broadmeadows,"MATTHEWS-WARD, Kathleen",ALP,Labor,9030.0,26.08
+2026,275,Broadmeadows,"NASIM, Maryam",GRN,Greens,5948.0,17.18
+2026,275,Broadmeadows,"UNICOMB, Rachel",AJP,Other,518.0,1.5
+2026,275,Broadmeadows,"WILSON, Russell",FF,Other,640.0,1.85
+2026,275,Broadmeadows,"YOLBULAN, Mutullah Can",VS,Other,2508.0,7.24
+2026,276,Brunswick,"AMANATIDIS, Jack",IND,Independent,222.0,0.52
+2026,276,Brunswick,"FARMER, Naomi",VS,Other,7660.0,18.01
+2026,276,Brunswick,"HELMAN, Adam",ON,One Nation,2104.0,4.95
+2026,276,Brunswick,"MARGELIS, John",LIB,Coalition,5571.0,13.1
+2026,276,Brunswick,"PULFORD, Adam",GRN,Greens,18717.0,44.0
+2026,276,Brunswick,"ROSE, India",AJP,Other,738.0,1.74
+2026,276,Brunswick,"STEGER, Gabe",ALP,Labor,6839.0,16.08
+2026,276,Brunswick,"YUAN, Melissa",IND,Independent,685.0,1.61
+2026,277,Bulleen,"ATHARI, Mahdi",ON,One Nation,5133.0,12.5
+2026,277,Bulleen,"DALE, Tim",ALP,Labor,6058.0,14.75
+2026,277,Bulleen,"GUY, Matthew",LIB,Coalition,22292.0,54.28
+2026,277,Bulleen,"HARVEY, Bradley",FF,Other,593.0,1.44
+2026,277,Bulleen,"LIGHTBODY, Tomas",GRN,Greens,4850.0,11.81
+2026,277,Bulleen,"PALIOURAS, Amanda",IND,Independent,360.0,0.88
+2026,277,Bulleen,"RUBLEE, Greg",IND,Independent,842.0,2.05
+2026,277,Bulleen,"TAFIDIS, Dimitrios",VS,Other,942.0,2.29
+2026,278,Bundoora,"BROOKS, Colin",ALP,Labor,9404.0,24.02
+2026,278,Bundoora,"LAITALA, Nina",GRN,Greens,6083.0,15.53
+2026,278,Bundoora,"MURPHY-WEBSTER, Melissa",IND,Independent,1074.0,2.74
+2026,278,Bundoora,"NICOLOSI, Chloe",AJP,Other,640.0,1.63
+2026,278,Bundoora,"PARR, Chris",LIB,Coalition,12726.0,32.5
+2026,278,Bundoora,"RANCIE, Rae",FF,Other,641.0,1.64
+2026,278,Bundoora,"SANYAL, Sagar",VS,Other,1507.0,3.85
+2026,278,Bundoora,"WHALLEY, Bruce",ON,One Nation,7083.0,18.09
+2026,279,Carrum,"ABABNEH, Reema",VS,Other,1094.0,2.41
+2026,279,Carrum,"KILKENNY, Sonya",ALP,Labor,9692.0,21.39
+2026,279,Carrum,"MACKENZIE, Harley",LCV,Other,1319.0,2.91
+2026,279,Carrum,"MATHEWS, Joshua",ON,One Nation,11185.0,24.69
+2026,279,Carrum,"MOORE, Carolyn",AJP,Other,862.0,1.9
+2026,279,Carrum,"PEGRUM, Zoe",GRN,Greens,5475.0,12.08
+2026,279,Carrum,"SHELLEY, Jeff",LIB,Coalition,15228.0,33.61
+2026,279,Carrum,"SMITH, Trevor",LDP,Other,453.0,1.0
+2026,280,Caulfield,"ABABNEH, Malak",VS,Other,1610.0,3.95
+2026,280,Caulfield,"ABELMAN, Michael",ON,One Nation,3324.0,8.16
+2026,280,Caulfield,"DOLEJŠÍ, Angel",GRN,Greens,7602.0,18.66
+2026,280,Caulfield,"GILBERT, Geneviève",FF,Other,288.0,0.71
+2026,280,Caulfield,"SHROOT, Yaakov Ziv",IND,Independent,546.0,1.34
+2026,280,Caulfield,"SOUTHWICK, David",LIB,Coalition,21800.0,53.5
+2026,280,Caulfield,"STAFRACE, Mikaela",ALP,Labor,5577.0,13.69
+2026,281,Clarinda,"BAIN, Gavin",ON,One Nation,5653.0,14.09
+2026,281,Clarinda,"BOYD-EEDLE, Conor",GRN,Greens,4589.0,11.43
+2026,281,Clarinda,"MESSAGE, Kit",VS,Other,939.0,2.34
+2026,281,Clarinda,"PAGANIS, John",LIB,Coalition,13300.0,33.14
+2026,281,Clarinda,"ROCHE, Liam",LDP,Other,748.0,1.86
+2026,281,Clarinda,"TAK, Meng Heang",ALP,Labor,11755.0,29.29
+2026,281,Clarinda,"WHITE, Caroline",IND,Independent,3150.0,7.85
+2026,282,Cranbourne,"BAIRD, Craig",LDP,Other,506.0,1.08
+2026,282,Cranbourne,"FOREMAN, Shane",FF,Other,1177.0,2.52
+2026,282,Cranbourne,"HIRST, Andrew",ON,One Nation,11434.0,24.46
+2026,282,Cranbourne,"MERCER, Annalise",GRN,Greens,5692.0,12.18
+2026,282,Cranbourne,"RICHARDS, Pauline",ALP,Labor,11333.0,24.24
+2026,282,Cranbourne,"TRIPODI, Gino",LIB,Coalition,13840.0,29.61
+2026,282,Cranbourne,"URQUIOLA, Liam",LCV,Other,1750.0,3.74
+2026,282,Cranbourne,"YUNIS, Reem",VS,Other,1014.0,2.17
+2026,283,Croydon,"BRINDLEY, Glenn",ON,One Nation,8224.0,18.32
+2026,283,Croydon,"FARR, Richard",ALP,Labor,7134.0,15.89
+2026,283,Croydon,"FERNANDO, Lini",GRN,Greens,6732.0,15.0
+2026,283,Croydon,"GRIMSHAW, Beth",VS,Other,1300.0,2.9
+2026,283,Croydon,"SCHWAB, Nathan",LDP,Other,400.0,0.89
+2026,283,Croydon,"THOMAS, Nofoao",FF,Other,1091.0,2.43
+2026,283,Croydon,"VANDERWOLF, David",IND,Independent,1919.0,4.28
+2026,283,Croydon,"WOOLDRIDGE, Toby",LIB,Coalition,18087.0,40.29
+2026,284,Dandenong,"BILLINGS, William",LIB,Coalition,10284.0,25.64
+2026,284,Dandenong,"D'ARCY, Catherine",GRN,Greens,5798.0,14.45
+2026,284,Dandenong,"FORTE, Jordan",LDP,Other,334.0,0.83
+2026,284,Dandenong,"HARVEY, Jacqueline",FF,Other,1166.0,2.91
+2026,284,Dandenong,"KHAN, Arshad Ali",IND,Independent,639.0,1.59
+2026,284,Dandenong,"McMAHON, Jack",VS,Other,1184.0,2.95
+2026,284,Dandenong,"WILLIAMS, Gabrielle",ALP,Labor,13898.0,34.64
+2026,284,Dandenong,"WRIGHT, Glenda",ON,One Nation,6814.0,16.99
+2026,285,Eildon,"BARBER, Tim",ON,One Nation,12314.0,30.58
+2026,285,Eildon,"BOND, Chloe",AJP,Other,1130.0,2.81
+2026,285,Eildon,"GIBSON, Kevin",ALP,Labor,3865.0,9.6
+2026,285,Eildon,"GULPILIL, Talia",GRN,Greens,5157.0,12.81
+2026,285,Eildon,"LITTLE, Dylan",VS,Other,715.0,1.78
+2026,285,Eildon,"MCLEISH, Cindy",LIB,Coalition,14033.0,34.85
+2026,285,Eildon,"MOSELY, Joshua",FF,Other,484.0,1.2
+2026,285,Eildon,"WARD, Tom",IND,Independent,2569.0,6.38
+2026,286,Eltham,"BROOKSBY, Louise",AJP,Other,794.0,1.87
+2026,286,Eltham,"BUSBRIDGE, Rachel",GRN,Greens,7148.0,16.85
+2026,286,Eltham,"BYRNES, Paul",LIB,Coalition,16766.0,39.52
+2026,286,Eltham,"MARASEA, Steven",LDP,Other,251.0,0.59
+2026,286,Eltham,"RICHES, Maeve",VS,Other,1624.0,3.83
+2026,286,Eltham,"WARD, Vicki",ALP,Labor,9077.0,21.39
+2026,286,Eltham,"WEATHERLEY, Jessie",ON,One Nation,6769.0,15.95
+2026,287,Essendon,"ADAMS, Ava",IND,Independent,2151.0,5.04
+2026,287,Essendon,"BARNES, John",ON,One Nation,5075.0,11.88
+2026,287,Essendon,"KEDEM, Michal",VS,Other,3405.0,7.97
+2026,287,Essendon,"LE DEUX, Tommy",LIB,Coalition,12827.0,30.03
+2026,287,Essendon,"MOHAMUD, Anab",IND,Independent,214.0,0.5
+2026,287,Essendon,"THEODOSIS, Kat",ALP,Labor,7856.0,18.39
+2026,287,Essendon,"WILLIAMS, James",GRN,Greens,7165.0,16.78
+2026,287,Essendon,"YILDIZ, Oscar",IND,Independent,4015.0,9.4
+2026,288,Eureka,"BALLINGER, Paul",ON,One Nation,14234.0,30.17
+2026,288,Eureka,"HARKNESS, Ian Maxwell",FF,Other,956.0,2.03
+2026,288,Eureka,"McCOLL, Sam",GRN,Greens,6867.0,14.56
+2026,288,Eureka,"MORRISON, Wendy",AJP,Other,804.0,1.7
+2026,288,Eureka,"MUIR, Emma",LIB,Coalition,13134.0,27.84
+2026,288,Eureka,"RAVEN, Andy",VS,Other,1083.0,2.3
+2026,288,Eureka,"SETTLE, Michaela",ALP,Labor,7967.0,16.89
+2026,288,Eureka,"VENDITTI-TAYLOR, Steven",IND,Independent,970.0,2.06
+2026,288,Eureka,"ZIVKOVIC, Belinda",IND,Independent,1162.0,2.46
+2026,289,Euroa,"CAMPBELL, Steve",ON,One Nation,14383.0,33.48
+2026,289,Euroa,"CLEELAND, Annabelle",NAT,Coalition,18965.0,44.15
+2026,289,Euroa,"KELLY, Julian",ALP,Labor,4102.0,9.55
+2026,289,Euroa,"KELLY, Karina",AJP,Other,928.0,2.16
+2026,289,Euroa,"LYLE, Zoe",VS,Other,808.0,1.88
+2026,289,Euroa,"REGAN, Alysia",GRN,Greens,3073.0,7.15
+2026,289,Euroa,"TAOUK, Moussa",FF,Other,697.0,1.62
+2026,290,Evelyn,"HEALD, Jan",AJP,Other,834.0,1.81
+2026,290,Evelyn,"HENLEY, Andrew",GRN,Greens,5841.0,12.66
+2026,290,Evelyn,"KILLEY, Daniel",ON,One Nation,11625.0,25.2
+2026,290,Evelyn,"O'BRIEN, Michelle",FF,Other,1261.0,2.73
+2026,290,Evelyn,"SCANLON, James",VS,Other,1302.0,2.82
+2026,290,Evelyn,"SHERLOCK, Analise",ALP,Labor,5788.0,12.55
+2026,290,Evelyn,"VALLENCE, Bridget",LIB,Coalition,19473.0,42.22
+2026,291,Footscray,"CALDER, Daryle",Climate Action Now,Other,67.0,0.18
+2026,291,Footscray,"CHANG, Tim",LIB,Coalition,7203.0,18.98
+2026,291,Footscray,"CUMMING, Catherine",IND,Independent,328.0,0.86
+2026,291,Footscray,"DINH, Hai",IND,Independent,704.0,1.86
+2026,291,Footscray,"DUFF, Jasmine",VS,Other,5345.0,14.08
+2026,291,Footscray,"FELATE, Andualem",The Republican,Other,86.0,0.23
+2026,291,Footscray,"FLORES, Ana",FF,Other,315.0,0.83
+2026,291,Footscray,"HALL, Katie",ALP,Labor,8340.0,21.98
+2026,291,Footscray,"HESS, Kristina",I'm Voting to Avoid ,Other,178.0,0.47
+2026,291,Footscray,"IBRAHIM, Marcus",IND,Independent,70.0,0.18
+2026,291,Footscray,"LEWIS, Daniel",Free Palestine,Other,130.0,0.34
+2026,291,Footscray,"LOPEZ, Alexander",ON,One Nation,3392.0,8.94
+2026,291,Footscray,"MARSH, Jess",IND,Independent,2006.0,5.29
+2026,291,Footscray,"NGUYEN, Minh Quan",WEST,Other,615.0,1.62
+2026,291,Footscray,"PEREYRA, Elena",GRN,Greens,9172.0,24.17
+2026,292,Frankston,"ABRAHAM, Chrysten",IND,Independent,849.0,2.07
+2026,292,Frankston,"AMBRY, Bree",LIB,Coalition,12637.0,30.84
+2026,292,Frankston,"BARRY, Nicola",IND,Independent,168.0,0.41
+2026,292,Frankston,"CHEESEMAN, Andrew",VS,Other,1214.0,2.96
+2026,292,Frankston,"EDBROOKE, Paul",ALP,Labor,7912.0,19.31
+2026,292,Frankston,"GOULAS, Katie",GRN,Greens,6244.0,15.24
+2026,292,Frankston,"HARMAN, Julie",AJP,Other,776.0,1.89
+2026,292,Frankston,"KELSALL, Henry",IND,Independent,269.0,0.66
+2026,292,Frankston,"KNIPE, Jeff",LCV,Other,1694.0,4.13
+2026,292,Frankston,"NICHOLES, Peter",FF,Other,633.0,1.54
+2026,292,Frankston,"STAFFORD, Paul",ON,One Nation,8579.0,20.94
+2026,293,Geelong,"BENGTSSON, Maria",FF,Other,762.0,1.73
+2026,293,Geelong,"COUZENS, Christine",ALP,Labor,8546.0,19.37
+2026,293,Geelong,"DE LORENZO, John",ON,One Nation,8788.0,19.92
+2026,293,Geelong,"FLYNN, Emilie",GRN,Greens,9274.0,21.02
+2026,293,Geelong,"GRULL, Brenden",Socialist Alliance,Other,463.0,1.05
+2026,293,Geelong,"MACPHERSON, Pippa",AJP,Other,718.0,1.63
+2026,293,Geelong,"POBJOY, Andy",LIB,Coalition,14560.0,33.01
+2026,293,Geelong,"VANDERPOL, Bree",VS,Other,1000.0,2.27
+2026,294,Gippsland East,"ESPESETH, Amy",VS,Other,1268.0,2.97
+2026,294,Gippsland East,"GOODMAN, Steve",ON,One Nation,15705.0,36.76
+2026,294,Gippsland East,"MUIR, Ricky",SFF,Other,1065.0,2.49
+2026,294,Gippsland East,"MUNRO, Ash",GRN,Greens,3928.0,9.19
+2026,294,Gippsland East,"RENDELL, Gemma",NAT,Coalition,16812.0,39.35
+2026,294,Gippsland East,"STEPHENS, Sonny",ALP,Labor,3368.0,7.88
+2026,294,Gippsland East,"WATERS, Alison",FF,Other,575.0,1.35
+2026,295,Gippsland South,"BARRY-MACAULAY, Amy",ALP,Labor,4093.0,10.61
+2026,295,Gippsland South,"EVANS, Zave",GRN,Greens,3907.0,10.13
+2026,295,Gippsland South,"McAULIFFE, Jessica",AJP,Other,788.0,2.04
+2026,295,Gippsland South,"McGENNISKEN, Lachie",VS,Other,610.0,1.58
+2026,295,Gippsland South,"O'BRIEN, Danny",NAT,Coalition,15498.0,40.19
+2026,295,Gippsland South,"SCHUHMANN, Phillip",IND,Independent,402.0,1.04
+2026,295,Gippsland South,"WILKIE, Bianca",ON,One Nation,13267.0,34.4
+2026,296,Glen Waverley,"COX, Brad",ON,One Nation,4197.0,10.07
+2026,296,Glen Waverley,"DOBIE, Anna",FF,Other,811.0,1.95
+2026,296,Glen Waverley,"MULLAHY, John",ALP,Labor,9177.0,22.02
+2026,296,Glen Waverley,"NADARAJAH, Segar",DLP,Other,464.0,1.11
+2026,296,Glen Waverley,"SIOW, Nicholas",VS,Other,1028.0,2.47
+2026,296,Glen Waverley,"SUN, Jacky",LIB,Coalition,20714.0,49.71
+2026,296,Glen Waverley,"WHITE, Toyo",GRN,Greens,5281.0,12.67
+2026,297,Greenvale,"FURINA, Rosanna",AJP,Other,395.0,1.07
+2026,297,Greenvale,"MCGINNESS, Declan",GRN,Greens,3753.0,10.19
+2026,297,Greenvale,"MOORE, Chris",ON,One Nation,8591.0,23.32
+2026,297,Greenvale,"OVEREND, Jim",LIB,Coalition,9179.0,24.91
+2026,297,Greenvale,"SAID, Hassan",IND,Independent,2215.0,6.01
+2026,297,Greenvale,"SMELOV, Kirill",VS,Other,1831.0,4.97
+2026,297,Greenvale,"TITHERIDGE, Michael",FF,Other,638.0,1.73
+2026,297,Greenvale,"WALTERS, Iwan",ALP,Labor,8837.0,23.98
+2026,297,Greenvale,"YOHANNA, Mazen",CEC,Other,886.0,2.4
+2026,297,Greenvale,"ZOUGHAIB, Yehya",IND,Independent,520.0,1.41
+2026,298,Hastings,"ANGELICO, Peter",ON,One Nation,12839.0,29.58
+2026,298,Hastings,"COULSON, Chloe",AJP,Other,1403.0,3.23
+2026,298,Hastings,"DENMAN, Michael",VS,Other,949.0,2.19
+2026,298,Hastings,"MERCURIO, Paul",ALP,Labor,7743.0,17.84
+2026,298,Hastings,"SCHIEFLER, Frank",LIB,Coalition,15058.0,34.69
+2026,298,Hastings,"SMART, Jason",IND,Independent,389.0,0.9
+2026,298,Hastings,"WILLOUGHBY, Isaac",GRN,Greens,5023.0,11.57
+2026,299,Hawthorn,"CROSBY, Clive",ALP,Labor,3021.0,7.33
+2026,299,Hawthorn,"IBUKI, Shima",IND,Independent,10191.0,24.72
+2026,299,Hawthorn,"McENEARNEY, Tess",VS,Other,1230.0,2.98
+2026,299,Hawthorn,"NICOLL, Adam",FF,Other,302.0,0.73
+2026,299,Hawthorn,"PESUTTO, John",LIB,Coalition,20012.0,48.54
+2026,299,Hawthorn,"PRIBILOVICS, Paul",ON,One Nation,2239.0,5.43
+2026,299,Hawthorn,"ROCHA, Kylie",GRN,Greens,4229.0,10.26
+2026,300,Ivanhoe,"BERGMAN, Dora",IND,Independent,211.0,0.54
+2026,300,Ivanhoe,"CARBINES, Anthony",ALP,Labor,8419.0,21.48
+2026,300,Ivanhoe,"CASONATO, Ren",FF,Other,426.0,1.09
+2026,300,Ivanhoe,"CRAWLEY, Nina",GRN,Greens,7415.0,18.92
+2026,300,Ivanhoe,"HUTCHINSON, Wayne",ON,One Nation,4001.0,10.21
+2026,300,Ivanhoe,"KENNEDY, Michelle",IND,Independent,2248.0,5.74
+2026,300,Ivanhoe,"LOPEZ RIOS, Oscar",LIB,Coalition,14198.0,36.23
+2026,300,Ivanhoe,"MILNE, Ben",VS,Other,2274.0,5.8
+2026,301,Kalkallo,"DADISHO, Eddie",LIB,Coalition,16287.0,33.11
+2026,301,Kalkallo,"DOBSON, Jeanette",FF,Other,1243.0,2.53
+2026,301,Kalkallo,"ISLAM, Rebeca",IND,Independent,1306.0,2.65
+2026,301,Kalkallo,"LYNCH, Matthew",AJP,Other,633.0,1.29
+2026,301,Kalkallo,"MILLETT, Courtney",VS,Other,2227.0,4.53
+2026,301,Kalkallo,"SPENCE, Ros",ALP,Labor,10533.0,21.41
+2026,301,Kalkallo,"STEANS, Troy",ON,One Nation,11881.0,24.15
+2026,301,Kalkallo,"TIWARI, Payal",GRN,Greens,5086.0,10.34
+2026,302,Kew,"CARTER, Jackie",GRN,Greens,3113.0,7.45
+2026,302,Kew,"DAVIS, Finlay",IND,Independent,71.0,0.17
+2026,302,Kew,"HALES, Juliet",AJP,Other,293.0,0.7
+2026,302,Kew,"LAIRD, David",ON,One Nation,2279.0,5.45
+2026,302,Kew,"LIANG, Man",IND,Independent,236.0,0.56
+2026,302,Kew,"LINCOLNE, Samantha",VS,Other,861.0,2.06
+2026,302,Kew,"SEELEY, Ann",FF,Other,307.0,0.73
+2026,302,Kew,"SUN, David",ALP,Labor,2606.0,6.24
+2026,302,Kew,"TORNEY, Sophie",IND,Independent,9085.0,21.74
+2026,302,Kew,"WILSON, Jess",LIB,Coalition,22940.0,54.89
+2026,303,Kororoit,"CHAKOMA, Jack",LIB,Coalition,12573.0,27.42
+2026,303,Kororoit,"GRIGOROVITCH, Luba",ALP,Labor,12152.0,26.5
+2026,303,Kororoit,"HASSAN, Rayan",VS,Other,2386.0,5.2
+2026,303,Kororoit,"KANDPAL, Vasundhara",AJP,Other,874.0,1.91
+2026,303,Kororoit,"MCDONALD, Joyce",GRN,Greens,4815.0,10.5
+2026,303,Kororoit,"MELNIKOV, Seva",ON,One Nation,9761.0,21.29
+2026,303,Kororoit,"PATTERSON, Nick",FF,Other,1651.0,3.6
+2026,303,Kororoit,"PIDI, Divya",The Republican,Other,419.0,0.91
+2026,303,Kororoit,"SOUTHERN, Donna",WEST,Other,1218.0,2.66
+2026,304,Lara,"BEDDOE, Tim",LIB,Coalition,7855.0,20.19
+2026,304,Lara,"GEORGE, Ella",ALP,Labor,10468.0,26.9
+2026,304,Lara,"HATHWAY, Sarah",Socialist Alliance,Other,1142.0,2.94
+2026,304,Lara,"LONG, Samantha",AJP,Other,855.0,2.2
+2026,304,Lara,"RANDALL, Oliver",VS,Other,649.0,1.67
+2026,304,Lara,"SLATER, Theresa",GRN,Greens,4759.0,12.23
+2026,304,Lara,"SPYROS, Steven",ON,One Nation,12286.0,31.58
+2026,304,Lara,"UWIZEYIMANA, Tina",FF,Other,894.0,2.3
+2026,305,Laverton,"CHITTEDI, Suchithra",The Republican,Other,276.0,0.67
+2026,305,Laverton,"CONNOLLY, Sarah",ALP,Labor,11409.0,27.79
+2026,305,Laverton,"GARCIA, Jo",FF,Other,959.0,2.34
+2026,305,Laverton,"MANSOURI JAJAEE, Shohre",AJP,Other,465.0,1.13
+2026,305,Laverton,"MENDELSOHN, Emma",WEST,Other,684.0,1.67
+2026,305,Laverton,"NGUYEN, Lucy",GRN,Greens,7663.0,18.67
+2026,305,Laverton,"NOUNE, Ghada",LIB,Coalition,10739.0,26.16
+2026,305,Laverton,"PAREDES, Rufo",ON,One Nation,6054.0,14.75
+2026,305,Laverton,"RUDD, Van Thanh",VS,Other,2800.0,6.82
+2026,306,Lowan,"BUTLER, Kieran",IND,Independent,824.0,1.93
+2026,306,Lowan,"DOWNEY, Jos",VS,Other,505.0,1.18
+2026,306,Lowan,"ELMES, Lee-Ann",FF,Other,973.0,2.28
+2026,306,Lowan,"HYSLOP, Karen",Australian Democrats,Other,756.0,1.77
+2026,306,Lowan,"KEALY, Emma",NAT,Coalition,18313.0,42.87
+2026,306,Lowan,"MORAN, Jeff",GRN,Greens,3481.0,8.15
+2026,306,Lowan,"PARTRIDGE, Andrew",ON,One Nation,14360.0,33.62
+2026,306,Lowan,"PAVLOVICH, Sue",ALP,Labor,3504.0,8.2
+2026,307,Macedon,"BONANNO, Dom",IND,Independent,1029.0,2.51
+2026,307,Macedon,"DEATH, Annette",ALP,Labor,6597.0,16.08
+2026,307,Macedon,"KENDALL, Kate",LIB,Coalition,13803.0,33.64
+2026,307,Macedon,"KORINFSKY, Natalie",AJP,Other,2070.0,5.04
+2026,307,Macedon,"MAYNE, Bernadette",FF,Other,445.0,1.08
+2026,307,Macedon,"MCRAE MCLEOD, Marley",GRN,Greens,5936.0,14.47
+2026,307,Macedon,"PAROLIN, Damien",ON,One Nation,8750.0,21.32
+2026,307,Macedon,"SETON, Michael",IND,Independent,1174.0,2.86
+2026,307,Macedon,"WILSON, Catherine",VS,Other,1229.0,3.0
+2026,308,Malvern,"BODE, Edward",ON,One Nation,2634.0,6.41
+2026,308,Malvern,"HAMER, Amelia",LIB,Coalition,24893.0,60.54
+2026,308,Malvern,"KATSIKIS, Georgia",GRN,Greens,5854.0,14.24
+2026,308,Malvern,"LEONARD, Gavin",VS,Other,1068.0,2.6
+2026,308,Malvern,"MARTIN, Peter",ALP,Labor,3798.0,9.24
+2026,308,Malvern,"SEGAL, David",LDP,Other,429.0,1.04
+2026,308,Malvern,"ZIGOURAS, Christina",IND,Independent,2444.0,5.94
+2026,309,Melbourne,"CAMILLO, Rafael",LIB,Coalition,8760.0,22.04
+2026,309,Melbourne,"COURTIS, Phillip",ON,One Nation,2670.0,6.72
+2026,309,Melbourne,"GRIFFITHS, Davydd",ALP,Labor,6651.0,16.73
+2026,309,Melbourne,"JONES, Naomi",AJP,Other,651.0,1.64
+2026,309,Melbourne,"MCCATHIE, Rob",LDP,Other,292.0,0.73
+2026,309,Melbourne,"SANDELL, Ellen",GRN,Greens,15063.0,37.9
+2026,309,Melbourne,"TUCKFIELD, Rowan",IND,Independent,434.0,1.09
+2026,309,Melbourne,"VAN DEN LAMB, Jordan",VS,Other,4726.0,11.89
+2026,309,Melbourne,"YUSUF, Mohamed",IND,Independent,502.0,1.26
+2026,310,Melton,"ADIN-JAMES, Fiona",AJP,Other,599.0,1.39
+2026,310,Melton,"BINGHAM, Jarrod",LIB,Coalition,11594.0,26.84
+2026,310,Melton,"BORG, Broden",ALP,Labor,8640.0,20.0
+2026,310,Melton,"FARUQ, M.D. Omor",IND,Independent,535.0,1.24
+2026,310,Melton,"FRASER, Jason",IND,Independent,546.0,1.26
+2026,310,Melton,"KATSELIS, Matthew",ON,One Nation,13141.0,30.42
+2026,310,Melton,"KELLY, Daire",VS,Other,923.0,2.14
+2026,310,Melton,"LEGRO, Hayden",WEST,Other,1390.0,3.22
+2026,310,Melton,"LEVCHENKOVA, Veronika",GRN,Greens,4803.0,11.12
+2026,310,Melton,"PERERA, Jason Spencer",IND,Independent,134.0,0.31
+2026,310,Melton,"WEST, Marlene",FF,Other,895.0,2.07
+2026,311,Mildura,"BENHAM, Jade",NAT,Coalition,16672.0,43.3
+2026,311,Mildura,"CLEMENTS, Katie",GRN,Greens,2801.0,7.27
+2026,311,Mildura,"COOPER, Guy",ON,One Nation,15036.0,39.05
+2026,311,Mildura,"FRIES, Vanessa",AJP,Other,494.0,1.28
+2026,311,Mildura,"NAYEF, Renee",VS,Other,372.0,0.97
+2026,311,Mildura,"NTAHOMVUKIYE, Joselyne",FF,Other,756.0,1.96
+2026,311,Mildura,"ZIGOURAS, Stella",ALP,Labor,2372.0,6.16
+2026,312,Mill Park,"DRYSDALE, Joel",LIB,Coalition,10973.0,30.05
+2026,312,Mill Park,"LAMBOURN, Jesse",VS,Other,1339.0,3.67
+2026,312,Mill Park,"LEVENS, Eve",AJP,Other,632.0,1.73
+2026,312,Mill Park,"McLINDON, Aidan",IND,Independent,263.0,0.72
+2026,312,Mill Park,"NEALY, Elizabeth",ALP,Labor,8538.0,23.38
+2026,312,Mill Park,"TSOUTSOULIS, Arthur",ON,One Nation,9905.0,27.13
+2026,312,Mill Park,"VAN DER END, Kath",FF,Other,930.0,2.55
+2026,312,Mill Park,"ZACHARIAS, Binoy",GRN,Greens,3931.0,10.77
+2026,313,Monbulk,"BLAIR, Merran",GRN,Greens,7950.0,19.14
+2026,313,Monbulk,"BRIGGS, Noah",VS,Other,1861.0,4.48
+2026,313,Monbulk,"DE MARTINO, Daniela",ALP,Labor,8440.0,20.32
+2026,313,Monbulk,"DOWELL, Adrian",ON,One Nation,9041.0,21.77
+2026,313,Monbulk,"FITZMAURICE, Clare",LIB,Coalition,12219.0,29.42
+2026,313,Monbulk,"MANNERS, Craig",FF,Other,838.0,2.02
+2026,313,Monbulk,"WORMALD, Alyssa",AJP,Other,1184.0,2.85
+2026,314,Mordialloc,"BRESKIN, Alex",GRN,Greens,6568.0,14.43
+2026,314,Mordialloc,"HOSSAIN, Mahee",VS,Other,1451.0,3.19
+2026,314,Mordialloc,"O'HALLORAN, Paul",LIB,Coalition,19704.0,43.29
+2026,314,Mordialloc,"POTUCEK, Lily",FF,Other,629.0,1.38
+2026,314,Mordialloc,"RICHARDSON, Tim",ALP,Labor,9486.0,20.84
+2026,314,Mordialloc,"THOMPSON, Renee",LCV,Other,972.0,2.14
+2026,314,Mordialloc,"TICEHURST, Nadia",ON,One Nation,6359.0,13.97
+2026,314,Mordialloc,"VERSTEEGEN, Rachel",LDP,Other,345.0,0.76
+2026,315,Mornington,"BEARDS, Ashli",ON,One Nation,6748.0,15.82
+2026,315,Mornington,"BROWNLIE, Gene",VS,Other,734.0,1.72
+2026,315,Mornington,"CREWTHER, Chris",LIB,Coalition,22233.0,52.11
+2026,315,Mornington,"GOFFIN, Melissa",IND,Independent,3119.0,7.31
+2026,315,Mornington,"MACDONALD, Kerry",ALP,Labor,4426.0,10.37
+2026,315,Mornington,"MAHER, Adrian",IND,Independent,914.0,2.14
+2026,315,Mornington,"TITCHER, Kai",GRN,Greens,4488.0,10.52
+2026,316,Morwell,"ACREMAN, Natalie",VS,Other,991.0,2.17
+2026,316,Morwell,"CAMERON, Martin",NAT,Coalition,13536.0,29.7
+2026,316,Morwell,"CLARKE, Brendan",FF,Other,1595.0,3.5
+2026,316,Morwell,"HINE, Rochelle",GRN,Greens,4154.0,9.12
+2026,316,Morwell,"LUND, Tracie",ALP,Labor,6526.0,14.32
+2026,316,Morwell,"McPHEE, Ross",DLP,Other,371.0,0.81
+2026,316,Morwell,"MURPHY, Casey",ON,One Nation,18398.0,40.37
+2026,317,Mulgrave,"BUCHANAN, Connor",VS,Other,876.0,2.33
+2026,317,Mulgrave,"COOK, Ian",IND,Independent,2675.0,7.1
+2026,317,Mulgrave,"DOBRZYNSKI, Stewart",FF,Other,635.0,1.69
+2026,317,Mulgrave,"FOSTER, Eden",ALP,Labor,10626.0,28.21
+2026,317,Mulgrave,"REBBECHI, Cody",ON,One Nation,5471.0,14.53
+2026,317,Mulgrave,"SCHOFIELD, Paul J",GRN,Greens,4093.0,10.87
+2026,317,Mulgrave,"THEODOSSOPOULOU, Fotini",LDP,Other,415.0,1.1
+2026,317,Mulgrave,"TRAN, Charles",LIB,Coalition,12873.0,34.18
+2026,318,Murray Plains,"COLLARD, Peita",AJP,Other,883.0,2.22
+2026,318,Murray Plains,"COOK, Zoe",GRN,Greens,2198.0,5.52
+2026,318,Murray Plains,"GRUNDY, Christine",ALP,Labor,2462.0,6.19
+2026,318,Murray Plains,"HOSKING, Brett",NAT,Coalition,15411.0,38.72
+2026,318,Murray Plains,"MCDONALD, Ewan",FF,Other,827.0,2.08
+2026,318,Murray Plains,"SANIF, Asyiqin",VS,Other,377.0,0.95
+2026,318,Murray Plains,"SMITH, Garner",ON,One Nation,17639.0,44.32
+2026,319,Narre Warren North,"CRUTCHFIELD, Sebastian",ON,One Nation,9727.0,23.62
+2026,319,Narre Warren North,"EMMANUEL, Cristina",FF,Other,1011.0,2.46
+2026,319,Narre Warren North,"LEAHY, Martin",LCV,Other,1003.0,2.44
+2026,319,Narre Warren North,"McCRACKEN, Lachlan",VS,Other,857.0,2.08
+2026,319,Narre Warren North,"NATHANIELSZ, Shemane",LIB,Coalition,12294.0,29.86
+2026,319,Narre Warren North,"PERRY, Hayley",GRN,Greens,5408.0,13.13
+2026,319,Narre Warren North,"UTOYO, Joshua",LDP,Other,338.0,0.82
+2026,319,Narre Warren North,"WILSON, Belinda",ALP,Labor,10535.0,25.59
+2026,320,Narre Warren South,"CURRIE, Alan",FF,Other,1240.0,2.74
+2026,320,Narre Warren South,"DENKER, Lydia",LDP,Other,490.0,1.08
+2026,320,Narre Warren South,"HAMMOND, Trevor",ON,One Nation,10078.0,22.26
+2026,320,Narre Warren South,"KOOMEN, Stefan",ALP,Labor,12384.0,27.36
+2026,320,Narre Warren South,"McCRACKEN, Bailey",VS,Other,1097.0,2.42
+2026,320,Narre Warren South,"NAMBU, Jill",GRN,Greens,6347.0,14.02
+2026,320,Narre Warren South,"PETERSON, Norliah",LIB,Coalition,11943.0,26.38
+2026,320,Narre Warren South,"WATSON, Scott",IND,Independent,1686.0,3.72
+2026,321,Nepean,"BROWN, Mike",FF,Other,438.0,1.04
+2026,321,Nepean,"CHAMPION, Tamara",AJP,Other,708.0,1.68
+2026,321,Nepean,"HEALY, Sianan",GRN,Greens,5800.0,13.8
+2026,321,Nepean,"HERCUS, Darren",ON,One Nation,8261.0,19.65
+2026,321,Nepean,"MARSH, Anthony",LIB,Coalition,19165.0,45.59
+2026,321,Nepean,"ROBBINS, Kim",IND,Independent,3151.0,7.49
+2026,321,Nepean,"SNOWBALL, Surbhi",ALP,Labor,3916.0,9.31
+2026,321,Nepean,"TOSCANO, Joseph",IND,Independent,138.0,0.33
+2026,321,Nepean,"WILLCOCKS, Seth",VS,Other,465.0,1.11
+2026,322,Niddrie,"BYRNE, Samantha",LIB,Coalition,15368.0,38.73
+2026,322,Niddrie,"CARROLL, Ben",ALP,Labor,8954.0,22.57
+2026,322,Niddrie,"CHITTEDI, Karthik Reddy",The Republican,Other,49.0,0.12
+2026,322,Niddrie,"HASELGROVE, Salomae",AJP,Other,466.0,1.17
+2026,322,Niddrie,"LAWS, Brendan",VS,Other,1330.0,3.35
+2026,322,Niddrie,"METE, Domenic",DLP,Other,169.0,0.43
+2026,322,Niddrie,"NGUYEN, Lana",GRN,Greens,3590.0,9.05
+2026,322,Niddrie,"PATRIKEOS, Brett",WEST,Other,293.0,0.74
+2026,322,Niddrie,"SFAMENI, Sam",IND,Independent,365.0,0.92
+2026,322,Niddrie,"TAVERNA, Jason",ON,One Nation,8514.0,21.46
+2026,322,Niddrie,"THEODOROU, George",FF,Other,582.0,1.47
+2026,323,Northcote,"AWAD, Lynda",LIB,Coalition,6843.0,16.15
+2026,323,Northcote,"BRADBURY, Christopher",ON,One Nation,2627.0,6.2
+2026,323,Northcote,"CIMBARO, Richard",FF,Other,378.0,0.89
+2026,323,Northcote,"GOME, Campbell",GRN,Greens,15460.0,36.48
+2026,323,Northcote,"HILLMAN, Ian",IND,Independent,334.0,0.79
+2026,323,Northcote,"KAFEL, Hannah",Free Palestine,Other,138.0,0.33
+2026,323,Northcote,"LARKIN, Kath",VS,Other,6068.0,14.32
+2026,323,Northcote,"PENMAN, Jim",LDP,Other,353.0,0.83
+2026,323,Northcote,"PILLEY, Clive",I'm Voting to Avoid ,Other,140.0,0.33
+2026,323,Northcote,"THEOPHANOUS, Kat",ALP,Labor,10035.0,23.68
+2026,324,Oakleigh,"BUGTER, Rowdy",VS,Other,1813.0,4.09
+2026,324,Oakleigh,"CARTER, Brooke",ON,One Nation,5697.0,12.85
+2026,324,Oakleigh,"DIMOPOULOS, Steve",ALP,Labor,11271.0,25.41
+2026,324,Oakleigh,"GRINTER, Matthew",FF,Other,753.0,1.7
+2026,324,Oakleigh,"HSIEH, Hsiang-Han",GRN,Greens,8999.0,20.29
+2026,324,Oakleigh,"JUNG, Martin",LIB,Coalition,15818.0,35.67
+2026,325,Ovens Valley,"FIDGE, Julian",LDP,Other,888.0,2.12
+2026,325,Ovens Valley,"GILBERT, Benjamin",GRN,Greens,1881.0,4.5
+2026,325,Ovens Valley,"LITCHFIELD, Sue",AJP,Other,476.0,1.14
+2026,325,Ovens Valley,"MANNING, Steve",IND,Independent,8462.0,20.24
+2026,325,Ovens Valley,"McCURDY, Tim",NAT,Coalition,14781.0,35.35
+2026,325,Ovens Valley,"MURPHY, Bronwyn",VS,Other,393.0,0.94
+2026,325,Ovens Valley,"NORTON-SMITH, Carol",FF,Other,423.0,1.01
+2026,325,Ovens Valley,"ROUEL, James",ON,One Nation,12246.0,29.29
+2026,325,Ovens Valley,"SMITH, Jennifer",ALP,Labor,2262.0,5.41
+2026,326,Pakenham,"DAVIES, Stephanie",IND,Independent,479.0,1.09
+2026,326,Pakenham,"DYSON, Radmila",LIB,Coalition,14439.0,32.83
+2026,326,Pakenham,"FRENCH, Raymond",IND,Independent,371.0,0.84
+2026,326,Pakenham,"GRIGG, Stephanie",VS,Other,961.0,2.18
+2026,326,Pakenham,"HAMALAINEN, Jesse",DLP,Other,847.0,1.93
+2026,326,Pakenham,"HANDS, Kate",LDP,Other,646.0,1.47
+2026,326,Pakenham,"OGDEN, Lucas",IND,Independent,457.0,1.04
+2026,326,Pakenham,"PICKERING, Warren",ON,One Nation,14255.0,32.41
+2026,326,Pakenham,"SOLIVEN, Alessandra",ALP,Labor,6122.0,13.92
+2026,326,Pakenham,"YAWARI, Nasser",GRN,Greens,5407.0,12.29
+2026,327,Pascoe Vale,"ANDREWARTHA, Jacob",Socialist Alliance,Other,641.0,1.55
+2026,327,Pascoe Vale,"ASHTON, Kathrine",FF,Other,382.0,0.92
+2026,327,Pascoe Vale,"CIANFLONE, Anthony",ALP,Labor,9546.0,23.11
+2026,327,Pascoe Vale,"GANCI, Rosemarie Pauline",ON,One Nation,5177.0,12.53
+2026,327,Pascoe Vale,"HAUPT, Kerry",I'm Voting to Avoid ,Other,260.0,0.63
+2026,327,Pascoe Vale,"HICKEY, Amanda",Free Palestine,Other,434.0,1.05
+2026,327,Pascoe Vale,"LAWRENCE, Stuart",Climate Action Now,Other,171.0,0.41
+2026,327,Pascoe Vale,"PANOPOULOS, Angelica",GRN,Greens,12049.0,29.17
+2026,327,Pascoe Vale,"SHAMSILI, Yasemin",VS,Other,4764.0,11.53
+2026,327,Pascoe Vale,"TAGGAR, Rohit",LIB,Coalition,7889.0,19.1
+2026,328,Point Cook,"ALLE, Kirti",The Republican,Other,112.0,0.26
+2026,328,Point Cook,"GRECH, Mark",WEST,Other,1213.0,2.79
+2026,328,Point Cook,"HILAKARI, Mathew",ALP,Labor,11328.0,26.09
+2026,328,Point Cook,"KELLY, Paul",DLP,Other,521.0,1.2
+2026,328,Point Cook,"KRISHNA PANDI, Ponraj",GRN,Greens,4661.0,10.73
+2026,328,Point Cook,"LAINE, Taylor",VS,Other,2078.0,4.79
+2026,328,Point Cook,"MEURE, Keith",FF,Other,777.0,1.79
+2026,328,Point Cook,"REDDY, Raja",LIB,Coalition,13774.0,31.72
+2026,328,Point Cook,"REID, Cameron",ON,One Nation,8960.0,20.63
+2026,329,Polwarth,"CARBINS, Brenton",CEC,Other,252.0,0.57
+2026,329,Polwarth,"COLLA, Vince",FF,Other,691.0,1.58
+2026,329,Polwarth,"HOLDEN, Jesse",GRN,Greens,8019.0,18.28
+2026,329,Polwarth,"HUSSEIN, Hutch",ALP,Labor,5864.0,13.37
+2026,329,Polwarth,"MALCOLM, Anna",ON,One Nation,9037.0,20.6
+2026,329,Polwarth,"RIORDAN, Richard",LIB,Coalition,18908.0,43.11
+2026,329,Polwarth,"TOLLEY, Lula",VS,Other,1089.0,2.48
+2026,330,Prahran,"DI CAMILLO, Angelica",GRN,Greens,11014.0,30.37
+2026,330,Prahran,"DICKS, Max",IND,Independent,232.0,0.64
+2026,330,Prahran,"DOUEIHI, Clayton",VS,Other,1641.0,4.52
+2026,330,Prahran,"FINNIGAN, Tosh-Jake",IND,Independent,199.0,0.55
+2026,330,Prahran,"HOPPER, Meghan",ALP,Labor,4526.0,12.48
+2026,330,Prahran,"JONAS, Morgan",Safety Victoria – Vi,Other,232.0,0.64
+2026,330,Prahran,"JONES, Daniel",Free Palestine,Other,128.0,0.35
+2026,330,Prahran,"LEETON WATTS, George",IND,Independent,278.0,0.77
+2026,330,Prahran,"MENADUE, Alan",IND,Independent,90.0,0.25
+2026,330,Prahran,"O'NEILL, G. Daniel",AJP,Other,585.0,1.61
+2026,330,Prahran,"VIRSU, Shaun",ON,One Nation,2542.0,7.01
+2026,330,Prahran,"WESTAWAY, Rachel",LIB,Coalition,14702.0,40.54
+2026,330,Prahran,"WONG, Nicholas",Climate Action Now,Other,97.0,0.27
+2026,331,Preston,"AL KATRANJI, Hamza",LIB,Coalition,7109.0,19.86
+2026,331,Preston,"ASHMORE, Serena",VS,Other,5093.0,14.23
+2026,331,Preston,"BRYANT, Mark",Free Palestine,Other,198.0,0.55
+2026,331,Preston,"CHIN, Zheng",IND,Independent,1944.0,5.43
+2026,331,Preston,"DATE, Tim",I'm Voting to Avoid ,Other,600.0,1.68
+2026,331,Preston,"DOWER, Simon",Climate Action Now,Other,112.0,0.31
+2026,331,Preston,"FOWLES, William",IND,Independent,91.0,0.25
+2026,331,Preston,"GUARDIANI, Franco",ON,One Nation,4580.0,12.79
+2026,331,Preston,"LAMBERT, Nathan",ALP,Labor,8296.0,23.17
+2026,331,Preston,"SANGARYA, Loki",GRN,Greens,7279.0,20.33
+2026,331,Preston,"VALENCIA, Julio",FF,Other,501.0,1.4
+2026,332,Richmond,"APONSO, Charles",LIB,Coalition,8576.0,23.19
+2026,332,Richmond,"de VIETRI, Gabrielle",GRN,Greens,13930.0,37.66
+2026,332,Richmond,"DITE, Chris",VS,Other,3775.0,10.21
+2026,332,Richmond,"GRAY, Bernadette",LDP,Other,170.0,0.46
+2026,332,Richmond,"MAYNARD, Christine",IND,Independent,187.0,0.51
+2026,332,Richmond,"MCKENZIE, Sarah",ALP,Labor,6905.0,18.67
+2026,332,Richmond,"MEYER, David",IND,Independent,711.0,1.92
+2026,332,Richmond,"PEAD-PHILIPSON, Jack",Australian Democrats,Other,535.0,1.45
+2026,332,Richmond,"RINDFLEISH, Harrison",ON,One Nation,2198.0,5.94
+2026,333,Ringwood,"CUTTS, Prue",IND,Independent,2881.0,6.33
+2026,333,Ringwood,"GARDNER, Jack",VS,Other,1572.0,3.45
+2026,333,Ringwood,"HALSE, Rachel",ALP,Labor,8270.0,18.16
+2026,333,Ringwood,"HUANG, Elaine",FF,Other,900.0,1.98
+2026,333,Ringwood,"McGOWAN, Nick",LIB,Coalition,18752.0,41.17
+2026,333,Ringwood,"MILLS, Amy",GRN,Greens,7362.0,16.16
+2026,333,Ringwood,"NORTON, Christopher William",DLP,Other,235.0,0.52
+2026,333,Ringwood,"O'CONNOR, John",ON,One Nation,5015.0,11.01
+2026,333,Ringwood,"WALKER, Lyndon",AJP,Other,562.0,1.23
+2026,334,Ripon,"ANDREI, Trevor Scott",IND,Independent,143.0,0.33
+2026,334,Ripon,"ARMSTRONG, Jo",NAT,Coalition,3583.0,8.26
+2026,334,Ripon,"BARRY, Jeff",LDP,Other,202.0,0.47
+2026,334,Ripon,"BRENNAN-JONES, Taylah",VS,Other,724.0,1.67
+2026,334,Ripon,"BUXTON, Donna",ON,One Nation,14171.0,32.65
+2026,334,Ripon,"DRYLIE, Tim",GRN,Greens,4175.0,9.62
+2026,334,Ripon,"HAYLETT, Martha",ALP,Labor,7636.0,17.6
+2026,334,Ripon,"MCGRATH, Mark",FF,Other,720.0,1.66
+2026,334,Ripon,"QUINCE, Bernard",IND,Independent,177.0,0.41
+2026,334,Ripon,"READ, Megan",LIB,Coalition,10540.0,24.29
+2026,334,Ripon,"SKRUZNY, Ronald",DLP,Other,230.0,0.53
+2026,334,Ripon,"WOJTKOWSKI, Krzysztof",SFF,Other,1096.0,2.53
+2026,335,Rowville,"DOBRZYNSKI, Fiona",FF,Other,1107.0,2.66
+2026,335,Rowville,"HIEMSTRA, Lars",VS,Other,960.0,2.3
+2026,335,Rowville,"MASSEY, David",GRN,Greens,4950.0,11.88
+2026,335,Rowville,"ROBSON, Scott",LDP,Other,332.0,0.8
+2026,335,Rowville,"SHAHBAZ, Muhammad",ALP,Labor,6320.0,15.16
+2026,335,Rowville,"WATT, Bradley",ON,One Nation,7533.0,18.07
+2026,335,Rowville,"WILLIAMS, Max",LIB,Coalition,20479.0,49.13
+2026,336,Sandringham,"BLIGHT, Anthony",ON,One Nation,4433.0,10.22
+2026,336,Sandringham,"FOTAKIS, Timon",GRN,Greens,7292.0,16.82
+2026,336,Sandringham,"ROWSWELL, Brad",LIB,Coalition,23903.0,55.12
+2026,336,Sandringham,"SAGRIS-DESMOND, Anastasia",ALP,Labor,6197.0,14.29
+2026,336,Sandringham,"STEVENSON, Lauren",VS,Other,1540.0,3.55
+2026,337,Shepparton,"BRYANT, Phillip",ON,One Nation,12893.0,30.83
+2026,337,Shepparton,"COSTA, Lou",IND,Independent,4608.0,11.02
+2026,337,Shepparton,"FIN, Cayla",ALP,Labor,2414.0,5.77
+2026,337,Shepparton,"HOCKING, Karen",VS,Other,481.0,1.15
+2026,337,Shepparton,"MURPHY-GINGER, Faith",AJP,Other,365.0,0.87
+2026,337,Shepparton,"SALI, Shane",NAT,Coalition,18377.0,43.95
+2026,337,Shepparton,"VARKEY, Johnson",IND,Independent,239.0,0.57
+2026,337,Shepparton,"VERNEY, Grace",GRN,Greens,1768.0,4.23
+2026,337,Shepparton,"WHITE, Alison",FF,Other,668.0,1.6
+2026,338,South Barwon,"BARRON, Alan",FF,Other,959.0,1.97
+2026,338,South Barwon,"GEARD, Josh",ON,One Nation,9415.0,19.39
+2026,338,South Barwon,"GORMAN, Madilyn",VS,Other,1120.0,2.31
+2026,338,South Barwon,"HEDLEY, Freya",Socialist Alliance,Other,367.0,0.76
+2026,338,South Barwon,"NELSON, Ron",IND,Independent,2715.0,5.59
+2026,338,South Barwon,"PETTIT, Libby",LIB,Coalition,16722.0,34.43
+2026,338,South Barwon,"SCHERRER, Izzy",GRN,Greens,8898.0,18.32
+2026,338,South Barwon,"THISTLETON, Rebecca",ALP,Labor,8368.0,17.23
+2026,339,South-West Coast,"BRITNELL, Roma",LIB,Coalition,20472.0,44.0
+2026,339,South-West Coast,"BUCHAN, Tamhas",FF,Other,1222.0,2.63
+2026,339,South-West Coast,"GOVANSTONE, Andrew",ALP,Labor,5554.0,11.94
+2026,339,South-West Coast,"HUGHES, Richard",ON,One Nation,12941.0,27.82
+2026,339,South-West Coast,"SHEPPARD, Hera",VS,Other,1088.0,2.34
+2026,339,South-West Coast,"WATTS, Silver Rose",GRN,Greens,5245.0,11.27
+2026,340,St Albans,"COWELL, John",ON,One Nation,5648.0,17.46
+2026,340,St Albans,DAVINDER KAUR,The Republican,Other,155.0,0.48
+2026,340,St Albans,"DUNSTAN, Rob",LIB,Coalition,8415.0,26.01
+2026,340,St Albans,"HAKIZIMANA, Alex",FF,Other,578.0,1.79
+2026,340,St Albans,"HUYNH, Thuc Bao",GRN,Greens,3736.0,11.55
+2026,340,St Albans,"JANTEN, Kerry",IND,Independent,226.0,0.7
+2026,340,St Albans,"NGUYEN, Leanna",VS,Other,2327.0,7.19
+2026,340,St Albans,"SULEYMAN, Natalie",ALP,Labor,9955.0,30.77
+2026,340,St Albans,"WALKER, Luân",WEST,Other,1309.0,4.05
+2026,341,Sunbury,"BATRES, Elmer",FF,Other,770.0,1.89
+2026,341,Sunbury,"BETHI, Bhasker Reddy",The Republican,Other,52.0,0.13
+2026,341,Sunbury,"BREMNER, Adam",VS,Other,2519.0,6.19
+2026,341,Sunbury,"BULL, Josh",ALP,Labor,6983.0,17.15
+2026,341,Sunbury,"COTTOM, Simmone",LIB,Coalition,12341.0,30.31
+2026,341,Sunbury,"DABROWSKI, Elita",ON,One Nation,12493.0,30.69
+2026,341,Sunbury,"GRANGER-BROWN, Lauren",GRN,Greens,3815.0,9.37
+2026,341,Sunbury,"MEDCRAFT, Steve Jack",IND,Independent,431.0,1.06
+2026,341,Sunbury,"MOHR, Rohanna",AJP,Other,694.0,1.7
+2026,341,Sunbury,"STAFFORD, John",DLP,Other,366.0,0.9
+2026,341,Sunbury,"VINE, Geoff",WEST,Other,247.0,0.61
+2026,342,Sydenham,"BAUCH, Joh",ON,One Nation,11960.0,26.1
+2026,342,Sydenham,"CROES, Nancy G",FF,Other,1312.0,2.86
+2026,342,Sydenham,"JANE, Maggie",GRN,Greens,4224.0,9.22
+2026,342,Sydenham,"KERR, Maria",IND,Independent,1082.0,2.36
+2026,342,Sydenham,"KHAN, Shania",VS,Other,1588.0,3.47
+2026,342,Sydenham,"LANCASHIRE, Bruce",WEST,Other,454.0,0.99
+2026,342,Sydenham,"LANKALA KENDERLA, Laxmi",The Republican,Other,184.0,0.4
+2026,342,Sydenham,"MOUSSI, Nathalie",LIB,Coalition,13124.0,28.64
+2026,342,Sydenham,"POON, Bruce",AJP,Other,560.0,1.22
+2026,342,Sydenham,"RASIC, Uros",ALP,Labor,9606.0,20.97
+2026,342,Sydenham,"SINCLAIR, Brandon",DLP,Other,575.0,1.25
+2026,342,Sydenham,"VANDENBERG, Ashleigh",IND,Independent,1150.0,2.51
+2026,343,Tarneit,"AHMED, Rahima Ibrahim",IND,Independent,253.0,0.54
+2026,343,Tarneit,"ELSBURY, Andrew",WEST,Other,1882.0,4.01
+2026,343,Tarneit,"ISLAM, SM Zaberul",IND,Independent,243.0,0.52
+2026,343,Tarneit,"MOINUDDIN, Aijaz",IND,Independent,614.0,1.31
+2026,343,Tarneit,"NIYONGABIRE, Horizana",FF,Other,927.0,1.98
+2026,343,Tarneit,"RAHN, Maurita",AJP,Other,439.0,0.94
+2026,343,Tarneit,"RIFAI, A. Raheem",GRN,Greens,7298.0,15.57
+2026,343,Tarneit,"SUDHAGANI, Sindhu",The Republican,Other,326.0,0.7
+2026,343,Tarneit,"UPPARLAPALLE, Venkat Ram",LIB,Coalition,13455.0,28.7
+2026,343,Tarneit,"VAN KEULEN, Leah",VS,Other,1951.0,4.16
+2026,343,Tarneit,"VILLAGONZALO, Walter",ON,One Nation,9279.0,19.79
+2026,343,Tarneit,"WIGHT, Dylan",ALP,Labor,10216.0,21.79
+2026,344,Thomastown,"ANTHONY, Nadia",ON,One Nation,8638.0,20.95
+2026,344,Thomastown,"HALFPENNY, Bronwyn",ALP,Labor,10942.0,26.54
+2026,344,Thomastown,"RANCIE, Rob",FF,Other,1707.0,4.14
+2026,344,Thomastown,"REDDY, Priya",VS,Other,4192.0,10.17
+2026,344,Thomastown,"STOJCEVSKI, Belinda",LIB,Coalition,11454.0,27.79
+2026,344,Thomastown,"TREWELLA, Gavin",GRN,Greens,4290.0,10.41
+2026,345,Warrandyte,"BURNSIDE, Mark",ON,One Nation,5697.0,12.97
+2026,345,Warrandyte,"MURADIAN, Vanessa",GRN,Greens,5960.0,13.57
+2026,345,Warrandyte,"PATERSON, Rebecca",ALP,Labor,6071.0,13.82
+2026,345,Warrandyte,"SCHWAB, Caleb",LDP,Other,385.0,0.88
+2026,345,Warrandyte,"STANLEY, John",VS,Other,1350.0,3.07
+2026,345,Warrandyte,"WERNER, Nicole",LIB,Coalition,24472.0,55.7
+2026,346,Wendouree,"ADDISON, Juliana",ALP,Labor,10817.0,24.23
+2026,346,Wendouree,"BURNS, Ellen",GRN,Greens,7130.0,15.97
+2026,346,Wendouree,"BYRNE, Ruth",FF,Other,1224.0,2.74
+2026,346,Wendouree,"COLLINS, Melissa",AJP,Other,1033.0,2.31
+2026,346,Wendouree,"MEAGHER, Chris",VS,Other,1409.0,3.16
+2026,346,Wendouree,"ROBINSON, Stuart",ON,One Nation,10431.0,23.37
+2026,346,Wendouree,"RONAN, Gav",LIB,Coalition,12593.0,28.21
+2026,347,Werribee,"CLARK, Reece",LIB,Coalition,12911.0,25.9
+2026,347,Werribee,"EMERSON, Matt",FF,Other,1433.0,2.87
+2026,347,Werribee,"HOPPER, Paul",WEST,Other,4115.0,8.25
+2026,347,Werribee,"KAYAGURLA, Sandhya",The Republican,Other,156.0,0.31
+2026,347,Werribee,"KUMAR, Tushar",GRN,Greens,5137.0,10.3
+2026,347,Werribee,"LISTER, John",ALP,Labor,11117.0,22.3
+2026,347,Werribee,"MUNRO, Sue",VS,Other,2660.0,5.34
+2026,347,Werribee,"ORCHARD, Jeremy",DLP,Other,355.0,0.71
+2026,347,Werribee,"PATERAS, Paul",ON,One Nation,11659.0,23.39
+2026,347,Werribee,"RAIZADA, Monica Sharma",IND,Independent,313.0,0.63
+2026,348,Williamstown,"BRIFFA, Tony",IND,Independent,3049.0,7.57
+2026,348,Williamstown,"GANNON, Gill",WEST,Other,3213.0,7.98
+2026,348,Williamstown,"HOCKING, Ben",GRN,Greens,6833.0,16.98
+2026,348,Williamstown,"HORNE, Melissa",ALP,Labor,8497.0,21.11
+2026,348,Williamstown,"LINDEMANN, Paul",LIB,Coalition,8770.0,21.79
+2026,348,Williamstown,"LOUGHNAN, Catherine",ON,One Nation,6434.0,15.98
+2026,348,Williamstown,"MARTIN, Oskar",VS,Other,2847.0,7.07
+2026,348,Williamstown,"O'REGAN, Bruce",FF,Other,548.0,1.36
+2026,348,Williamstown,"YARRA, Sagar Reddy",The Republican,Other,60.0,0.15
+2026,349,Yan Yean,"BELL, Andrew",VS,Other,938.0,2.08
+2026,349,Yan Yean,"CHEERS, Troy",LDP,Other,219.0,0.49
+2026,349,Yan Yean,"DOW, Amanda",LIB,Coalition,16044.0,35.6
+2026,349,Yan Yean,"HALL, James",FF,Other,956.0,2.12
+2026,349,Yan Yean,"JOHNSON, Jeremy",ON,One Nation,13104.0,29.08
+2026,349,Yan Yean,"KATHAGE, Lauren",ALP,Labor,8542.0,18.96
+2026,349,Yan Yean,"MOHAMMED, Gufran",GRN,Greens,4365.0,9.69
+2026,349,Yan Yean,"OKATAN, Sinan",AJP,Other,896.0,1.99
+2026,350,Narracan,"DETHLEFS, Geoff",FF,Other,1470.0,3.13
+2026,350,Narracan,"FARNHAM, Wayne",LIB,Coalition,16818.0,35.77
+2026,350,Narracan,"LANGLEY, Jannette",ALP,Labor,4543.0,9.66
+2026,350,Narracan,"LUCAS, Ben",ON,One Nation,18299.0,38.92
+2026,350,Narracan,"PAGE, Moss",VS,Other,1138.0,2.42
+2026,350,Narracan,"WEAVER, Alyssa",GRN,Greens,4747.0,10.1

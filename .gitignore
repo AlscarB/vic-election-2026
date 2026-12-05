@@ -1,0 +1,15 @@
+# Downloaded VEC pages: big, re-creatable, and not ours to republish
+data/cache/
+# Single-district scraper test runs
+data/test/
+# Python junk
+__pycache__/
+*.pyc
+.venv/
+# Never commit credentials
+.env
+# Streamlit login details (the .example copy IS committed)
+.streamlit/secrets.toml
+# Raw ABS downloads (~210 MB): too big for GitHub, and anyone can re-download
+# them (links in the README). The converted results in data/census/ ARE committed.
+data/census_input/

@@ -1,0 +1,82 @@
+DistrictID,DistrictName,Pair2022,Pair2026,SamePair,MeasuredFor,Tcp2022,Tcp2026,TcpSwing
+263,Albert Park,Coalition v Labor,Coalition v Greens,No,Labor,60.88,,
+264,Ashwood,Coalition v Labor,Coalition v Labor,Yes,Labor,56.46,37.33,-19.13
+265,Bass,Coalition v Labor,Coalition v One Nation,No,Labor,50.25,,
+266,Bayswater,Coalition v Labor,Coalition v Labor,Yes,Labor,54.13,37.84,-16.29
+267,Bellarine,Coalition v Labor,Coalition v Labor,Yes,Labor,56.94,40.87,-16.07
+268,Benambra,Coalition v Independent,Coalition v Independent,Yes,Coalition,51.11,50.2,-0.91
+269,Bendigo East,Coalition v Labor,Coalition v Labor,Yes,Labor,60.91,33.27,-27.64
+270,Bendigo West,Coalition v Labor,Coalition v Labor,Yes,Labor,64.35,42.73,-21.62
+271,Bentleigh,Coalition v Labor,Coalition v Labor,Yes,Labor,57.96,38.09,-19.87
+272,Berwick,Coalition v Labor,Coalition v Labor,Yes,Coalition,54.71,71.63,16.92
+273,Box Hill,Coalition v Labor,Coalition v Labor,Yes,Labor,56.79,41.47,-15.32
+274,Brighton,Coalition v Labor,Coalition v Greens,No,Coalition,54.21,69.11,
+275,Broadmeadows,Coalition v Labor,Coalition v Labor,Yes,Labor,65.45,56.55,-8.9
+276,Brunswick,Greens v Labor,Greens v Labor,Yes,Greens,63.46,73.17,9.71
+277,Bulleen,Coalition v Labor,Coalition v Labor,Yes,Coalition,55.94,71.83,15.89
+278,Bundoora,Coalition v Labor,Coalition v Labor,Yes,Labor,62.74,43.97,-18.77
+279,Carrum,Coalition v Labor,Coalition v Labor,Yes,Labor,59.94,39.37,-20.57
+280,Caulfield,Coalition v Labor,Coalition v Greens,No,Coalition,52.1,65.32,
+281,Clarinda,Coalition v Labor,Coalition v Labor,Yes,Labor,60.37,45.14,-15.23
+282,Cranbourne,Coalition v Labor,Coalition v Labor,Yes,Labor,59.0,40.84,-18.16
+283,Croydon,Coalition v Labor,Coalition v Labor,Yes,Coalition,51.33,64.04,12.71
+284,Dandenong,Coalition v Labor,Coalition v Labor,Yes,Labor,69.11,53.53,-15.58
+285,Eildon,Coalition v Labor,Coalition v One Nation,No,Coalition,57.08,61.22,
+286,Eltham,Coalition v Labor,Coalition v Greens,No,Labor,58.68,,
+287,Essendon,Coalition v Labor,Coalition v Labor,Yes,Labor,62.98,47.5,-15.48
+288,Eureka,Coalition v Labor,Coalition v Labor,Yes,Labor,56.94,38.22,-18.72
+289,Euroa,Coalition v Labor,Coalition v One Nation,No,Coalition,59.91,63.05,
+290,Evelyn,Coalition v Labor,Coalition v Greens,No,Coalition,55.21,69.51,
+291,Footscray,Greens v Labor,Greens v Labor,Yes,Labor,54.29,39.32,-14.97
+292,Frankston,Coalition v Labor,Coalition v Labor,Yes,Labor,58.65,42.02,-16.63
+293,Geelong,Coalition v Labor,Coalition v Labor,Yes,Labor,63.8,42.53,-21.27
+294,Gippsland East,Coalition v Labor,Coalition v One Nation,No,Coalition,73.92,59.2,
+295,Gippsland South,Coalition v Labor,Coalition v One Nation,No,Coalition,65.25,62.59,
+296,Glen Waverley,Coalition v Labor,Coalition v Labor,Yes,Labor,53.3,36.09,-17.21
+298,Hastings,Coalition v Labor,Coalition v Labor,Yes,Labor,51.2,33.42,-17.78
+299,Hawthorn,Coalition v Independent,Coalition v Independent,Yes,Coalition,51.46,56.99,5.53
+301,Kalkallo,Coalition v Labor,Coalition v Labor,Yes,Labor,66.43,40.36,-26.07
+302,Kew,Coalition v Independent,Coalition v Independent,Yes,Coalition,53.73,63.77,10.04
+303,Kororoit,Coalition v Labor,Coalition v Labor,Yes,Labor,64.25,43.96,-20.29
+304,Lara,Coalition v Labor,Labor v One Nation,No,Labor,66.15,46.54,
+305,Laverton,Coalition v Labor,Coalition v Labor,Yes,Labor,68.01,53.71,-14.3
+306,Lowan,Coalition v Labor,Coalition v One Nation,No,Coalition,71.61,61.35,
+307,Macedon,Coalition v Labor,Coalition v Labor,Yes,Labor,59.51,40.16,-19.35
+308,Malvern,Coalition v Labor,Coalition v Greens,No,Coalition,58.28,69.97,
+309,Melbourne,Greens v Labor,Coalition v Greens,No,Greens,60.16,67.86,
+311,Mildura,Coalition v Independent,Coalition v One Nation,No,Coalition,51.34,56.57,
+312,Mill Park,Coalition v Labor,Coalition v Labor,Yes,Labor,61.43,39.98,-21.45
+313,Monbulk,Coalition v Labor,Coalition v Labor,Yes,Labor,57.56,44.82,-12.74
+314,Mordialloc,Coalition v Labor,Coalition v Labor,Yes,Labor,57.97,37.95,-20.02
+315,Mornington,Coalition v Independent,Coalition v Independent,Yes,Coalition,50.68,71.95,21.27
+316,Morwell,Coalition v Labor,Coalition v One Nation,No,Coalition,54.65,55.08,
+317,Mulgrave,Coalition v Labor,Coalition v Labor,Yes,Labor,60.2,45.64,-14.56
+318,Murray Plains,Coalition v Labor,Coalition v One Nation,No,Coalition,72.89,52.07,
+319,Narre Warren North,Coalition v Labor,Coalition v Labor,Yes,Labor,59.16,41.89,-17.27
+320,Narre Warren South,Coalition v Labor,Coalition v Labor,Yes,Labor,58.5,47.24,-11.26
+321,Nepean,Coalition v Labor,Coalition v Greens,No,Coalition,56.68,67.25,
+322,Niddrie,Coalition v Labor,Coalition v Labor,Yes,Labor,57.1,35.87,-21.23
+323,Northcote,Greens v Labor,Greens v Labor,Yes,Labor,50.22,40.43,-9.79
+324,Oakleigh,Coalition v Labor,Coalition v Labor,Yes,Labor,63.45,47.73,-15.72
+325,Ovens Valley,Coalition v Labor,Coalition v One Nation,No,Coalition,67.97,63.74,
+326,Pakenham,Coalition v Labor,Coalition v One Nation,No,Labor,49.88,,
+327,Pascoe Vale,Greens v Labor,Greens v Labor,Yes,Labor,52.36,44.45,-7.91
+328,Point Cook,Coalition v Labor,Coalition v Labor,Yes,Labor,58.36,43.26,-15.1
+329,Polwarth,Coalition v Labor,Coalition v Greens,No,Coalition,51.82,62.61,
+330,Prahran,Coalition v Greens,Coalition v Greens,Yes,Greens,62.32,48.76,-13.56
+331,Preston,Greens v Labor,Greens v Labor,Yes,Labor,52.16,43.0,-9.16
+332,Richmond,Greens v Labor,Greens v Labor,Yes,Greens,57.24,60.44,3.2
+333,Ringwood,Coalition v Labor,Coalition v Labor,Yes,Labor,58.34,40.09,-18.25
+335,Rowville,Coalition v Labor,Coalition v Labor,Yes,Coalition,53.72,72.64,18.92
+336,Sandringham,Coalition v Labor,Coalition v Labor,Yes,Coalition,55.15,69.23,14.08
+337,Shepparton,Coalition v Independent,Coalition v One Nation,No,Coalition,52.74,64.42,
+338,South Barwon,Coalition v Labor,Coalition v Labor,Yes,Labor,59.81,39.22,-20.59
+339,South-West Coast,Coalition v Labor,Coalition v One Nation,No,Coalition,58.0,66.41,
+340,St Albans,Coalition v Labor,Coalition v Labor,Yes,Labor,59.43,52.46,-6.97
+342,Sydenham,Coalition v Labor,Coalition v Labor,Yes,Labor,58.73,37.81,-20.92
+343,Tarneit,Coalition v Labor,Coalition v Labor,Yes,Labor,62.58,44.93,-17.65
+344,Thomastown,Coalition v Labor,Coalition v Labor,Yes,Labor,66.0,46.53,-19.47
+345,Warrandyte,Coalition v Labor,Coalition v Labor,Yes,Coalition,54.15,72.52,18.37
+346,Wendouree,Coalition v Labor,Coalition v Labor,Yes,Labor,63.46,44.4,-19.06
+347,Werribee,Coalition v Labor,Coalition v Labor,Yes,Labor,60.5,42.56,-17.94
+349,Yan Yean,Coalition v Labor,Coalition v Labor,Yes,Labor,54.45,36.72,-17.73

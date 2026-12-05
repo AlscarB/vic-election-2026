@@ -1,0 +1,13 @@
+# Scraper + loader
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+mysql-connector-python>=8.0
+# Dashboard
+streamlit>=1.50
+plotly>=6.0
+pandas>=2.0
+sqlalchemy>=2.0
+numpy>=1.26
+# Census conversion (reads the ABS Excel files)
+openpyxl>=3.1

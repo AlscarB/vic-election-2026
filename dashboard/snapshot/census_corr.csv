@@ -1,0 +1,169 @@
+Measure,PartyGroup,Outcome,Districts,r
+Median age,Other,Swing,87,0.063
+Median age,Independent,Swing,81,-0.103
+Median age,Greens,Swing,87,-0.253
+Median age,Coalition,Swing,87,-0.378
+Median age,Labor,Swing,87,0.241
+Median age,One Nation,Swing,87,0.285
+Median household income ($/wk),Other,Swing,87,0.307
+Median household income ($/wk),Independent,Swing,81,0.202
+Median household income ($/wk),Greens,Swing,87,-0.17
+Median household income ($/wk),Coalition,Swing,87,0.61
+Median household income ($/wk),Labor,Swing,87,-0.13
+Median household income ($/wk),One Nation,Swing,87,-0.679
+% aged 20-34,Other,Swing,87,0.217
+% aged 20-34,Independent,Swing,81,0.173
+% aged 20-34,Greens,Swing,87,-0.062
+% aged 20-34,Coalition,Swing,87,0.277
+% aged 20-34,Labor,Swing,87,0.014
+% aged 20-34,One Nation,Swing,87,-0.454
+% aged 65+,Other,Swing,87,0.068
+% aged 65+,Independent,Swing,81,-0.111
+% aged 65+,Greens,Swing,87,-0.228
+% aged 65+,Coalition,Swing,87,-0.367
+% aged 65+,Labor,Swing,87,0.232
+% aged 65+,One Nation,Swing,87,0.28
+% born overseas,Other,Swing,87,-0.08
+% born overseas,Independent,Swing,81,0.122
+% born overseas,Greens,Swing,87,0.201
+% born overseas,Coalition,Swing,87,0.541
+% born overseas,Labor,Swing,87,-0.106
+% born overseas,One Nation,Swing,87,-0.508
+% other language at home,Other,Swing,87,-0.18
+% other language at home,Independent,Swing,81,0.109
+% other language at home,Greens,Swing,87,0.275
+% other language at home,Coalition,Swing,87,0.446
+% other language at home,Labor,Swing,87,-0.14
+% other language at home,One Nation,Swing,87,-0.376
+% bachelor degree or higher,Other,Swing,87,0.556
+% bachelor degree or higher,Independent,Swing,81,0.267
+% bachelor degree or higher,Greens,Swing,87,-0.328
+% bachelor degree or higher,Coalition,Swing,87,0.604
+% bachelor degree or higher,Labor,Swing,87,0.048
+% bachelor degree or higher,One Nation,Swing,87,-0.905
+% no religion,Other,Swing,87,0.484
+% no religion,Independent,Swing,81,0.001
+% no religion,Greens,Swing,87,-0.363
+% no religion,Coalition,Swing,87,-0.176
+% no religion,Labor,Swing,87,0.184
+% no religion,One Nation,Swing,87,-0.074
+% renting,Other,Swing,87,0.351
+% renting,Independent,Swing,81,0.133
+% renting,Greens,Swing,87,-0.155
+% renting,Coalition,Swing,87,0.27
+% renting,Labor,Swing,87,0.145
+% renting,One Nation,Swing,87,-0.527
+% owned outright,Other,Swing,87,0.055
+% owned outright,Independent,Swing,81,-0.113
+% owned outright,Greens,Swing,87,-0.205
+% owned outright,Coalition,Swing,87,-0.306
+% owned outright,Labor,Swing,87,0.212
+% owned outright,One Nation,Swing,87,0.241
+% with a mortgage,Other,Swing,87,-0.452
+% with a mortgage,Independent,Swing,81,-0.029
+% with a mortgage,Greens,Swing,87,0.383
+% with a mortgage,Coalition,Swing,87,0.011
+% with a mortgage,Labor,Swing,87,-0.413
+% with a mortgage,One Nation,Swing,87,0.356
+% low-income households,Other,Swing,87,-0.014
+% low-income households,Independent,Swing,81,-0.169
+% low-income households,Greens,Swing,87,-0.036
+% low-income households,Coalition,Swing,87,-0.523
+% low-income households,Labor,Swing,87,0.284
+% low-income households,One Nation,Swing,87,0.413
+% high-income households,Other,Swing,87,0.457
+% high-income households,Independent,Swing,81,0.206
+% high-income households,Greens,Swing,87,-0.293
+% high-income households,Coalition,Swing,87,0.607
+% high-income households,Labor,Swing,87,-0.022
+% high-income households,One Nation,Swing,87,-0.778
+Unemployment rate (%),Other,Swing,87,-0.255
+Unemployment rate (%),Independent,Swing,81,-0.019
+Unemployment rate (%),Greens,Swing,87,0.38
+Unemployment rate (%),Coalition,Swing,87,0.2
+Unemployment rate (%),Labor,Swing,87,-0.102
+Unemployment rate (%),One Nation,Swing,87,-0.084
+Median age,Other,Vote 2026,87,-0.506
+Median age,Independent,Vote 2026,56,0.209
+Median age,Greens,Vote 2026,87,-0.347
+Median age,Coalition,Vote 2026,87,0.488
+Median age,Labor,Vote 2026,87,-0.55
+Median age,One Nation,Vote 2026,87,0.283
+Median household income ($/wk),Other,Vote 2026,87,0.039
+Median household income ($/wk),Independent,Vote 2026,56,0.06
+Median household income ($/wk),Greens,Vote 2026,87,0.343
+Median household income ($/wk),Coalition,Vote 2026,87,0.25
+Median household income ($/wk),Labor,Vote 2026,87,0.097
+Median household income ($/wk),One Nation,Vote 2026,87,-0.681
+% aged 20-34,Other,Vote 2026,87,0.483
+% aged 20-34,Independent,Vote 2026,56,-0.171
+% aged 20-34,Greens,Vote 2026,87,0.696
+% aged 20-34,Coalition,Vote 2026,87,-0.433
+% aged 20-34,Labor,Vote 2026,87,0.286
+% aged 20-34,One Nation,Vote 2026,87,-0.454
+% aged 65+,Other,Vote 2026,87,-0.526
+% aged 65+,Independent,Vote 2026,56,0.224
+% aged 65+,Greens,Vote 2026,87,-0.357
+% aged 65+,Coalition,Vote 2026,87,0.466
+% aged 65+,Labor,Vote 2026,87,-0.516
+% aged 65+,One Nation,Vote 2026,87,0.281
+% born overseas,Other,Vote 2026,87,0.291
+% born overseas,Independent,Vote 2026,56,-0.191
+% born overseas,Greens,Vote 2026,87,0.198
+% born overseas,Coalition,Vote 2026,87,-0.147
+% born overseas,Labor,Vote 2026,87,0.622
+% born overseas,One Nation,Vote 2026,87,-0.523
+% other language at home,Other,Vote 2026,87,0.349
+% other language at home,Independent,Vote 2026,56,-0.166
+% other language at home,Greens,Vote 2026,87,0.076
+% other language at home,Coalition,Vote 2026,87,-0.231
+% other language at home,Labor,Vote 2026,87,0.664
+% other language at home,One Nation,Vote 2026,87,-0.39
+% bachelor degree or higher,Other,Vote 2026,87,0.13
+% bachelor degree or higher,Independent,Vote 2026,56,0.085
+% bachelor degree or higher,Greens,Vote 2026,87,0.681
+% bachelor degree or higher,Coalition,Vote 2026,87,0.169
+% bachelor degree or higher,Labor,Vote 2026,87,0.039
+% bachelor degree or higher,One Nation,Vote 2026,87,-0.905
+% no religion,Other,Vote 2026,87,-0.158
+% no religion,Independent,Vote 2026,56,0.101
+% no religion,Greens,Vote 2026,87,0.393
+% no religion,Coalition,Vote 2026,87,0.145
+% no religion,Labor,Vote 2026,87,-0.526
+% no religion,One Nation,Vote 2026,87,-0.057
+% renting,Other,Vote 2026,87,0.395
+% renting,Independent,Vote 2026,56,-0.039
+% renting,Greens,Vote 2026,87,0.695
+% renting,Coalition,Vote 2026,87,-0.326
+% renting,Labor,Vote 2026,87,0.174
+% renting,One Nation,Vote 2026,87,-0.525
+% owned outright,Other,Vote 2026,87,-0.488
+% owned outright,Independent,Vote 2026,56,0.21
+% owned outright,Greens,Vote 2026,87,-0.424
+% owned outright,Coalition,Vote 2026,87,0.487
+% owned outright,Labor,Vote 2026,87,-0.419
+% owned outright,One Nation,Vote 2026,87,0.239
+% with a mortgage,Other,Vote 2026,87,0.026
+% with a mortgage,Independent,Vote 2026,56,-0.169
+% with a mortgage,Greens,Vote 2026,87,-0.384
+% with a mortgage,Coalition,Vote 2026,87,-0.096
+% with a mortgage,Labor,Vote 2026,87,0.227
+% with a mortgage,One Nation,Vote 2026,87,0.356
+% low-income households,Other,Vote 2026,87,-0.088
+% low-income households,Independent,Vote 2026,56,0.024
+% low-income households,Greens,Vote 2026,87,-0.171
+% low-income households,Coalition,Vote 2026,87,-0.083
+% low-income households,Labor,Vote 2026,87,-0.201
+% low-income households,One Nation,Vote 2026,87,0.417
+% high-income households,Other,Vote 2026,87,-0.033
+% high-income households,Independent,Vote 2026,56,0.125
+% high-income households,Greens,Vote 2026,87,0.408
+% high-income households,Coalition,Vote 2026,87,0.348
+% high-income households,Labor,Vote 2026,87,0.002
+% high-income households,One Nation,Vote 2026,87,-0.779
+Unemployment rate (%),Other,Vote 2026,87,0.447
+Unemployment rate (%),Independent,Vote 2026,56,-0.241
+Unemployment rate (%),Greens,Vote 2026,87,0.011
+Unemployment rate (%),Coalition,Vote 2026,87,-0.445
+Unemployment rate (%),Labor,Vote 2026,87,0.639
+Unemployment rate (%),One Nation,Vote 2026,87,-0.083

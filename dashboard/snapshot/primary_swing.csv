@@ -1,0 +1,517 @@
+DistrictID,DistrictName,PartyGroup,Pct2022,Pct2026,Swing
+263,Albert Park,Other,6.97,4.03,-2.94
+263,Albert Park,Independent,5.87,7.61,1.74
+263,Albert Park,Greens,20.91,22.58,1.67
+263,Albert Park,Coalition,29.81,38.16,8.35
+263,Albert Park,Labor,36.45,17.82,-18.63
+263,Albert Park,One Nation,,9.8,9.8
+264,Ashwood,Other,5.13,4.35,-0.78
+264,Ashwood,Independent,2.62,4.53,1.91
+264,Ashwood,Labor,40.29,17.23,-23.06
+264,Ashwood,Coalition,37.17,47.14,9.97
+264,Ashwood,Greens,14.79,17.91,3.12
+264,Ashwood,One Nation,,8.84,8.84
+265,Bass,Coalition,43.45,34.97,-8.48
+265,Bass,Greens,8.14,13.36,5.22
+265,Bass,Labor,32.55,14.61,-17.94
+265,Bass,Independent,4.45,,-4.45
+265,Bass,Other,11.42,5.47,-5.95
+265,Bass,One Nation,,31.59,31.59
+266,Bayswater,Other,13.56,6.96,-6.6
+266,Bayswater,Independent,2.09,1.47,-0.62
+266,Bayswater,Greens,7.4,14.56,7.16
+266,Bayswater,Labor,41.34,18.59,-22.75
+266,Bayswater,Coalition,35.62,38.31,2.69
+266,Bayswater,One Nation,,20.11,20.11
+267,Bellarine,Other,7.93,2.83,-5.1
+267,Bellarine,Independent,4.58,2.29,-2.29
+267,Bellarine,Coalition,33.12,36.7,3.58
+267,Bellarine,Labor,42.63,22.6,-20.03
+267,Bellarine,Greens,11.74,16.8,5.06
+267,Bellarine,One Nation,,18.78,18.78
+268,Benambra,Greens,3.87,4.24,0.37
+268,Benambra,Other,8.44,5.02,-3.42
+268,Benambra,Independent,31.7,31.99,0.29
+268,Benambra,Labor,13.07,3.89,-9.18
+268,Benambra,Coalition,42.93,28.05,-14.88
+268,Benambra,One Nation,,26.8,26.8
+269,Bendigo East,Labor,48.3,16.89,-31.41
+269,Bendigo East,Other,6.44,8.03,1.59
+269,Bendigo East,Independent,3.52,2.28,-1.24
+269,Bendigo East,One Nation,5.7,22.09,16.39
+269,Bendigo East,Coalition,27.38,38.7,11.32
+269,Bendigo East,Greens,8.66,12.01,3.35
+270,Bendigo West,Independent,3.3,,-3.3
+270,Bendigo West,Labor,46.47,19.6,-26.87
+270,Bendigo West,Other,13.73,11.6,-2.13
+270,Bendigo West,Coalition,24.99,27.94,2.95
+270,Bendigo West,Greens,11.51,17.13,5.62
+270,Bendigo West,One Nation,,23.73,23.73
+271,Bentleigh,Greens,10.74,13.2,2.46
+271,Bentleigh,Independent,1.75,,-1.75
+271,Bentleigh,Other,5.38,3.71,-1.67
+271,Bentleigh,Labor,45.78,23.48,-22.3
+271,Bentleigh,Coalition,36.35,46.36,10.01
+271,Bentleigh,One Nation,,13.26,13.26
+272,Berwick,Coalition,45.23,47.86,2.63
+272,Berwick,Other,9.23,4.65,-4.58
+272,Berwick,Greens,9.7,12.89,3.19
+272,Berwick,Labor,35.84,14.97,-20.87
+272,Berwick,Independent,,0.63,0.63
+272,Berwick,One Nation,,19.0,19.0
+273,Box Hill,Other,7.34,5.53,-1.81
+273,Box Hill,Labor,41.35,21.13,-20.22
+273,Box Hill,Independent,2.03,4.44,2.41
+273,Box Hill,Greens,14.13,16.84,2.71
+273,Box Hill,Coalition,35.15,43.63,8.48
+273,Box Hill,One Nation,,8.42,8.42
+274,Brighton,Independent,12.51,0.52,-11.99
+274,Brighton,Labor,24.67,12.18,-12.49
+274,Brighton,Greens,13.79,17.56,3.77
+274,Brighton,Coalition,45.61,57.7,12.09
+274,Brighton,Other,3.42,3.79,0.37
+274,Brighton,One Nation,,8.24,8.24
+275,Broadmeadows,Greens,8.36,17.18,8.82
+275,Broadmeadows,Coalition,23.13,18.97,-4.16
+275,Broadmeadows,Independent,4.82,3.99,-0.83
+275,Broadmeadows,Other,17.97,15.94,-2.03
+275,Broadmeadows,Labor,45.71,26.08,-19.63
+275,Broadmeadows,One Nation,,17.84,17.84
+276,Brunswick,Other,15.35,19.74,4.39
+276,Brunswick,Independent,1.62,2.13,0.51
+276,Brunswick,Coalition,10.87,13.1,2.23
+276,Brunswick,Greens,43.64,44.0,0.36
+276,Brunswick,Labor,28.52,16.08,-12.44
+276,Brunswick,One Nation,,4.95,4.95
+277,Bulleen,Coalition,48.06,54.28,6.22
+277,Bulleen,Other,7.11,3.74,-3.37
+277,Bulleen,Labor,32.71,14.75,-17.96
+277,Bulleen,Independent,1.47,2.93,1.46
+277,Bulleen,Greens,10.65,11.81,1.16
+277,Bulleen,One Nation,,12.5,12.5
+278,Bundoora,Labor,47.82,24.02,-23.8
+278,Bundoora,Other,10.32,7.12,-3.2
+278,Bundoora,Independent,1.01,2.74,1.73
+278,Bundoora,Greens,13.17,15.53,2.36
+278,Bundoora,Coalition,27.68,32.5,4.82
+278,Bundoora,One Nation,,18.09,18.09
+279,Carrum,Coalition,30.35,33.61,3.26
+279,Carrum,Other,9.94,8.23,-1.71
+279,Carrum,Labor,49.85,21.39,-28.46
+279,Carrum,Greens,7.58,12.08,4.5
+279,Carrum,Independent,2.28,,-2.28
+279,Carrum,One Nation,,24.69,24.69
+280,Caulfield,Other,5.42,4.66,-0.76
+280,Caulfield,Labor,27.78,13.69,-14.09
+280,Caulfield,Greens,15.85,18.66,2.81
+280,Caulfield,Independent,6.5,1.34,-5.16
+280,Caulfield,Coalition,44.46,53.5,9.04
+280,Caulfield,One Nation,,8.16,8.16
+281,Clarinda,Other,7.43,4.2,-3.23
+281,Clarinda,Greens,7.96,11.43,3.47
+281,Clarinda,Coalition,28.58,33.14,4.56
+281,Clarinda,Labor,45.46,29.29,-16.17
+281,Clarinda,Independent,10.57,7.85,-2.72
+281,Clarinda,One Nation,,14.09,14.09
+282,Cranbourne,Other,20.12,9.51,-10.61
+282,Cranbourne,Independent,0.59,,-0.59
+282,Cranbourne,Labor,46.18,24.24,-21.94
+282,Cranbourne,Coalition,27.51,29.61,2.1
+282,Cranbourne,Greens,5.59,12.18,6.59
+282,Cranbourne,One Nation,,24.46,24.46
+283,Croydon,Other,12.12,6.22,-5.9
+283,Croydon,Labor,34.1,15.89,-18.21
+283,Croydon,Coalition,42.96,40.29,-2.67
+283,Croydon,Greens,10.82,15.0,4.18
+283,Croydon,One Nation,,18.32,18.32
+283,Croydon,Independent,,4.28,4.28
+284,Dandenong,Coalition,21.45,25.64,4.19
+284,Dandenong,Other,15.54,6.69,-8.85
+284,Dandenong,Greens,8.14,14.45,6.31
+284,Dandenong,Labor,54.87,34.64,-20.23
+284,Dandenong,Independent,,1.59,1.59
+284,Dandenong,One Nation,,16.99,16.99
+285,Eildon,Other,9.91,5.78,-4.13
+285,Eildon,Independent,2.45,6.38,3.93
+285,Eildon,Labor,28.97,9.6,-19.37
+285,Eildon,Coalition,47.45,34.85,-12.6
+285,Eildon,Greens,11.21,12.81,1.6
+285,Eildon,One Nation,,30.58,30.58
+286,Eltham,Greens,13.45,16.85,3.4
+286,Eltham,Other,6.44,6.29,-0.15
+286,Eltham,Coalition,35.61,39.52,3.91
+286,Eltham,Labor,44.5,21.39,-23.11
+286,Eltham,One Nation,,15.95,15.95
+287,Essendon,Coalition,29.45,30.03,0.58
+287,Essendon,Other,14.32,7.97,-6.35
+287,Essendon,Labor,41.07,18.39,-22.68
+287,Essendon,Greens,15.15,16.78,1.63
+287,Essendon,Independent,,14.94,14.94
+287,Essendon,One Nation,,11.88,11.88
+288,Eureka,Independent,4.35,4.52,0.17
+288,Eureka,Other,12.24,6.03,-6.21
+288,Eureka,Greens,10.8,14.56,3.76
+288,Eureka,Labor,40.96,16.89,-24.07
+288,Eureka,Coalition,31.65,27.84,-3.81
+288,Eureka,One Nation,,30.17,30.17
+289,Euroa,Other,10.5,5.66,-4.84
+289,Euroa,Greens,5.31,7.15,1.84
+289,Euroa,Coalition,53.79,44.15,-9.64
+289,Euroa,Labor,30.4,9.55,-20.85
+289,Euroa,One Nation,,33.48,33.48
+290,Evelyn,Independent,1.86,,-1.86
+290,Evelyn,Labor,32.7,12.55,-20.15
+290,Evelyn,Other,9.47,7.36,-2.11
+290,Evelyn,Greens,9.28,12.66,3.38
+290,Evelyn,Coalition,46.68,42.22,-4.46
+290,Evelyn,One Nation,,25.2,25.2
+291,Footscray,Labor,43.1,21.98,-21.12
+291,Footscray,Coalition,17.88,18.98,1.1
+291,Footscray,Other,16.59,17.75,1.16
+291,Footscray,Greens,22.42,24.17,1.75
+291,Footscray,Independent,,8.19,8.19
+291,Footscray,One Nation,,8.94,8.94
+292,Frankston,Other,13.3,10.54,-2.76
+292,Frankston,Independent,3.04,3.14,0.1
+292,Frankston,Labor,41.55,19.31,-22.24
+292,Frankston,Greens,12.67,15.24,2.57
+292,Frankston,Coalition,29.45,30.84,1.39
+292,Frankston,One Nation,,20.94,20.94
+293,Geelong,Coalition,27.24,33.01,5.77
+293,Geelong,Independent,3.24,,-3.24
+293,Geelong,Labor,46.37,19.37,-27.0
+293,Geelong,Other,7.85,6.67,-1.18
+293,Geelong,Greens,15.3,21.02,5.72
+293,Geelong,One Nation,,19.92,19.92
+294,Gippsland East,Other,13.25,6.81,-6.44
+294,Gippsland East,Coalition,63.34,39.35,-23.99
+294,Gippsland East,Greens,6.37,9.19,2.82
+294,Gippsland East,Labor,17.04,7.88,-9.16
+294,Gippsland East,One Nation,,36.76,36.76
+295,Gippsland South,Independent,5.7,1.04,-4.66
+295,Gippsland South,Other,9.27,3.63,-5.64
+295,Gippsland South,Coalition,53.27,40.19,-13.08
+295,Gippsland South,Labor,23.42,10.61,-12.81
+295,Gippsland South,Greens,8.35,10.13,1.78
+295,Gippsland South,One Nation,,34.4,34.4
+296,Glen Waverley,Coalition,40.17,49.71,9.54
+296,Glen Waverley,Other,9.61,5.53,-4.08
+296,Glen Waverley,Labor,40.64,22.02,-18.62
+296,Glen Waverley,Greens,9.58,12.67,3.09
+296,Glen Waverley,One Nation,,10.07,10.07
+297,Greenvale,Other,20.91,10.18,-10.73
+297,Greenvale,Independent,6.41,7.42,1.01
+297,Greenvale,Coalition,25.39,24.91,-0.48
+297,Greenvale,Greens,5.82,10.19,4.37
+297,Greenvale,Labor,41.47,23.98,-17.49
+297,Greenvale,One Nation,,23.32,23.32
+298,Hastings,Other,11.65,5.42,-6.23
+298,Hastings,Coalition,39.81,34.69,-5.12
+298,Hastings,Labor,37.26,17.84,-19.42
+298,Hastings,Greens,9.99,11.57,1.58
+298,Hastings,Independent,1.29,0.9,-0.39
+298,Hastings,One Nation,,29.58,29.58
+299,Hawthorn,Other,4.52,3.72,-0.8
+299,Hawthorn,Labor,22.11,7.33,-14.78
+299,Hawthorn,Independent,19.98,24.72,4.74
+299,Hawthorn,Coalition,42.27,48.54,6.27
+299,Hawthorn,Greens,11.12,10.26,-0.86
+299,Hawthorn,One Nation,,5.43,5.43
+300,Ivanhoe,Greens,19.23,18.92,-0.31
+300,Ivanhoe,Labor,42.69,21.48,-21.21
+300,Ivanhoe,Other,5.3,6.89,1.59
+300,Ivanhoe,Coalition,30.95,36.23,5.28
+300,Ivanhoe,Independent,1.82,6.27,4.45
+300,Ivanhoe,One Nation,,10.21,10.21
+301,Kalkallo,Independent,2.27,2.65,0.38
+301,Kalkallo,Other,15.68,8.34,-7.34
+301,Kalkallo,Coalition,22.9,33.11,10.21
+301,Kalkallo,Labor,53.85,21.41,-32.44
+301,Kalkallo,Greens,5.29,10.34,5.05
+301,Kalkallo,One Nation,,24.15,24.15
+302,Kew,Greens,8.29,7.45,-0.84
+302,Kew,Independent,21.8,22.47,0.67
+302,Kew,Other,2.89,3.5,0.61
+302,Kew,Labor,22.7,6.24,-16.46
+302,Kew,Coalition,44.32,54.89,10.57
+302,Kew,One Nation,,5.45,5.45
+303,Kororoit,Independent,2.42,,-2.42
+303,Kororoit,Other,23.47,14.28,-9.19
+303,Kororoit,Greens,6.56,10.5,3.94
+303,Kororoit,Coalition,24.28,27.42,3.14
+303,Kororoit,Labor,43.27,26.5,-16.77
+303,Kororoit,One Nation,,21.29,21.29
+304,Lara,Greens,11.32,12.23,0.91
+304,Lara,Labor,49.68,26.9,-22.78
+304,Lara,Independent,2.66,,-2.66
+304,Lara,Other,14.94,9.1,-5.84
+304,Lara,Coalition,21.41,20.19,-1.22
+304,Lara,One Nation,,31.58,31.58
+305,Laverton,Other,21.61,12.63,-8.98
+305,Laverton,Labor,45.85,27.79,-18.06
+305,Laverton,Greens,9.41,18.67,9.26
+305,Laverton,Independent,0.96,,-0.96
+305,Laverton,Coalition,22.17,26.16,3.99
+305,Laverton,One Nation,,14.75,14.75
+306,Lowan,Other,9.94,5.23,-4.71
+306,Lowan,Coalition,58.85,42.87,-15.98
+306,Lowan,Greens,5.95,8.15,2.2
+306,Lowan,Independent,5.51,1.93,-3.58
+306,Lowan,Labor,19.76,8.2,-11.56
+306,Lowan,One Nation,,33.62,33.62
+307,Macedon,Independent,5.41,5.37,-0.04
+307,Macedon,Other,7.01,9.12,2.11
+307,Macedon,Coalition,29.97,33.64,3.67
+307,Macedon,One Nation,3.63,21.32,17.69
+307,Macedon,Greens,12.54,14.47,1.93
+307,Macedon,Labor,41.44,16.08,-25.36
+308,Malvern,Greens,15.66,14.24,-1.42
+308,Malvern,Labor,26.19,9.24,-16.95
+308,Malvern,Other,4.03,3.64,-0.39
+308,Malvern,Coalition,52.54,60.54,8.0
+308,Malvern,Independent,1.58,5.94,4.36
+308,Malvern,One Nation,,6.41,6.41
+309,Melbourne,Independent,1.01,2.35,1.34
+309,Melbourne,Other,13.36,14.26,0.9
+309,Melbourne,Coalition,17.69,22.04,4.35
+309,Melbourne,Greens,37.29,37.9,0.61
+309,Melbourne,Labor,30.65,16.73,-13.92
+309,Melbourne,One Nation,,6.72,6.72
+310,Melton,Other,18.18,8.81,-9.37
+310,Melton,Independent,15.2,2.81,-12.39
+310,Melton,Labor,37.73,20.0,-17.73
+310,Melton,Greens,4.55,11.12,6.57
+310,Melton,Coalition,24.34,26.84,2.5
+310,Melton,One Nation,,30.42,30.42
+311,Mildura,Coalition,44.99,43.3,-1.69
+311,Mildura,Other,4.97,4.21,-0.76
+311,Mildura,Independent,41.19,,-41.19
+311,Mildura,Greens,2.34,7.27,4.93
+311,Mildura,Labor,6.51,6.16,-0.35
+311,Mildura,One Nation,,39.05,39.05
+312,Mill Park,Other,16.89,7.95,-8.94
+312,Mill Park,Labor,49.89,23.38,-26.51
+312,Mill Park,Greens,7.3,10.77,3.47
+312,Mill Park,Coalition,25.92,30.05,4.13
+312,Mill Park,Independent,,0.72,0.72
+312,Mill Park,One Nation,,27.13,27.13
+313,Monbulk,Other,9.2,9.35,0.15
+313,Monbulk,Independent,10.28,,-10.28
+313,Monbulk,Labor,36.06,20.32,-15.74
+313,Monbulk,Greens,14.97,19.14,4.17
+313,Monbulk,Coalition,29.49,29.42,-0.07
+313,Monbulk,One Nation,,21.77,21.77
+314,Mordialloc,Other,6.61,7.46,0.85
+314,Mordialloc,Greens,10.27,14.43,4.16
+314,Mordialloc,Independent,7.7,,-7.7
+314,Mordialloc,Coalition,31.39,43.29,11.9
+314,Mordialloc,Labor,44.03,20.84,-23.19
+314,Mordialloc,One Nation,,13.97,13.97
+315,Mornington,Independent,23.95,9.45,-14.5
+315,Mornington,Coalition,42.58,52.11,9.53
+315,Mornington,Labor,21.98,10.37,-11.61
+315,Mornington,Other,5.13,1.72,-3.41
+315,Mornington,Greens,6.36,10.52,4.16
+315,Mornington,One Nation,,15.82,15.82
+316,Morwell,Coalition,38.4,29.7,-8.7
+316,Morwell,Other,10.12,6.49,-3.63
+316,Morwell,Independent,9.69,,-9.69
+316,Morwell,One Nation,6.12,40.37,34.25
+316,Morwell,Greens,4.23,9.12,4.89
+316,Morwell,Labor,31.44,14.32,-17.12
+317,Mulgrave,Labor,51.0,28.21,-22.79
+317,Mulgrave,Independent,20.62,7.1,-13.52
+317,Mulgrave,Other,6.11,5.11,-1.0
+317,Mulgrave,Greens,5.08,10.87,5.79
+317,Mulgrave,Coalition,17.19,34.18,16.99
+317,Mulgrave,One Nation,,14.53,14.53
+318,Murray Plains,Other,13.03,5.24,-7.79
+318,Murray Plains,Greens,3.88,5.52,1.64
+318,Murray Plains,Labor,18.77,6.19,-12.58
+318,Murray Plains,Independent,2.54,,-2.54
+318,Murray Plains,Coalition,61.78,38.72,-23.06
+318,Murray Plains,One Nation,,44.32,44.32
+319,Narre Warren North,Independent,2.19,,-2.19
+319,Narre Warren North,Coalition,27.29,29.86,2.57
+319,Narre Warren North,Other,16.95,7.79,-9.16
+319,Narre Warren North,Greens,6.79,13.13,6.34
+319,Narre Warren North,Labor,46.77,25.59,-21.18
+319,Narre Warren North,One Nation,,23.62,23.62
+320,Narre Warren South,Independent,0.68,3.72,3.04
+320,Narre Warren South,Other,16.08,6.25,-9.83
+320,Narre Warren South,Labor,47.98,27.36,-20.62
+320,Narre Warren South,Greens,6.62,14.02,7.4
+320,Narre Warren South,Coalition,28.65,26.38,-2.27
+320,Narre Warren South,One Nation,,22.26,22.26
+321,Nepean,Independent,2.54,7.82,5.28
+321,Nepean,Labor,32.64,9.31,-23.33
+321,Nepean,Other,7.93,3.83,-4.1
+321,Nepean,Greens,8.77,13.8,5.03
+321,Nepean,Coalition,48.11,45.59,-2.52
+321,Nepean,One Nation,,19.65,19.65
+322,Niddrie,Labor,43.95,22.57,-21.38
+322,Niddrie,Other,14.71,7.28,-7.43
+322,Niddrie,Greens,7.38,9.05,1.67
+322,Niddrie,Coalition,33.96,38.73,4.77
+322,Niddrie,Independent,,0.92,0.92
+322,Niddrie,One Nation,,21.46,21.46
+323,Northcote,Other,15.8,16.7,0.9
+323,Northcote,Greens,30.01,36.48,6.47
+323,Northcote,Labor,40.58,23.68,-16.9
+323,Northcote,Coalition,12.21,16.15,3.94
+323,Northcote,Independent,1.4,0.79,-0.61
+323,Northcote,One Nation,,6.2,6.2
+324,Oakleigh,Labor,45.04,25.41,-19.63
+324,Oakleigh,Other,6.12,5.79,-0.33
+324,Oakleigh,Coalition,29.26,35.67,6.41
+324,Oakleigh,Greens,16.57,20.29,3.72
+324,Oakleigh,Independent,3.0,,-3.0
+324,Oakleigh,One Nation,,12.85,12.85
+325,Ovens Valley,Other,18.17,5.21,-12.96
+325,Ovens Valley,Greens,8.97,4.5,-4.47
+325,Ovens Valley,Labor,20.72,5.41,-15.31
+325,Ovens Valley,Coalition,52.13,35.35,-16.78
+325,Ovens Valley,Independent,,20.24,20.24
+325,Ovens Valley,One Nation,,29.29,29.29
+326,Pakenham,Other,14.99,5.58,-9.41
+326,Pakenham,Coalition,32.43,32.83,0.4
+326,Pakenham,Greens,6.61,12.29,5.68
+326,Pakenham,Independent,8.72,2.97,-5.75
+326,Pakenham,One Nation,3.4,32.41,29.01
+326,Pakenham,Labor,33.84,13.92,-19.92
+327,Pascoe Vale,Other,13.6,16.1,2.5
+327,Pascoe Vale,Independent,4.19,,-4.19
+327,Pascoe Vale,Labor,38.76,23.11,-15.65
+327,Pascoe Vale,Greens,22.43,29.17,6.74
+327,Pascoe Vale,Coalition,21.01,19.1,-1.91
+327,Pascoe Vale,One Nation,,12.53,12.53
+328,Point Cook,Other,18.26,10.83,-7.43
+328,Point Cook,Independent,10.22,,-10.22
+328,Point Cook,Labor,40.04,26.09,-13.95
+328,Point Cook,Greens,6.8,10.73,3.93
+328,Point Cook,Coalition,24.68,31.72,7.04
+328,Point Cook,One Nation,,20.63,20.63
+329,Polwarth,Other,7.17,4.63,-2.54
+329,Polwarth,Independent,4.38,,-4.38
+329,Polwarth,Labor,29.31,13.37,-15.94
+329,Polwarth,Greens,16.65,18.28,1.63
+329,Polwarth,Coalition,42.48,43.11,0.63
+329,Polwarth,One Nation,,20.6,20.6
+330,Prahran,Labor,26.56,12.48,-14.08
+330,Prahran,Other,4.81,7.4,2.59
+330,Prahran,Greens,36.4,30.37,-6.03
+330,Prahran,Coalition,31.08,40.54,9.46
+330,Prahran,Independent,1.14,2.2,1.06
+330,Prahran,One Nation,,7.01,7.01
+331,Preston,Independent,14.41,5.68,-8.73
+331,Preston,Other,15.57,18.17,2.6
+331,Preston,Labor,37.63,23.17,-14.46
+331,Preston,Coalition,17.27,19.86,2.59
+331,Preston,Greens,15.12,20.33,5.21
+331,Preston,One Nation,,12.79,12.79
+332,Richmond,Other,12.71,12.11,-0.6
+332,Richmond,Greens,34.66,37.66,3.0
+332,Richmond,Independent,1.05,2.43,1.38
+332,Richmond,Coalition,18.77,23.19,4.42
+332,Richmond,Labor,32.81,18.67,-14.14
+332,Richmond,One Nation,,5.94,5.94
+333,Ringwood,Labor,39.02,18.16,-20.86
+333,Ringwood,Other,11.65,7.18,-4.47
+333,Ringwood,Greens,15.53,16.16,0.63
+333,Ringwood,Coalition,33.81,41.17,7.36
+333,Ringwood,Independent,,6.33,6.33
+333,Ringwood,One Nation,,11.01,11.01
+334,Ripon,Other,16.55,6.85,-9.7
+334,Ripon,Labor,38.55,17.6,-20.95
+334,Ripon,Greens,5.96,9.62,3.66
+334,Ripon,Independent,2.8,0.74,-2.06
+334,Ripon,Coalition,36.15,32.54,-3.61
+334,Ripon,One Nation,,32.65,32.65
+335,Rowville,Other,7.38,5.76,-1.62
+335,Rowville,Greens,7.04,11.88,4.84
+335,Rowville,Independent,12.06,,-12.06
+335,Rowville,Labor,32.93,15.16,-17.77
+335,Rowville,Coalition,40.58,49.13,8.55
+335,Rowville,One Nation,,18.07,18.07
+336,Sandringham,Independent,7.2,,-7.2
+336,Sandringham,Other,6.02,3.55,-2.47
+336,Sandringham,Labor,25.74,14.29,-11.45
+336,Sandringham,Greens,14.68,16.82,2.14
+336,Sandringham,Coalition,46.36,55.12,8.76
+336,Sandringham,One Nation,,10.22,10.22
+337,Shepparton,Greens,2.56,4.23,1.67
+337,Shepparton,Labor,7.95,5.77,-2.18
+337,Shepparton,Coalition,52.62,43.95,-8.67
+337,Shepparton,Other,7.46,3.62,-3.84
+337,Shepparton,Independent,29.41,11.59,-17.82
+337,Shepparton,One Nation,,30.83,30.83
+338,South Barwon,Other,11.02,5.04,-5.98
+338,South Barwon,Labor,44.19,17.23,-26.96
+338,South Barwon,Greens,12.66,18.32,5.66
+338,South Barwon,Coalition,32.13,34.43,2.3
+338,South Barwon,One Nation,,19.39,19.39
+338,South Barwon,Independent,,5.59,5.59
+339,South-West Coast,Independent,25.9,,-25.9
+339,South-West Coast,Other,4.62,4.97,0.35
+339,South-West Coast,Coalition,42.9,44.0,1.1
+339,South-West Coast,Greens,5.4,11.27,5.87
+339,South-West Coast,Labor,21.19,11.94,-9.25
+339,South-West Coast,One Nation,,27.82,27.82
+340,St Albans,Greens,6.76,11.55,4.79
+340,St Albans,Other,22.37,13.51,-8.86
+340,St Albans,Coalition,25.38,26.01,0.63
+340,St Albans,Labor,42.26,30.77,-11.49
+340,St Albans,Independent,3.23,0.7,-2.53
+340,St Albans,One Nation,,17.46,17.46
+341,Sunbury,Other,15.03,11.42,-3.61
+341,Sunbury,Labor,43.1,17.15,-25.95
+341,Sunbury,Greens,6.52,9.37,2.85
+341,Sunbury,Coalition,31.55,30.31,-1.24
+341,Sunbury,Independent,3.8,1.06,-2.74
+341,Sunbury,One Nation,,30.69,30.69
+342,Sydenham,Other,21.71,10.2,-11.51
+342,Sydenham,Coalition,29.0,28.64,-0.36
+342,Sydenham,Labor,43.46,20.97,-22.49
+342,Sydenham,Greens,5.83,9.22,3.39
+342,Sydenham,One Nation,,26.1,26.1
+342,Sydenham,Independent,,4.87,4.87
+343,Tarneit,Other,17.83,11.78,-6.05
+343,Tarneit,Greens,7.4,15.57,8.17
+343,Tarneit,Independent,1.37,2.37,1.0
+343,Tarneit,Coalition,26.78,28.7,1.92
+343,Tarneit,Labor,46.62,21.79,-24.83
+343,Tarneit,One Nation,,19.79,19.79
+344,Thomastown,Other,17.4,14.31,-3.09
+344,Thomastown,Labor,51.76,26.54,-25.22
+344,Thomastown,Greens,6.82,10.41,3.59
+344,Thomastown,Coalition,24.02,27.79,3.77
+344,Thomastown,One Nation,,20.95,20.95
+345,Warrandyte,Greens,11.72,13.57,1.85
+345,Warrandyte,Labor,33.16,13.82,-19.34
+345,Warrandyte,Independent,1.46,,-1.46
+345,Warrandyte,Other,6.31,3.95,-2.36
+345,Warrandyte,Coalition,47.35,55.7,8.35
+345,Warrandyte,One Nation,,12.97,12.97
+346,Wendouree,Labor,47.56,24.23,-23.33
+346,Wendouree,Greens,10.4,15.97,5.57
+346,Wendouree,Other,11.21,8.21,-3.0
+346,Wendouree,Independent,1.08,,-1.08
+346,Wendouree,Coalition,29.75,28.21,-1.54
+346,Wendouree,One Nation,,23.37,23.37
+347,Werribee,Independent,6.57,0.63,-5.94
+347,Werribee,Greens,6.77,10.3,3.53
+347,Werribee,Other,15.97,17.49,1.52
+347,Werribee,Labor,45.36,22.3,-23.06
+347,Werribee,Coalition,25.33,25.9,0.57
+347,Werribee,One Nation,,23.39,23.39
+348,Williamstown,Other,15.04,16.57,1.53
+348,Williamstown,Labor,41.5,21.11,-20.39
+348,Williamstown,Coalition,28.04,21.79,-6.25
+348,Williamstown,Greens,15.43,16.98,1.55
+348,Williamstown,Independent,,7.57,7.57
+348,Williamstown,One Nation,,15.98,15.98
+349,Yan Yean,Other,18.25,6.68,-11.57
+349,Yan Yean,Labor,41.42,18.96,-22.46
+349,Yan Yean,Greens,6.44,9.69,3.25
+349,Yan Yean,Coalition,33.89,35.6,1.71
+349,Yan Yean,One Nation,,29.08,29.08

@@ -1,0 +1,9 @@
+# Count the SQL files in GitHub's "Languages" bar (by default GitHub
+# treats .sql as data and leaves it out).
+*.sql linguist-detectable=true linguist-language=SQL
+
+# The scraped CSVs and simplified map file are data, not code: keep them
+# out of the language stats.
+data/** linguist-generated=true
+dashboard/assets/** linguist-generated=true
+dashboard/snapshot/** linguist-generated=true

@@ -93,17 +93,29 @@ with tab_overview:
     seats = seats.reindex(order_groups(seats.index))
 
     n_changed = int((changes["Status"] == "Changed hands").sum())
-    n_undet = int(changes["Status"].str.startswith("Undetermined").sum())
+    # Two different kinds of "undetermined", counted separately so the
+    # tiles add up:
+    #   n_undet = 2026 seats with no 2CP count yet (genuinely not decided)
+    #   n_no22  = seats with no 2022 result to compare with (Narracan: its
+    #             2022 vote was moved to a supplementary election in 2023).
+    #             These HAVE a 2026 winner, so they aren't "not yet decided".
+    n_undet = int((changes["Status"] == "Undetermined (2026 2CP not published)").sum())
+    n_no22 = int((changes["Status"] == "Undetermined (no 2022 result)").sum())
+    no22_names = ", ".join(changes.loc[changes["Status"] == "Undetermined (no 2022 result)",
+                                       "DistrictName"])
 
     # --- Headline numbers ("stat tiles"). delta_color="off": a party gaining
     # seats isn't "good" or "bad", so no green/red arrows.
     cols = st.columns(len(seats) + 2)
     for col, (group, row) in zip(cols, seats.iterrows()):
+        tip = f"2022: {int(row[2022])} seats"
+        if n_no22:
+            tip += f" (2022 excludes {no22_names}, which has no 2022 result)"
         col.metric(f"{group} seats", int(row[2026]), delta=int(row[2026] - row[2022]),
-                   delta_color="off", help=f"2022: {int(row[2022])} seats")
+                   delta_color="off", help=tip)
     cols[-2].metric("Seats that changed hands", n_changed)
     cols[-1].metric("Not yet decided", n_undet,
-                    help="Seats with no 2CP count published yet, or no 2022 result to compare with.")
+                    help="2026 seats where the VEC hasn't published a two-candidate-preferred (2CP) count yet.")
 
     left, right = st.columns(2)
 
@@ -122,6 +134,10 @@ with tab_overview:
             notes.append(f"{n_undet} seats still undetermined")
         if notes:
             st.caption("2026: " + "; ".join(notes) + ".")
+        if n_no22:
+            # Explains why the 2022 dots add up to 87, not 88.
+            st.caption(f"2022: {no22_names} has no 2022 result (its vote was moved to a "
+                       "supplementary election in January 2023), so 2022 totals cover 87 seats.")
 
     # --- Primary vote %, 2022 vs 2026, over districts that have BOTH years
     # (so Narracan, with no 2022 result, can't skew the comparison).
